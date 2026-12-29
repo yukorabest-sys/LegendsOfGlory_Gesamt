@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Steppenhexe</title>
+  <defs>
+    <radialGradient id="twCore" cx="46%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#8a6a3a"/>
+      <stop offset="45%" stop-color="#6b4e2a"/>
+      <stop offset="100%" stop-color="#3a2814"/>
+    </radialGradient>
+    <radialGradient id="twShade" cx="62%" cy="58%" r="70%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#1a1008" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#0a0603" stop-opacity="0.55"/>
+    </radialGradient>
+    <linearGradient id="twStick" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c4a06a"/>
+      <stop offset="40%" stop-color="#8a6230"/>
+      <stop offset="100%" stop-color="#4a3018"/>
+    </linearGradient>
+    <linearGradient id="twStickDry" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d8b878"/>
+      <stop offset="50%" stop-color="#9a7040"/>
+      <stop offset="100%" stop-color="#5a3818"/>
+    </linearGradient>
+    <filter id="twSoft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- Soft ground contact shadow (for billboard) -->
+  <ellipse cx="128" cy="232" rx="62" ry="14" fill="#2a1c0c" opacity="0.28"/>
+
+  <!-- Dense twig ball -->
+  <g opacity="0.95">
+    <circle cx="128" cy="124" r="78" fill="url(#twCore)" opacity="0.35"/>
+    <!-- Interlocking dry branches -->
+    <g stroke="url(#twStick)" stroke-width="3.2" stroke-linecap="round" fill="none">
+      <path d="M58,118 C90,70 160,68 198,112"/>
+      <path d="M62,140 C95,188 165,190 200,142"/>
+      <path d="M78,70 C110,110 110,150 82,198"/>
+      <path d="M178,72 C148,112 148,154 176,196"/>
+      <path d="M70,96 C120,90 150,150 190,170"/>
+      <path d="M74,168 C118,150 158,100 192,90"/>
+      <path d="M96,58 C118,100 150,150 168,206"/>
+      <path d="M160,56 C140,105 118,155 96,204"/>
+    </g>
+    <g stroke="url(#twStickDry)" stroke-width="2.2" stroke-linecap="round" fill="none" opacity="0.9">
+      <path d="M88,82 C120,95 140,130 152,178"/>
+      <path d="M168,84 C140,110 125,145 112,182"/>
+      <path d="M64,124 C100,132 150,128 196,120"/>
+      <path d="M72,156 C110,148 155,142 190,150"/>
+      <path d="M108,62 C125,115 135,155 148,208"/>
+      <path d="M150,64 C138,118 122,158 108,206"/>
+      <path d="M86,108 C115,88 155,88 182,112"/>
+      <path d="M84,148 C118,168 158,168 186,146"/>
+    </g>
+    <!-- Fine bristly twigs -->
+    <g stroke="#7a5630" stroke-width="1.35" stroke-linecap="round" fill="none" opacity="0.85">
+      <path d="M98,76 L112,98"/>
+      <path d="M142,74 L134,96"/>
+      <path d="M70,112 L92,120"/>
+      <path d="M186,114 L164,124"/>
+      <path d="M76,160 L98,152"/>
+      <path d="M182,158 L160,148"/>
+      <path d="M110,188 L122,166"/>
+      <path d="M152,190 L140,168"/>
+      <path d="M118,90 L128,112"/>
+      <path d="M138,92 L128,112"/>
+      <path d="M100,140 L128,132"/>
+      <path d="M156,140 L128,132"/>
+      <path d="M108,160 L128,148"/>
+      <path d="M148,160 L128,148"/>
+    </g>
+    <!-- Small dried leaf bits -->
+    <g fill="#8a6238" opacity="0.55">
+      <ellipse cx="104" cy="108" rx="5" ry="2.5" transform="rotate(-35 104 108)"/>
+      <ellipse cx="152" cy="118" rx="4.5" ry="2.2" transform="rotate(28 152 118)"/>
+      <ellipse cx="126" cy="156" rx="5" ry="2.4" transform="rotate(-12 126 156)"/>
+      <ellipse cx="140" cy="96" rx="3.8" ry="1.8" transform="rotate(50 140 96)"/>
+    </g>
+    <circle cx="128" cy="124" r="78" fill="url(#twShade)"/>
+    <!-- Rim twigs for round silhouette -->
+    <g stroke="#5a3c1c" stroke-width="1.6" stroke-linecap="round" fill="none" opacity="0.7" filter="url(#twSoft)">
+      <path d="M54,124 C54,80 90,48 128,48 C166,48 202,80 202,124 C202,168 166,200 128,200 C90,200 54,168 54,124"/>
+    </g>
+  </g>
+</svg>

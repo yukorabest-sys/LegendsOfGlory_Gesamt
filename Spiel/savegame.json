@@ -1,0 +1,143 @@
+{
+  "version": 2,
+  "revision": 139,
+  "name": "Gladiator",
+  "character": "priscus",
+  "training": 1,
+  "silver": 19849,
+  "gold": 0,
+  "bank": 0,
+  "sp": 7.7,
+  "hp": 0,
+  "weapon": 1,
+  "tin": 50,
+  "fire": 50,
+  "heal": 3,
+  "inventory": {
+    "1": {
+      "level": 1,
+      "durability": 99.75
+    },
+    "10": {
+      "level": 1,
+      "durability": 100
+    }
+  },
+  "kills": 0,
+  "crates": 1,
+  "deaths": 3,
+  "claims": [],
+  "sessions": 5,
+  "skill_uses": 3,
+  "skill_until": 0,
+  "session_id": "c765950637384d9781e8b5fe9548f657",
+  "events": {
+    "death": 1798521969.4376848,
+    "c765950637384d9781e8b5fe9548f657:crate_destroyed:38243": 1798521955.1721866,
+    "c765950637384d9781e8b5fe9548f657:loot_crate:38243": 1798521956.8088417
+  },
+  "alloy": {
+    "type": "",
+    "hits_left": 0
+  },
+  "league": "training",
+  "journal": [
+    {
+      "at": 1798533147.9488442,
+      "text": "Söldner für 1.0 Stunden entsandt."
+    },
+    {
+      "at": 1798521925.5890157,
+      "text": "Arena betreten."
+    },
+    {
+      "at": 1798521703.4143777,
+      "text": "Arena betreten."
+    },
+    {
+      "at": 1798521703.3942206,
+      "text": "Für 178 Silber vollständig geheilt."
+    },
+    {
+      "at": 1798521700.9880245,
+      "text": "Ausrüstung repariert."
+    },
+    {
+      "at": 1798521694.9617674,
+      "text": "Ausrüstung repariert."
+    },
+    {
+      "at": 1798521658.0752118,
+      "text": "Arena betreten."
+    },
+    {
+      "at": 1798521658.0509531,
+      "text": "Für 178 Silber vollständig geheilt."
+    },
+    {
+      "at": 1798515997.6439896,
+      "text": "Arena betreten."
+    },
+    {
+      "at": 1798515997.627558,
+      "text": "Arena betreten."
+    },
+    {
+      "at": 1798483077.1576824,
+      "text": "Willkommen in deiner lokalen Lagerstätte."
+    }
+  ],
+  "settings": {
+    "sound": false,
+    "graphics": 3
+  },
+  "mercenary_until": 0,
+  "daily": "",
+  "map_id": 156,
+  "map_edited": false,
+  "shop_stock": {
+    "48": 3
+  },
+  "belt": [
+    {
+      "item_id": 48,
+      "quantity": 3
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "characters": [
+    "priscus"
+  ],
+  "poison": 0,
+  "ability_depot": 0,
+  "profile_text": "",
+  "clan": null,
+  "merc_training": 0,
+  "merc_contract": {
+    "start": 1798533147.9488442,
+    "end": 1798536747.9488442,
+    "hours": 1.0,
+    "arena_id": 106,
+    "kind": "crates",
+    "currency": "silver",
+    "reward": {
+      "units": 6,
+      "silver": 820.78,
+      "gold": 0,
+      "sp": 0
+    }
+  },
+  "merc_history": [],
+  "mission": null,
+  "local_messages": [],
+  "avatar_character": "priscus",
+  "merc_week": "2026-53",
+  "merc_hours": 1.0
+}

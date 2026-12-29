@@ -1,0 +1,2126 @@
+<!DOCTYPE html>
+
+<html class="glory-skin-gold" data-glory-skin="gold" lang="de"><head><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>WILLKOMMEN AUF DEM MARKTPLATZ – Legends of Glory</title>
+<script>
+(function () {
+    try {
+        document.documentElement.setAttribute('data-glory-skin', "gold");
+        document.documentElement.classList.add("glory-skin-gold");
+        if (document.body) {
+            document.body.classList.add("glory-skin-gold");
+        } else {
+            document.addEventListener('DOMContentLoaded', function () {
+                if (document.body) document.body.classList.add("glory-skin-gold");
+            });
+        }
+    } catch (e) {}
+})();
+</script>
+<link href="/assets/images/logo.webp" rel="icon" type="image/png"/>
+
+
+<link as="style" href="/captured/assets/7c3b44d7bc4cbe381fe9d079.css" onload="this.onload=null;this.rel='stylesheet'" rel="stylesheet"/>
+<noscript></noscript>
+<link href="/captured/assets/8dbce3908ab7bd79e6652bc6.css" rel="stylesheet"/>
+<link href="/captured/assets/7af308d7e86572949797ed9e.css" rel="stylesheet"/>
+<link href="/captured/assets/1afbb67a3aa48eee7f49a500.css" rel="stylesheet"/>
+<link href="/captured/assets/0b7aa073a0220cc5cbf0feac.css" rel="stylesheet"/>
+<link href="/captured/assets/ebe097d39e141edaf38233d7.css" rel="stylesheet"/>
+<script defer="" src="/captured/assets/6606255843edc834f3da5fd9.js"></script>
+<link href="/captured/assets/71a02cee407a594582ad8d7a.css" rel="stylesheet"/>
+<link href="/captured/assets/6071aac438123fc4d6bc6be9.css" rel="stylesheet"/>
+<link href="/captured/assets/6a4c4480917f57592a7f72f9.css" rel="stylesheet"/>
+<style>
+                :root {--lager-bg-inset-top: 0vh;--lager-bg-inset-right: 0vw;--lager-bg-inset-bottom: 0vh;--lager-bg-inset-left: 0vw;--lager-bg-x: 0px;--lager-bg-y: 0px;--lager-bg-scale-w: 1;--lager-bg-scale-h: 1;--lager-content-x: 0px;--lager-content-y: 0px;--lager-content-scale: 1;--lager-bg-z: 0;--lager-content-z: 4;--lager-right-col-x: 0px;--lager-right-col-y: 0px;--lager-right-col-scale: 1;--lager-top-header-x: 0px;--lager-top-header-y: 0px;--lager-top-header-scale: 1;}        body.page-lager .lager-bg-lager-image {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+            z-index: var(--lager-bg-z, 9999);
+            background-image: url('/public/assets/images/bg_lager2.webp');
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-size: 100% 100%;
+            transform: translate(var(--lager-bg-x, 0px), var(--lager-bg-y, 0px)) scale(var(--lager-bg-scale-w, 1), var(--lager-bg-scale-h, 1));
+            transform-origin: center center;
+        }
+        body.page-lager .lager-content-stage {
+            position: relative;
+            z-index: var(--lager-content-z, 2);
+            box-sizing: border-box;
+            min-height: 100vh;
+            padding-top: var(--lager-bg-inset-top, 0);
+            padding-right: var(--lager-bg-inset-right, 0);
+            padding-bottom: var(--lager-bg-inset-bottom, 0);
+            padding-left: var(--lager-bg-inset-left, 0);
+        }
+        body.page-lager .lager-content-stage > .lager-redesign-root,
+        body.page-lager .lager-content-stage > #game-wrapper.lager-redesign-root {
+            transform: translate(var(--lager-content-x, 0px), var(--lager-content-y, 0px)) scale(var(--lager-content-scale, 1));
+            transform-origin: top center;
+        }
+        body.page-lager #right-col {
+            transform: translate(var(--lager-right-col-x, 0px), var(--lager-right-col-y, 0px)) scale(var(--lager-right-col-scale, 1));
+            transform-origin: top left;
+        }
+        body.page-lager #top-header {
+            transform: translate(var(--lager-top-header-x, 0px), var(--lager-top-header-y, 0px)) scale(var(--lager-top-header-scale, 1));
+            transform-origin: top left;
+        }
+        #lager-right-col-front,
+        #lager-top-header-front {
+            position: fixed;
+            pointer-events: none;
+        }
+        #lager-right-col-front {
+            z-index: 10001;
+        }
+        #lager-top-header-front {
+            z-index: 10002;
+        }
+        #lager-right-col-front #right-col,
+        #lager-top-header-front #top-header {
+            pointer-events: auto;
+        }
+        #lager-right-col-spacer,
+        #lager-top-header-spacer {
+            visibility: hidden;
+            pointer-events: none;
+            flex-shrink: 0;
+        }
+                /* Roter Vorhang + Holzrahmen — Pfade relativ zu /public/ */
+        body.page-lager {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            font-family: 'Cinzel', serif;
+            font-size: 11px;
+            color: #e8d5a0;
+            --lager-frame-bg-image: url('/public/lager_redesign/assets/bg_jail.webp');
+            background-color: #0b0202;
+            background-image:
+                radial-gradient(circle at 50% 30%, rgba(139, 10, 10, 0.4) 0%, rgba(0, 0, 0, 0.8) 85%),
+                linear-gradient(to right,
+                    #000000 0%, #150202 4%, #350404 12%, #550707 20%,
+                    #350404 28%, #150202 36%, #000000 40%, #150202 44%,
+                    #350404 52%, #550707 60%, #350404 68%, #150202 76%, #000000 80%);
+            background-size: 320px 100%;
+            background-attachment: fixed;
+            overflow-x: hidden;
+        }
+        body.page-lager #main-frame {
+            background-color: #1c0f08;
+            background-image:
+                linear-gradient(180deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.15) 40%, rgba(0,0,0,0.6) 100%),
+                var(--lager-frame-bg-image);
+            background-size: cover;
+            background-position: center, -677px 6px;
+            border: 6px solid #2b1509;
+            border-image: linear-gradient(135deg, #4d260f 0%, #2b1509 100%) 6;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.9), inset 0 0 20px rgba(0,0,0,0.9);
+        }
+        body.page-lager #main-frame::before {
+            content: '';
+            position: absolute;
+            inset: -2px;
+            border: 2px solid #7a5e1a;
+            pointer-events: none;
+        }
+        /* Ganzes Lager-Bild skaliert mit dem Fenster, Layout bleibt. Handy/Tablet und Desktop-Client aus. */
+        html.lager-ui-fit {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+        html.lager-ui-fit body.page-lager {
+            width: var(--lager-ui-ref-w, 100%);
+            height: var(--lager-ui-ref-h, 100%);
+            min-height: 0 !important;
+            margin: 0;
+            overflow: hidden !important;
+            transform-origin: 0 0;
+            transform: scale(var(--lager-ui-sx, 1), var(--lager-ui-sy, 1));
+        }
+        .lager-msg-modal {
+            position: fixed;
+            inset: 0;
+            z-index: 10050;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            background: rgba(8, 4, 2, 0.72);
+        }
+        body.lager-msg-modal-open .lager-msg-modal { display: flex; }
+        body.lager-msg-modal-open { overflow: hidden; }
+        .lager-msg-modal-box {
+            width: min(96vw, 1020px);
+            height: min(88vh, 720px);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            background: #312114;
+            border: 2px solid #5a3a22;
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.75), inset 0 0 0 1px #2a180c;
+        }
+        .lager-msg-modal-head {
+            flex: 0 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 6px 10px;
+            background: url('assets/classic-reference/panel-header.webp') center / 100% 100% no-repeat,
+                linear-gradient(180deg, #7a3a20 0%, #4a2010 100%);
+            border-bottom: 1px solid #8a5030;
+            color: #f0e0c0;
+            font-family: 'Cinzel', serif;
+            font-size: 12px;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+        .lager-msg-modal-close {
+            cursor: pointer;
+            padding: 3px 10px;
+            font-family: Verdana, Geneva, sans-serif;
+            font-size: 11px;
+            font-weight: 700;
+            color: #1a1208;
+            background: url('assets/classic-reference/button-normal.webp') center / 100% 100% no-repeat,
+                linear-gradient(180deg, #d8bc88 0%, #a07a48 100%);
+            border: 1px solid #6a5030;
+        }
+        .lager-msg-modal-close:hover {
+            background: url('assets/classic-reference/button-hover.webp') center / 100% 100% no-repeat,
+                linear-gradient(180deg, #ead4a8 0%, #c4a070 100%);
+        }
+        .lager-msg-modal-frame {
+            flex: 1 1 auto;
+            min-height: 0;
+            width: 100%;
+            border: 0;
+            background: #312114;
+        }
+        body.page-lager .lager-redesign-root,
+        body.page-lager #game-wrapper {
+            max-width: 1040px;
+            margin: 0 auto;
+            padding: 10px;
+            position: relative;
+            z-index: 1;
+        }
+    </style>
+<link href="/captured/assets/b5a9b29c26b9e94eb01d9f2a.css" rel="stylesheet"/>
+<link href="/captured/assets/e398dfde44d66471cc2919a9.css" rel="stylesheet"/>
+<link href="/captured/assets/b92842edf42a460571b1e7ad.css" rel="stylesheet"/>
+<style id="lager-ui-dialog-css">.lager-ui-dialog-overlay{position:fixed;inset:0;z-index:10100;display:none;align-items:center;justify-content:center;background:rgba(8,4,2,.72);padding:16px;box-sizing:border-box;}.lager-ui-dialog-overlay.is-open{display:flex;}.lager-ui-dialog-box{width:min(92vw,420px);background:#312114;border:2px solid #5a3a22;box-shadow:0 12px 40px rgba(0,0,0,.75),inset 0 0 0 1px #2a180c;color:#f0e4c8;font-family:Verdana,Geneva,sans-serif;}.lager-ui-dialog-head{padding:6px 10px;background:url("assets/classic-reference/panel-header.webp") center/100% 100% no-repeat,linear-gradient(180deg,#7a3a20 0%,#4a2010 100%);border-bottom:1px solid #8a5030;color:#f0e0c0;font-family:Cinzel,serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase;}.lager-ui-dialog-body{padding:14px 12px;font-size:12px;line-height:1.45;white-space:pre-wrap;word-wrap:break-word;}.lager-ui-dialog-input{display:block;width:100%;box-sizing:border-box;margin-top:10px;padding:6px 8px;background:#1a1008;border:1px solid #6a5030;color:#f0e4c8;font-family:Verdana,Geneva,sans-serif;font-size:12px;}.lager-ui-dialog-actions{display:flex;justify-content:flex-end;gap:8px;padding:0 12px 12px;}.lager-ui-dialog-btn{cursor:pointer;padding:5px 14px;font-family:Verdana,Geneva,sans-serif;font-size:11px;font-weight:700;text-transform:uppercase;color:#1a1208;background:url("assets/classic-reference/button-normal.webp") center/100% 100% no-repeat,linear-gradient(180deg,#d8bc88 0%,#a07a48 100%);border:1px solid #6a5030;}.lager-ui-dialog-btn:hover{background:url("assets/classic-reference/button-hover.webp") center/100% 100% no-repeat,linear-gradient(180deg,#ead4a8 0%,#c4a070 100%);}</style></head>
+<body class="page-lager markt-preview-page glory-skin-gold christmas-event lager-has-layout log-page-markt">
+<div aria-hidden="true" class="xmas-lager">
+<div class="xmas-snow"></div>
+<div class="xmas-frost"></div>
+<span class="xmas-bulb" style="left:4%;top:6%;width:10px;height:10px;--bulb:#e23b3b;animation-delay:-0.00s;animation-duration:1.15s"></span><span class="xmas-bulb" style="left:15%;top:3%;width:8px;height:8px;--bulb:#2fce62;animation-delay:-0.47s;animation-duration:1.38s"></span><span class="xmas-bulb" style="left:28%;top:11%;width:12px;height:12px;--bulb:#f0c14a;animation-delay:-0.94s;animation-duration:1.61s"></span><span class="xmas-bulb" style="left:41%;top:5%;width:9px;height:9px;--bulb:#3d92f0;animation-delay:-1.41s;animation-duration:1.84s"></span><span class="xmas-bulb" style="left:57%;top:8%;width:11px;height:11px;--bulb:#e23b3b;animation-delay:-1.88s;animation-duration:1.17s"></span><span class="xmas-bulb" style="left:69%;top:2%;width:8px;height:8px;--bulb:#2fce62;animation-delay:-2.35s;animation-duration:1.40s"></span><span class="xmas-bulb" style="left:83%;top:10%;width:13px;height:13px;--bulb:#f0c14a;animation-delay:-0.42s;animation-duration:1.63s"></span><span class="xmas-bulb" style="left:95%;top:5%;width:9px;height:9px;--bulb:#3d92f0;animation-delay:-0.89s;animation-duration:1.86s"></span><span class="xmas-bulb" style="left:2%;top:24%;width:11px;height:11px;--bulb:#e23b3b;animation-delay:-1.36s;animation-duration:1.19s"></span><span class="xmas-bulb" style="left:7%;top:41%;width:8px;height:8px;--bulb:#2fce62;animation-delay:-1.83s;animation-duration:1.42s"></span><span class="xmas-bulb" style="left:3%;top:63%;width:12px;height:12px;--bulb:#f0c14a;animation-delay:-2.30s;animation-duration:1.65s"></span><span class="xmas-bulb" style="left:9%;top:81%;width:9px;height:9px;--bulb:#3d92f0;animation-delay:-0.37s;animation-duration:1.88s"></span><span class="xmas-bulb" style="left:1%;top:93%;width:10px;height:10px;--bulb:#e23b3b;animation-delay:-0.84s;animation-duration:1.21s"></span><span class="xmas-bulb" style="left:98%;top:19%;width:9px;height:9px;--bulb:#2fce62;animation-delay:-1.31s;animation-duration:1.44s"></span><span class="xmas-bulb" style="left:93%;top:37%;width:12px;height:12px;--bulb:#f0c14a;animation-delay:-1.78s;animation-duration:1.67s"></span><span class="xmas-bulb" style="left:97%;top:56%;width:8px;height:8px;--bulb:#3d92f0;animation-delay:-2.25s;animation-duration:1.90s"></span><span class="xmas-bulb" style="left:91%;top:74%;width:11px;height:11px;--bulb:#e23b3b;animation-delay:-0.32s;animation-duration:1.23s"></span><span class="xmas-bulb" style="left:96%;top:91%;width:10px;height:10px;--bulb:#2fce62;animation-delay:-0.79s;animation-duration:1.46s"></span><span class="xmas-bulb" style="left:18%;top:27%;width:8px;height:8px;--bulb:#f0c14a;animation-delay:-1.26s;animation-duration:1.69s"></span><span class="xmas-bulb" style="left:34%;top:19%;width:11px;height:11px;--bulb:#3d92f0;animation-delay:-1.73s;animation-duration:1.92s"></span><span class="xmas-bulb" style="left:49%;top:14%;width:9px;height:9px;--bulb:#e23b3b;animation-delay:-2.20s;animation-duration:1.25s"></span><span class="xmas-bulb" style="left:64%;top:23%;width:12px;height:12px;--bulb:#2fce62;animation-delay:-0.27s;animation-duration:1.48s"></span><span class="xmas-bulb" style="left:76%;top:16%;width:8px;height:8px;--bulb:#f0c14a;animation-delay:-0.74s;animation-duration:1.71s"></span><span class="xmas-bulb" style="left:22%;top:48%;width:10px;height:10px;--bulb:#3d92f0;animation-delay:-1.21s;animation-duration:1.94s"></span><span class="xmas-bulb" style="left:38%;top:61%;width:8px;height:8px;--bulb:#e23b3b;animation-delay:-1.68s;animation-duration:1.27s"></span><span class="xmas-bulb" style="left:54%;top:44%;width:11px;height:11px;--bulb:#2fce62;animation-delay:-2.15s;animation-duration:1.50s"></span><span class="xmas-bulb" style="left:71%;top:52%;width:9px;height:9px;--bulb:#f0c14a;animation-delay:-0.22s;animation-duration:1.73s"></span><span class="xmas-bulb" style="left:84%;top:46%;width:12px;height:12px;--bulb:#3d92f0;animation-delay:-0.69s;animation-duration:1.96s"></span><span class="xmas-bulb" style="left:16%;top:72%;width:9px;height:9px;--bulb:#e23b3b;animation-delay:-1.16s;animation-duration:1.29s"></span><span class="xmas-bulb" style="left:31%;top:86%;width:11px;height:11px;--bulb:#2fce62;animation-delay:-1.63s;animation-duration:1.52s"></span><span class="xmas-bulb" style="left:47%;top:93%;width:8px;height:8px;--bulb:#f0c14a;animation-delay:-2.10s;animation-duration:1.75s"></span><span class="xmas-bulb" style="left:62%;top:78%;width:12px;height:12px;--bulb:#3d92f0;animation-delay:-0.17s;animation-duration:1.98s"></span><span class="xmas-bulb" style="left:78%;top:88%;width:9px;height:9px;--bulb:#e23b3b;animation-delay:-0.64s;animation-duration:1.31s"></span><span class="xmas-bulb" style="left:88%;top:67%;width:10px;height:10px;--bulb:#2fce62;animation-delay:-1.11s;animation-duration:1.54s"></span> <span class="xmas-flake" style="left:4%;animation-delay:-0.00s;animation-duration:9s;font-size:11px">❄</span>
+<span class="xmas-flake" style="left:11%;animation-delay:-0.65s;animation-duration:10s;font-size:14px">❄</span>
+<span class="xmas-flake" style="left:18%;animation-delay:-1.30s;animation-duration:11s;font-size:17px">❄</span>
+<span class="xmas-flake" style="left:25%;animation-delay:-1.95s;animation-duration:12s;font-size:20px">❄</span>
+<span class="xmas-flake" style="left:32%;animation-delay:-2.60s;animation-duration:13s;font-size:11px">❄</span>
+<span class="xmas-flake" style="left:39%;animation-delay:-3.25s;animation-duration:14s;font-size:14px">❄</span>
+<span class="xmas-flake" style="left:46%;animation-delay:-3.90s;animation-duration:9s;font-size:17px">❄</span>
+<span class="xmas-flake" style="left:53%;animation-delay:-4.55s;animation-duration:10s;font-size:20px">❄</span>
+<span class="xmas-flake" style="left:60%;animation-delay:-5.20s;animation-duration:11s;font-size:11px">❄</span>
+<span class="xmas-flake" style="left:67%;animation-delay:-5.85s;animation-duration:12s;font-size:14px">❄</span>
+<span class="xmas-flake" style="left:74%;animation-delay:-6.50s;animation-duration:13s;font-size:17px">❄</span>
+<span class="xmas-flake" style="left:81%;animation-delay:-7.15s;animation-duration:14s;font-size:20px">❄</span>
+<span class="xmas-flake" style="left:88%;animation-delay:-7.80s;animation-duration:9s;font-size:11px">❄</span>
+<span class="xmas-flake" style="left:95%;animation-delay:-8.45s;animation-duration:10s;font-size:14px">❄</span>
+<span class="xmas-flake" style="left:2%;animation-delay:-0.10s;animation-duration:11s;font-size:17px">❄</span>
+<span class="xmas-flake" style="left:9%;animation-delay:-0.75s;animation-duration:12s;font-size:20px">❄</span>
+</div>
+<audio id="lager-bgm-audio" loop="" muted="" playsinline="" preload="none" src="assets/audio/xmas.mp3?v=1795599196"></audio>
+<button aria-pressed="false" class="xmas-music-btn" id="xmas-music-btn" type="button">Musik aus</button>
+<script>
+(function () {
+    var audio = document.getElementById('lager-bgm-audio');
+    var btn = document.getElementById('xmas-music-btn');
+    if (!audio || !btn) return;
+    audio.volume = 0.28;
+    function muted() {
+        try { return localStorage.getItem('lager_bgm_muted') === '1'; } catch (e) { return false; }
+    }
+    function sync() {
+        var off = muted();
+        btn.textContent = off ? 'Musik an' : 'Musik aus';
+        btn.setAttribute('aria-pressed', off ? 'true' : 'false');
+    }
+    function tryPlay() {
+        if (muted()) return;
+        var p = audio.play();
+        if (p && p.catch) p.catch(function () {});
+    }
+    sync();
+    tryPlay();
+    function unlock() {
+        document.removeEventListener('pointerdown', unlock, true);
+        tryPlay();
+    }
+    document.addEventListener('pointerdown', unlock, true);
+    btn.addEventListener('click', function () {
+        if (muted()) {
+            try { localStorage.removeItem('lager_bgm_muted'); } catch (e) {}
+            tryPlay();
+        } else {
+            try { localStorage.setItem('lager_bgm_muted', '1'); } catch (e) {}
+            try { audio.pause(); } catch (e) {}
+        }
+        sync();
+    });
+})();
+</script>
+<div aria-hidden="true" class="lager-bg-lager-image"></div>
+<div aria-hidden="false" id="lager-top-header-front"></div>
+<div aria-hidden="false" id="lager-right-col-front"></div>
+<div class="lager-content-stage">
+<canvas id="ember-canvas"></canvas>
+<div class="lager-redesign-root lager-container lager-glory-theme markt-preview-root lager-classic-screen" id="game-wrapper">
+<div id="top-header">
+<div class="header-left-side">
+<div class="user-info-box">
+      User: <span id="lbl-username">Gladiator</span>
+       |  Rang: <span class="stat-val" id="lbl-rank">550</span>
+</div>
+<div class="currency-bar">
+<div class="currency-item" title="Silber">
+<img alt="Silber" src="/captured/assets/1a40d52b48e11e1f0bf5cf0f.webp"/>
+<span class="currency-label">Silber</span>
+<span class="currency-val stat-val" id="val-silver">976,20</span>
+</div>
+<div class="currency-item" title="Gold">
+<img alt="Gold" src="/captured/assets/f76b8f48abc13e301da06081.webp"/>
+<span class="currency-label">Gold</span>
+<span class="currency-val stat-val" id="val-gold">4.537</span>
+</div>
+<div class="currency-item" title="Jackpot">
+<img alt="Jackpot" src="/captured/assets/d326e4d746cc9a65940663fc.webp"/>
+<span class="currency-label">Jackpot</span>
+<span class="currency-val stat-val" id="val-jackpot">0,02</span>
+</div>
+</div>
+</div>
+<div class="header-logo-container">
+<video aria-label="Legends of Glory" disablepictureinpicture="" id="header-logo-xmas" loop="" muted="" playsinline="" preload="none" src="assets/images/logo-weihnacht.webm?v=1793452775"></video> <img alt="Legends of Glory" id="header-logo-img" src="/captured/assets/7f6651055d52a24886b6e158.webp"/>
+</div>
+<div class="header-links-box">
+<div class="header-link-row">
+<span class="link-prefix">[N]</span>
+<a class="link-text" href="/index.php?page=nachrichten">Keine Nachrichten</a>
+</div>
+<div class="header-link-row">
+<span class="link-prefix">[S]</span>
+<a class="link-text" href="/index.php?page=nachrichten#msg-compose">Nachrichten schreiben</a>
+</div>
+<div class="header-link-subrow">
+<a class="header-link-btn" href="/index.php?page=hilfe">[Hilfe]</a>
+<a class="header-forum-text" href="https://discord.gg/2gCpzurVUu" rel="noopener noreferrer" target="_blank">[Discord]</a>
+<span class="header-forum-text">ID:1941</span>
+</div>
+<div class="header-link-subrow lager-server-line">
+<span class="header-forum-text">Server: Global Europa</span>
+</div>
+</div>
+</div>
+<nav id="nav-bar">
+<a class="nav-tab" href="/index.php?page=lager">LAGERSTÄTTE</a>
+<a class="nav-tab active" href="/index.php?page=markt&amp;cat=items">MARKT</a>
+<a class="nav-tab" href="/index.php?page=liga">KAMPFPLÄTZE</a>
+<a class="nav-tab" href="/index.php?page=bank">BANK</a>
+<a class="nav-tab" href="/index.php?page=katakomben">KATAKOMBEN</a>
+<a class="nav-tab" href="/index.php?page=rank">RANGLISTE</a>
+<a class="nav-tab" href="/index.php?page=editor">EDITOR</a>
+<a class="nav-tab" href="/index.php?page=logout" style="color:#ff6060">LOGOUT</a>
+</nav>
+<div id="prepare-banner">MARKTPLATZ:<div class="help-icon">?</div></div>
+<div class="markt-main-frame" id="main-frame">
+<div class="market-wrapper markt-glory-theme markt-classic-theme">
+<div class="markt-classic-header markt-classic-header-merchant">
+<div class="markt-classic-header-text">
+<div class="markt-classic-welcome-title">WILLKOMMEN AUF DEM MARKTPLATZ</div>
+<div class="markt-classic-welcome-desc">
+                Hier beim Händler erhältst Du Legierungen, Waffen und Rüstungen zum Festpreis.<br/>
+                Beim Feilschen kannst Du erlesene Utensilien für Deinen Gladiator ersteigern.            </div>
+</div>
+<div class="markt-classic-mode-btns">
+<button class="markt-mode-btn is-active" id="markt-mode-merchant" onclick="switchMarktView('merchant')" title="HÄNDLER" type="button">
+<span class="markt-mode-btn-icon"><img alt="" src="/captured/assets/f76b8f48abc13e301da06081.webp"/></span>
+<span class="markt-mode-btn-label">HÄNDLER</span>
+</button>
+<button class="markt-mode-btn" id="markt-mode-auction" onclick="switchMarktView('auction')" title="FEILSCHEN" type="button">
+<span class="markt-mode-btn-icon"><img alt="" src="/captured/assets/ebbe956cd15a68b5bcadc3b9.webp"/></span>
+<span class="markt-mode-btn-label">FEILSCHEN</span>
+</button>
+</div>
+</div>
+<div class="markt-merchant-bar" id="markt-context-bar">
+        DER HÄNDLER HAT DERZEIT FOLGENDE AUSWAHL:    </div>
+<div aria-hidden="true" class="market-header-box" style="display:none;">
+<div class="header-text">
+<div class="header-title">WILLKOMMEN AUF DEM MARKTPLATZ</div>
+<div class="header-desc">
+                Hier beim Händler erhältst Du Legierungen, Waffen und Rüstungen zum Festpreis.<br/>
+                Beim Feilschen kannst Du erlesene Utensilien für Deinen Gladiator ersteigern.            </div>
+</div>
+<div class="header-buttons"></div>
+</div>
+<div class="market-doppler-banner" role="status">
+            Doppler aktiv: 25 % Rabatt auf alle Sofortkäufe beim Händler.        </div>
+<div class="market-tabs">
+<a class="m-tab" href="/index.php?page=markt&amp;cat=gold_waffen">GOLDWAFFEN</a>
+<a class="m-tab m-tab-active" href="/index.php?page=markt&amp;cat=gold_ruestung">GOLDRÜSTUNGEN</a>
+<a class="m-tab" href="/index.php?page=markt&amp;cat=platin_waffen">PLATINWAFFEN</a>
+<a class="m-tab" href="/index.php?page=markt&amp;cat=platin_ruestung">PLATINRÜSTUNGEN</a>
+<a class="m-tab" href="/index.php?page=markt&amp;cat=items">ITEMS</a>
+<a class="m-tab" href="/index.php?page=markt&amp;cat=silber_waffen">SILBERWAFFEN</a>
+<a class="m-tab" href="/index.php?page=markt&amp;cat=silber_ruestung">SILBERRÜSTUNGEN</a>
+<a class="m-tab" href="/index.php?page=markt&amp;cat=gladiatoren">GLADIATOREN</a>
+</div>
+<div class="market-content">
+<div class="market-shop-grid">
+<div class="market-shop-row market-shop-row-classic" id="market-item-3">
+<div class="market-shop-icon">
+<img alt="" src="/captured/assets/bb044e37105166b4074269e5.png"/>
+</div>
+<div class="market-shop-main">
+<div class="market-shop-title-row">
+<h3 class="market-shop-name" data-i18n-src="Gold Harnisch">Gold Harnisch</h3>
+<div aria-hidden="true" class="market-shop-stars is-gold"><span class="market-shop-star is-lit"></span><span class="market-shop-star is-lit"></span><span class="market-shop-star is-lit"></span><span class="market-shop-star is-lit"></span><span class="market-shop-star is-lit"></span><span class="market-shop-star is-lit"></span><span class="market-shop-star is-lit"></span></div> </div>
+<div class="market-shop-desc">Gold Brust-Rüstung: Der Gold Harnisch schützt Deinen Oberkörper mit edlem Goldblech. Im Vergleich zur Silberrüstung ist die Goldrüstung 50% stärker. Nach Erwerb des Harnischs wird dieser sofort aktiv.</div>
+</div>
+<div class="market-shop-side">
+<div class="market-shop-stat-line">Schutz: 560</div>
+<div class="market-shop-price-line gold">
+                            Preis: <span class="market-price-wrap"><span class="market-price-line"><span class="market-price-base"><s>15.000</s></span> <span class="market-price-final">11.250 GOLD</span></span><span class="market-doppler-badge">-25% Doppler</span></span> </div>
+<div class="market-shop-actions">
+<button class="market-buy-btn market-buy-btn-secondary weapon-info-open" data-weapon-desc="Gold Brust-Rüstung: Der Gold Harnisch schützt Deinen Oberkörper mit edlem Goldblech. Im Vergleich zur Silberrüstung ist die Goldrüstung 50% stärker. Nach Erwerb des Harnischs wird dieser sofort aktiv." data-weapon-img="assets/images/items/armor/gold_harnisch.png" data-weapon-title="Gold Harnisch" type="button">MEHR INFOS</button>
+<form class="market-shop-buy-form" method="POST">
+<input name="action" type="hidden" value="buy"/>
+<input name="item_id" type="hidden" value="3"/>
+<button class="market-buy-btn market-buy-btn-primary" title="Kaufen" type="submit">JETZT ERWERBEN</button>
+</form>
+<button class="market-buy-btn market-buy-btn-secondary" onclick="switchMarktView('auction')" title="FEILSCHEN" type="button">UM HÖHERWERTIGES FEILSCHEN</button>
+</div>
+</div>
+</div>
+<div class="market-shop-row market-shop-row-classic" id="market-item-6">
+<div class="market-shop-icon">
+<img alt="" src="/captured/assets/955339fa9f6432be4ae090e0.png"/>
+</div>
+<div class="market-shop-main">
+<div class="market-shop-title-row">
+<h3 class="market-shop-name" data-i18n-src="Gold Helm">Gold Helm</h3>
+<div aria-hidden="true" class="market-shop-stars is-gold"><span class="market-shop-star is-lit"></span><span class="market-shop-star is-lit"></span><span class="market-shop-star is-lit"></span><span class="market-shop-star is-lit"></span><span class="market-shop-star is-lit"></span><span class="market-shop-star is-lit"></span><span class="market-shop-star is-lit"></span></div> </div>
+<div class="market-shop-desc">Gold Helm-Rüstung: Schütze vor allem Deinen Kopf mit einem starken Goldhelm. Eine Kopfverletzung kann schnell zum Tode führen oder Dich stark in Deiner Kampfkraft beeinträchtigen. Im Vergleich zur Silberrüstung ist die Goldrüstung 50% stärker. Nach Erwerb des Helms wird dieser sofort aktiv.</div>
+</div>
+<div class="market-shop-side">
+<div class="market-shop-stat-line">Schutz: 370</div>
+<div class="market-shop-price-line gold">
+                            Preis: <span class="market-price-wrap"><span class="market-price-line"><span class="market-price-base"><s>8.000</s></span> <span class="market-price-final">6.000 GOLD</span></span><span class="market-doppler-badge">-25% Doppler</span></span> </div>
+<div class="market-shop-actions">
+<button class="market-buy-btn market-buy-btn-secondary weapon-info-open" data-weapon-desc="Gold Helm-Rüstung: Schütze vor allem Deinen Kopf mit einem starken Goldhelm. Eine Kopfverletzung kann schnell zum Tode führen oder Dich stark in Deiner Kampfkraft beeinträchtigen. Im Vergleich zur Silberrüstung ist die Goldrüstung 50% stärker. Nach Erwerb des Helms wird dieser sofort aktiv." data-weapon-img="assets/images/items/armor/gold_helm.png" data-weapon-title="Gold Helm" type="button">MEHR INFOS</button>
+<form class="market-shop-buy-form" method="POST">
+<input name="action" type="hidden" value="buy"/>
+<input name="item_id" type="hidden" value="6"/>
+<button class="market-buy-btn market-buy-btn-primary" title="Kaufen" type="submit">JETZT ERWERBEN</button>
+</form>
+<button class="market-buy-btn market-buy-btn-secondary" onclick="switchMarktView('auction')" title="FEILSCHEN" type="button">UM HÖHERWERTIGES FEILSCHEN</button>
+</div>
+</div>
+</div>
+<div class="market-shop-row market-shop-row-classic" id="market-item-7">
+<div class="market-shop-icon">
+<img alt="" src="/captured/assets/4083a090179e17a85bffe776.png"/>
+</div>
+<div class="market-shop-main">
+<div class="market-shop-title-row">
+<h3 class="market-shop-name" data-i18n-src="Gold Armschutz">Gold Armschutz</h3>
+<div aria-hidden="true" class="market-shop-stars is-gold"><span class="market-shop-star is-lit"></span><span class="market-shop-star is-lit"></span><span class="market-shop-star is-lit"></span><span class="market-shop-star is-lit"></span><span class="market-shop-star is-lit"></span><span class="market-shop-star is-lit"></span><span class="market-shop-star is-lit"></span></div> </div>
+<div class="market-shop-desc">Gold Armschutz-Rüstung: Der Gold Armschutz schützt Deine Arme mit edlem Gold. Im Vergleich zur Silberrüstung ist die Goldrüstung 50% stärker. Nach Erwerb des Armschutzes wird dieser sofort aktiv.</div>
+</div>
+<div class="market-shop-side">
+<div class="market-shop-stat-line">Schutz: 320</div>
+<div class="market-shop-price-line gold">
+                            Preis: <span class="market-price-wrap"><span class="market-price-line"><span class="market-price-base"><s>14.000</s></span> <span class="market-price-final">10.500 GOLD</span></span><span class="market-doppler-badge">-25% Doppler</span></span> </div>
+<div class="market-shop-actions">
+<button class="market-buy-btn market-buy-btn-secondary weapon-info-open" data-weapon-desc="Gold Armschutz-Rüstung: Der Gold Armschutz schützt Deine Arme mit edlem Gold. Im Vergleich zur Silberrüstung ist die Goldrüstung 50% stärker. Nach Erwerb des Armschutzes wird dieser sofort aktiv." data-weapon-img="assets/images/items/armor/gold_armschutz.png" data-weapon-title="Gold Armschutz" type="button">MEHR INFOS</button>
+<form class="market-shop-buy-form" method="POST">
+<input name="action" type="hidden" value="buy"/>
+<input name="item_id" type="hidden" value="7"/>
+<button class="market-buy-btn market-buy-btn-primary" title="Kaufen" type="submit">JETZT ERWERBEN</button>
+</form>
+<button class="market-buy-btn market-buy-btn-secondary" onclick="switchMarktView('auction')" title="FEILSCHEN" type="button">UM HÖHERWERTIGES FEILSCHEN</button>
+</div>
+</div>
+</div>
+<div class="market-shop-row market-shop-row-classic" id="market-item-35">
+<div class="market-shop-icon">
+<img alt="" src="/captured/assets/c2a568055aa1b8043a1c14be.png"/>
+</div>
+<div class="market-shop-main">
+<div class="market-shop-title-row">
+<h3 class="market-shop-name" data-i18n-src="Gold Schild">Gold Schild</h3>
+<div aria-hidden="true" class="market-shop-stars is-gold"><span class="market-shop-star is-lit"></span><span class="market-shop-star is-lit"></span><span class="market-shop-star is-lit"></span><span class="market-shop-star is-lit"></span><span class="market-shop-star is-lit"></span><span class="market-shop-star is-lit"></span><span class="market-shop-star is-lit"></span></div> </div>
+<div class="market-shop-desc">Gold Schild-Rüstung: Der Schild ist der stärkste Schutz überhaupt für Dich im Kampf. Er hält jede Menge Schläge und Angriffe aus. Im Vergleich zur Silberrüstung ist die Goldrüstung 50% stärker. Nach Erwerb des Schilds wird dieser sofort aktiv.</div>
+</div>
+<div class="market-shop-side">
+<div class="market-shop-stat-line">Schutz: 600</div>
+<div class="market-shop-price-line gold">
+                            Preis: <span class="market-price-wrap"><span class="market-price-line"><span class="market-price-base"><s>17.500</s></span> <span class="market-price-final">13.125 GOLD</span></span><span class="market-doppler-badge">-25% Doppler</span></span> </div>
+<div class="market-shop-actions">
+<button class="market-buy-btn market-buy-btn-secondary weapon-info-open" data-weapon-desc="Gold Schild-Rüstung: Der Schild ist der stärkste Schutz überhaupt für Dich im Kampf. Er hält jede Menge Schläge und Angriffe aus. Im Vergleich zur Silberrüstung ist die Goldrüstung 50% stärker. Nach Erwerb des Schilds wird dieser sofort aktiv." data-weapon-img="assets/images/items/armor/goldener_wächter.png" data-weapon-title="Gold Schild" type="button">MEHR INFOS</button>
+<form class="market-shop-buy-form" method="POST">
+<input name="action" type="hidden" value="buy"/>
+<input name="item_id" type="hidden" value="35"/>
+<button class="market-buy-btn market-buy-btn-primary" title="Kaufen" type="submit">JETZT ERWERBEN</button>
+</form>
+<button class="market-buy-btn market-buy-btn-secondary" onclick="switchMarktView('auction')" title="FEILSCHEN" type="button">UM HÖHERWERTIGES FEILSCHEN</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div aria-labelledby="markt-repurchase-modal-title" aria-modal="true" class="lager-ui-dialog-overlay" id="markt-repurchase-modal" role="dialog" style="display: none;">
+<div class="lager-ui-dialog-box">
+<div class="lager-ui-dialog-head" id="markt-repurchase-modal-title">Erneut kaufen</div>
+<div class="lager-ui-dialog-body" id="markt-repurchase-modal-text"></div>
+<div class="lager-ui-dialog-actions">
+<button class="lager-ui-dialog-btn" id="markt-repurchase-cancel-btn" type="button">SCHLIESSEN</button>
+<button class="lager-ui-dialog-btn" id="markt-repurchase-confirm-btn" type="button">Erneut kaufen</button>
+</div>
+</div>
+</div>
+<div class="modal-overlay" id="intro-modal" style="display: flex; z-index: 10001;">
+<div class="modal-box intro-box">
+<div class="modal-title">WILLKOMMEN AUF DEM MARKTPLATZ</div>
+<div class="intro-text">
+<p>Willkommen beim Händler. Tausche dein Silber und Gold gegen scharfe Klingen und stabile Rüstungen.</p>
+<div class="img-example">
+<img src="/captured/assets/10c0d16b05281e20cf6e01e4.png" style="width:30px; margin-right:10px;"/>
+<img src="/captured/assets/53554000b23bb03a7bfe4479.png" style="width:30px;"/>
+<p style="font-size:10px; color:#888;">Zahle mit Gold oder Silber</p>
+</div>
+<ul>
+<li><strong>Händler-Angebote:</strong> Rechts findest du Waren vom Händler zum Festpreis. Das Angebot wechselt regelmäßig.</li>
+<li><strong>Inventar:</strong> Im Inventar (Lagerstätte) verwaltest du deine Items und legst Vorräte in den Gürtel.</li>
+<li><strong>Auktionen:</strong> Wer das Besondere sucht, sollte sein Glück bei den Auktionen versuchen.</li>
+</ul>
+<p style="margin-top:10px; color:#aaa; font-size:12px;">Sei schlau, handle weise!</p>
+</div>
+<div class="modal-btn-group" style="flex-direction:column; align-items:center;">
+<button class="modal-btn confirm" onclick="closeIntro()" title="Intro schließen">VERSTANDEN</button>
+<div class="checkbox-container">
+<input id="dontShowIntroAgain" type="checkbox"/>
+<label for="dontShowIntroAgain">Diese Information nicht mehr anzeigen.</label>
+</div>
+</div>
+</div>
+</div>
+<script>
+    var introStorageKey = "hide_markt_intro";
+
+    function checkIntro() {
+        if (false) {
+            return;
+        }
+        if (!localStorage.getItem(introStorageKey)) {
+            document.getElementById('intro-modal').style.display = 'flex';
+        }
+    }
+
+    function closeIntro() {
+        var checkbox = document.getElementById('dontShowIntroAgain');
+        if (checkbox && checkbox.checked) {
+            localStorage.setItem(introStorageKey, 'true');
+        }
+        document.getElementById('intro-modal').style.display = 'none';
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+        checkIntro();
+    });
+
+    (function initMarktRepurchaseConfirm() {
+        var tpl = "Du besitzt „%s“ bereits. Wirklich erneut kaufen? Der Gegenstand wird auf Level 1 und 100 % Haltbarkeit zurückgesetzt.";
+        var goldDropTpl = "Du besitzt die Goldwaffe „%%GOLD%%“. Wenn du „%%SILVER%%“ kaufst, verschwindet die Goldwaffe. Wirklich kaufen?";
+        var marktRepurchaseRetry = null;
+        var marktGoldDropRetry = null;
+        var marktPlatinGateNotice = null;
+        var marktRepurchaseI18n = {
+            titleRepurchase: "Erneut kaufen",
+            btnRepurchase: "Erneut kaufen",
+            titleGoldDrop: "Goldwaffe ersetzen",
+            btnGoldDrop: "KAUFEN",
+            btnCancel: "SCHLIESSEN"        };
+        var pendingForm = null;
+        var pendingConfirmField = 'confirm_repurchase';
+
+        function marktFormNeedsRepurchaseConfirm(form) {
+            if (!form || !form.getAttribute) return false;
+            return form.getAttribute('data-equipment-repurchase') === '1'
+                || form.getAttribute('data-silver-repurchase') === '1';
+        }
+
+        function marktFormNeedsGoldDropConfirm(form) {
+            if (!form || !form.getAttribute) return false;
+            return form.getAttribute('data-gold-drop') === '1';
+        }
+
+        function marktGoldDropMessage(form, fallbackSilver, fallbackGold) {
+            var custom = form && form.getAttribute ? String(form.getAttribute('data-replace-msg') || '') : '';
+            if (custom !== '') return custom;
+            var silver = String((form && form.getAttribute && form.getAttribute('data-item-name')) || fallbackSilver || '?');
+            var gold = String((form && form.getAttribute && form.getAttribute('data-gold-name')) || fallbackGold || '?');
+            return String(goldDropTpl || '').replace('%%GOLD%%', gold).replace('%%SILVER%%', silver);
+        }
+
+        function marktRepurchaseMessage(form, fallbackName) {
+            var n = String((form && form.getAttribute && form.getAttribute('data-item-name')) || fallbackName || '?');
+            if (tpl.indexOf('%s') >= 0) return tpl.replace('%s', n);
+            return tpl;
+        }
+
+        function marktConfirmModalEl() {
+            var modal = document.getElementById('markt-repurchase-modal');
+            if (modal && modal.parentNode !== document.body) {
+                document.body.appendChild(modal);
+            }
+            return modal;
+        }
+
+        function closeMarktRepurchaseModal() {
+            var modal = marktConfirmModalEl();
+            if (modal) {
+                modal.style.display = 'none';
+                modal.classList.remove('is-open');
+            }
+            pendingForm = null;
+            pendingConfirmField = 'confirm_repurchase';
+        }
+
+        function setMarktConfirmVisible(on) {
+            var okBtn = document.getElementById('markt-repurchase-confirm-btn');
+            if (okBtn) okBtn.style.display = on ? '' : 'none';
+        }
+
+        function openMarktPlatinGateModal(title, message) {
+            pendingForm = null;
+            pendingConfirmField = 'confirm_repurchase';
+            setMarktConfirmVisible(false);
+            var titleEl = document.getElementById('markt-repurchase-modal-title');
+            var textEl = document.getElementById('markt-repurchase-modal-text');
+            var modal = marktConfirmModalEl();
+            if (titleEl) titleEl.textContent = title || 'Platin';
+            if (textEl && modal) {
+                textEl.textContent = message || '';
+                modal.style.display = 'flex';
+                modal.style.zIndex = '10150';
+                modal.classList.add('is-open');
+            }
+        }
+
+        function openMarktRepurchaseModal(form, itemName) {
+            if (!form) return;
+            pendingForm = form;
+            pendingConfirmField = 'confirm_repurchase';
+            setMarktConfirmVisible(true);
+            var titleEl = document.getElementById('markt-repurchase-modal-title');
+            var okBtn = document.getElementById('markt-repurchase-confirm-btn');
+            if (titleEl) titleEl.textContent = marktRepurchaseI18n.titleRepurchase;
+            if (okBtn) okBtn.textContent = marktRepurchaseI18n.btnRepurchase;
+            var textEl = document.getElementById('markt-repurchase-modal-text');
+            var modal = marktConfirmModalEl();
+            var msgText = marktRepurchaseMessage(form, itemName);
+            if (textEl && modal) {
+                textEl.textContent = msgText;
+                modal.style.display = 'flex';
+                modal.style.zIndex = '10150';
+                modal.classList.add('is-open');
+                return;
+            }
+            if (window.lagerUiConfirm) {
+                window.lagerUiConfirm(msgText).then(function(ok) {
+                    if (ok) submitMarktRepurchaseConfirmed();
+                    else closeMarktRepurchaseModal();
+                });
+                return;
+            }
+            submitMarktRepurchaseConfirmed();
+        }
+
+        function openMarktGoldDropModal(form, silverName, goldName) {
+            if (!form) return;
+            pendingForm = form;
+            pendingConfirmField = 'confirm_gold_drop';
+            setMarktConfirmVisible(true);
+            var titleEl = document.getElementById('markt-repurchase-modal-title');
+            var okBtn = document.getElementById('markt-repurchase-confirm-btn');
+            if (titleEl) titleEl.textContent = (form.getAttribute && form.getAttribute('data-replace-title')) || marktRepurchaseI18n.titleGoldDrop;
+            if (okBtn) okBtn.textContent = marktRepurchaseI18n.btnGoldDrop;
+            var textEl = document.getElementById('markt-repurchase-modal-text');
+            var modal = marktConfirmModalEl();
+            var msgText = marktGoldDropMessage(form, silverName, goldName);
+            if (textEl && modal) {
+                textEl.textContent = msgText;
+                modal.style.display = 'flex';
+                modal.style.zIndex = '10150';
+                modal.classList.add('is-open');
+                return;
+            }
+            if (window.lagerUiConfirm) {
+                window.lagerUiConfirm(msgText).then(function(ok) {
+                    if (ok) submitMarktRepurchaseConfirmed();
+                    else closeMarktRepurchaseModal();
+                });
+                return;
+            }
+            submitMarktRepurchaseConfirmed();
+        }
+
+        function submitMarktRepurchaseConfirmed() {
+            if (!pendingForm) return;
+            var form = pendingForm;
+            var confirmField = pendingConfirmField || 'confirm_repurchase';
+            closeMarktRepurchaseModal();
+            if (!form.querySelector('input[name="' + confirmField + '"]')) {
+                var inp = document.createElement('input');
+                inp.type = 'hidden';
+                inp.name = confirmField;
+                inp.value = '1';
+                form.appendChild(inp);
+            }
+            form.submit();
+        }
+
+        function findMarktBuyFormByItemId(itemId) {
+            var idStr = String(itemId || '');
+            if (!idStr) return null;
+            var inputs = document.querySelectorAll('form input[name="item_id"]');
+            for (var i = 0; i < inputs.length; i++) {
+                if (String(inputs[i].value || '') !== idStr) continue;
+                var form = inputs[i].closest ? inputs[i].closest('form') : null;
+                if (form) return form;
+            }
+            return null;
+        }
+
+        function resolveSubmitForm(target) {
+            if (!target) return null;
+            if (target.tagName === 'FORM') return target;
+            return target.closest ? target.closest('form') : null;
+        }
+
+        document.addEventListener('submit', function(e) {
+            var form = resolveSubmitForm(e.target);
+            if (!form) return;
+            var actionInput = form.querySelector('input[name="action"]');
+            if (!actionInput || String(actionInput.value || '') !== 'buy') return;
+            if (form.getAttribute('data-platin-gate') === '1') {
+                e.preventDefault();
+                e.stopPropagation();
+                openMarktPlatinGateModal(form.getAttribute('data-platin-gate-title') || '', form.getAttribute('data-platin-gate-msg') || '');
+                return;
+            }
+            if (marktFormNeedsGoldDropConfirm(form)) {
+                e.preventDefault();
+                e.stopPropagation();
+                openMarktGoldDropModal(form, form.getAttribute('data-item-name') || '', form.getAttribute('data-gold-name') || '');
+                return;
+            }
+            if (!marktFormNeedsRepurchaseConfirm(form)) return;
+            e.preventDefault();
+            e.stopPropagation();
+            openMarktRepurchaseModal(form, form.getAttribute('data-item-name') || '');
+        }, true);
+
+        function runMarktRepurchaseRetryOnLoad() {
+            if (marktPlatinGateNotice && marktPlatinGateNotice.message) {
+                openMarktPlatinGateModal(marktPlatinGateNotice.title || '', marktPlatinGateNotice.message || '');
+                return;
+            }
+            if (marktGoldDropRetry && marktGoldDropRetry.item_id) {
+                var goldForm = findMarktBuyFormByItemId(marktGoldDropRetry.item_id);
+                if (goldForm) {
+                    openMarktGoldDropModal(goldForm, marktGoldDropRetry.name || '', marktGoldDropRetry.gold_name || '');
+                }
+                return;
+            }
+            if (!marktRepurchaseRetry || !marktRepurchaseRetry.item_id) return;
+            var retryForm = findMarktBuyFormByItemId(marktRepurchaseRetry.item_id);
+            if (!retryForm) return;
+            openMarktRepurchaseModal(retryForm, marktRepurchaseRetry.name || retryForm.getAttribute('data-item-name') || '');
+        }
+
+        function initRepurchaseUi() {
+            var okBtn = document.getElementById('markt-repurchase-confirm-btn');
+            var cancelBtn = document.getElementById('markt-repurchase-cancel-btn');
+            if (okBtn) okBtn.addEventListener('click', submitMarktRepurchaseConfirmed);
+            if (cancelBtn) cancelBtn.addEventListener('click', closeMarktRepurchaseModal);
+            runMarktRepurchaseRetryOnLoad();
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initRepurchaseUi);
+        } else {
+            initRepurchaseUi();
+        }
+    })();
+</script>
+<div class="modal-overlay" id="confirm-modal" style="display:none; z-index: 10002;">
+<div class="modal-box">
+<div class="modal-title" id="confirm-modal-title">Rezept freischalten</div>
+<div id="confirm-modal-content" style="font-size:12px; margin:10px 0;">Rezept freischalten?</div>
+<div class="modal-btn-group" style="gap:8px;">
+<button class="modal-btn confirm" onclick="confirmUnlockRecipe()" title="Rezept freischalten">FREISCHALTEN</button>
+<button class="modal-btn cancel" onclick="closeConfirmModal()" title="Abbrechen">ABBRECHEN</button>
+</div>
+</div>
+</div>
+<script>
+function switchMarktView(mode) {
+    if (mode === 'auction') {
+        window.location.href = 'index.php?page=auktionshaus';
+    }
+}
+</script>
+</div><!-- #main-frame -->
+<div class="lager-chrome-below lager-chrome-below--child" id="lager-chrome-below">
+<div id="market-box">
+<div class="market-kicker">WAFFEN UND RÜSTUNGEN FINDEST DU AUF DEM MARKTPLATZ</div>
+<span class="market-text">MEHR AUSRÜSTUNGEN GIBT ES IM MARKTPLATZ</span>
+<a class="market-btn-plank" href="/index.php?page=markt&amp;cat=items">ZUM MARKTPLATZ</a>
+</div>
+<footer class="lager-legal-footer" id="game-footer">
+<span class="lager-legal-copy">© 2026 Legends of Glory</span>
+<span class="lager-legal-sep">|</span>
+<a href="/index.php?page=advent">ADVENTSKALENDER</a>
+<span class="lager-legal-sep">|</span>
+<a href="/index.php?page=lager&amp;bulletin=1" id="lager-bulletin-footer-link">NEWS</a>
+<span class="lager-legal-sep">|</span>
+<a href="/impressum.php" rel="noopener noreferrer" target="_blank">IMPRESSUM</a>
+<span class="lager-legal-sep">|</span>
+<a href="/agb.php" rel="noopener noreferrer" target="_blank">AGB</a>
+<span class="lager-legal-sep">|</span>
+<a href="/datenschutz.php" rel="noopener noreferrer" target="_blank">DATENSCHUTZ</a>
+<span class="lager-legal-sep">|</span>
+<a href="/widerruf.php" rel="noopener noreferrer" target="_blank">WIDERRUFSBELEHRUNG</a>
+<span class="lager-legal-sep">|</span>
+<a href="/index.php?page=markt&amp;cat=gold_ruestung#" id="lager-chatmod-apply-open">BEWERBUNGEN</a>
+<span class="lager-legal-sep">|</span>
+<a class="lager-skin-toggle" href="/index.php?page=markt&amp;cat=gold_ruestung&amp;glory_skin=dark">DESIGN: DUNKEL</a>
+<span class="lager-legal-sep">|</span>
+<span class="lager-legal-stat">REGISTRIERT: 1062</span>
+<span class="lager-legal-sep">|</span>
+<span class="lager-legal-stat">ONLINE: 1</span>
+<span class="lager-legal-sep">|</span>
+<script>window.SITE_LANG="de";window.GAME_I18N_TEXT={"Brandtrank":"Firebomb","3Wurf":"Arma Praesterno","Rufrolle Löwe":"Slogan from the Patronous","Rufrolle Bär":"Defensor's Slogan","Verwandlungstrank":"Seaquoiadendron Giganteum","Magnus Peitsche":"Magnus Whip","Netztrank":"Pricus Net","Schlaftrank":"Poppy Potion","Blendtrank":"Blinding Potion","Reichweitenöl (+3 m)":"Longus Amulet","Reichweitenöl (+6 m)":"Praelongus Amulet","Schwacher Schlaftrank":"Weak Poppy Potion","Staub":"Versus Blinding Powder"};</script>
+<script src="/captured/assets/fc4707f987845e76c63ad376.js"></script>
+<div class="footer-lang footer-lang--dnd footer-lang--flags" data-current-lang="de" data-lang-dnd-bound="1" title="Flagge auf die aktuelle ziehen oder anklicken">
+<div class="footer-lang-dropzone footer-lang-flags-row" role="list">
+<a class="footer-lang-chip is-current" data-site-lang="de" draggable="true" href="/index.php?page=markt&amp;lang=de" role="listitem" title="Deutsch">
+<img alt="Deutsch" class="footer-lang-flag-img" height="14" src="/captured/assets/4f667ab1680a99fe2ccb0eba.svg" title="Deutsch" width="20"/> </a>
+<a class="footer-lang-chip" data-site-lang="en" draggable="true" href="/index.php?page=markt&amp;lang=en" role="listitem" title="English">
+<img alt="English" class="footer-lang-flag-img" height="14" src="/captured/assets/262753666423ba4f86dd1eab.svg" title="English" width="20"/> </a>
+<a class="footer-lang-chip" data-site-lang="es" draggable="true" href="/index.php?page=markt&amp;lang=es" role="listitem" title="Español">
+<img alt="Español" class="footer-lang-flag-img" height="14" src="/captured/assets/ca7a5c00dad2d1dcf0f2341e.svg" title="Español" width="20"/> </a>
+<a class="footer-lang-chip" data-site-lang="tr" draggable="true" href="/index.php?page=markt&amp;lang=tr" role="listitem" title="Türkçe">
+<img alt="Türkçe" class="footer-lang-flag-img" height="14" src="/captured/assets/3275f380fcf458c03a06229c.svg" title="Türkçe" width="20"/> </a>
+<a class="footer-lang-chip" data-site-lang="fr" draggable="true" href="/index.php?page=markt&amp;lang=fr" role="listitem" title="Français">
+<img alt="Français" class="footer-lang-flag-img" height="14" src="/captured/assets/0f9fc35bfab3776fdc8bd6f7.svg" title="Français" width="20"/> </a>
+<a class="footer-lang-chip" data-site-lang="pl" draggable="true" href="/index.php?page=markt&amp;lang=pl" role="listitem" title="Polski">
+<img alt="Polski" class="footer-lang-flag-img" height="14" src="/captured/assets/b783368642b4381f0efbfb3f.svg" title="Polski" width="20"/> </a>
+<a class="footer-lang-chip" data-site-lang="ru" draggable="true" href="/index.php?page=markt&amp;lang=ru" role="listitem" title="Русский">
+<img alt="Русский" class="footer-lang-flag-img" height="14" src="/captured/assets/9c1f92378a2c74100ff3ec9a.svg" title="Русский" width="20"/> </a>
+</div>
+</div>
+<script src="/captured/assets/dda47bc3e0bc8b560b46a2b1.js"></script>
+<style>
+.footer-lang--flags {
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    margin-left: 2px;
+}
+.footer-lang-flags-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    padding: 1px 4px;
+    border: 1px dashed transparent;
+    border-radius: 5px;
+    min-height: 18px;
+}
+.footer-lang-flags-row.is-drop-target {
+    border-color: #f0d878;
+    background: rgba(201, 169, 98, 0.18);
+}
+.footer-lang-chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 16px;
+    padding: 0;
+    border-radius: 2px;
+    border: 1px solid rgba(201, 169, 98, 0.28);
+    background: rgba(0, 0, 0, 0.28);
+    text-decoration: none;
+    cursor: pointer;
+    overflow: hidden;
+    line-height: 0;
+}
+.footer-lang-chip:not(.is-current) { cursor: grab; }
+.footer-lang-chip:not(.is-current):active { cursor: grabbing; }
+.footer-lang-chip.is-current {
+    border-color: #f0d878;
+    box-shadow: 0 0 0 1px rgba(240, 216, 120, 0.55);
+    cursor: default;
+}
+.footer-lang-chip:hover,
+.footer-lang-chip.is-dragging {
+    border-color: rgba(201, 169, 98, 0.75);
+}
+.footer-lang-flag-img {
+    display: block;
+    width: 20px;
+    height: 14px;
+    object-fit: cover;
+    pointer-events: none;
+}
+#game-footer .footer-lang--flags { margin-left: 4px; }
+</style>
+</footer>
+<style>
+#lager-bulletin-modal.modal-overlay {
+    z-index: 50002;
+    background: rgba(0, 0, 0, 0.78);
+}
+#lager-bulletin-modal .lb-box {
+    position: relative;
+    width: min(640px, 94vw) !important;
+    max-width: 640px !important;
+    max-height: min(90vh, 760px);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    text-align: left !important;
+    background: #312114 !important;
+    border: 2px solid #5e4b35 !important;
+    border-radius: 0 !important;
+    color: #e8dcc4 !important;
+    font-family: Verdana, Geneva, sans-serif !important;
+    padding: 8px 8px 10px !important;
+    box-sizing: border-box;
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.85) !important;
+}
+#lager-bulletin-modal .lb-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 8px;
+    padding: 5px 8px;
+    background: linear-gradient(180deg, #7a3a20 0%, #4a2010 100%);
+    border: 1px solid #8a5030;
+}
+#lager-bulletin-modal .lb-seal {
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    object-fit: contain;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.65));
+}
+#lager-bulletin-modal .lb-head-text { min-width: 0; flex: 1 1 auto; }
+#lager-bulletin-modal .lb-title {
+    margin: 0;
+    font-size: 13px;
+    color: #f0e0c0;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-family: 'Cinzel', serif;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.7);
+}
+#lager-bulletin-modal .lb-lead {
+    margin: 2px 0 0;
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 10px;
+    color: #c9a962;
+}
+#lager-bulletin-modal .lb-hero {
+    position: relative;
+    margin: 0 0 8px;
+    border: 1px solid #6a4028;
+    overflow: hidden;
+    background: linear-gradient(180deg, #24150e 0%, #1a1008 100%);
+    min-height: 118px;
+}
+#lager-bulletin-modal .lb-hero-art {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 150px;
+    object-fit: contain;
+    object-position: center;
+    padding: 8px 10px 4px;
+    box-sizing: border-box;
+}
+#lager-bulletin-modal .lb-board {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 6px;
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: auto;
+    align-content: start;
+}
+#lager-bulletin-modal .lb-col {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 0;
+    border: 1px solid #6a4028;
+    background: rgba(8, 4, 2, 0.35);
+}
+#lager-bulletin-modal .lb-col-h {
+    margin: 0;
+    padding: 5px 10px 4px;
+    font-size: 10px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #f0e0c0;
+    border-bottom: 1px solid #8a5030;
+    background: linear-gradient(180deg, #7a3a20 0%, #4a2010 100%);
+    font-family: Verdana, Geneva, sans-serif;
+    font-weight: bold;
+}
+#lager-bulletin-modal .lb-scroll {
+    flex: 1 1 auto;
+    min-height: 72px;
+    max-height: min(18vh, 168px);
+    overflow-y: auto;
+    padding: 8px 10px;
+}
+#lager-bulletin-modal .lb-scroll::-webkit-scrollbar { width: 8px; }
+#lager-bulletin-modal .lb-scroll::-webkit-scrollbar-track { background: rgba(0, 0, 0, 0.25); }
+#lager-bulletin-modal .lb-scroll::-webkit-scrollbar-thumb { background: #5e4b35; }
+#lager-bulletin-modal .lb-item {
+    padding: 6px 0 8px;
+    border-bottom: 1px solid #3a2418;
+}
+#lager-bulletin-modal .lb-item:last-child { border-bottom: none; padding-bottom: 2px; }
+#lager-bulletin-modal .lb-item h4 {
+    margin: 0 0 2px;
+    font-size: 11px;
+    color: #c9a962;
+    font-family: Verdana, Geneva, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+#lager-bulletin-modal .lb-meta {
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 10px;
+    color: #8a7a68;
+    margin-bottom: 5px;
+}
+#lager-bulletin-modal .lb-body {
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 11px;
+    line-height: 1.5;
+    color: #d4c4a0;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+#lager-bulletin-modal .lb-foot {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid #5e4b35;
+}
+#lager-bulletin-modal .lb-check {
+    font-size: 10px;
+    color: #c4a870;
+    font-family: Verdana, Geneva, sans-serif;
+}
+#lager-bulletin-modal .lb-check label { cursor: pointer; }
+#lager-bulletin-modal .lb-check input { vertical-align: middle; margin-right: 6px; }
+#lager-bulletin-modal .lb-close {
+    min-width: 140px;
+    padding: 6px 16px;
+    border: 1px solid #6a5030;
+    background: linear-gradient(180deg, #d4b888 0%, #a08058 100%);
+    color: #1a1208;
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    border-radius: 0;
+    cursor: pointer;
+}
+#lager-bulletin-modal .lb-close:hover {
+    background: linear-gradient(180deg, #ead4a8 0%, #c4a070 100%);
+    border-color: #c9a962;
+}
+@media (max-width: 720px) {
+    #lager-bulletin-modal .lb-board { grid-template-columns: minmax(0, 1fr); }
+    #lager-bulletin-modal .lb-scroll { max-height: min(16vh, 140px); }
+    #lager-bulletin-modal .lb-hero-art { max-height: 110px; }
+    #lager-bulletin-modal .lb-seal { width: 38px; height: 38px; }
+}
+</style>
+
+<script>
+(function () {
+    var KEY = 'lager_bulletin_fp';
+    function bulletinEl() { return document.getElementById('lager-bulletin-modal'); }
+    function bulletinFp() {
+        var el = bulletinEl();
+        return el ? (el.getAttribute('data-bulletin-fp') || '') : '';
+    }
+    window.maybeShowLagerBulletin = function () {
+        if (typeof __lagerArenaLocked !== 'undefined' && __lagerArenaLocked) return false;
+        var el = bulletinEl();
+        var fp = bulletinFp();
+        if (!el || !fp) return false;
+        try {
+            if (localStorage.getItem(KEY) === fp) return false;
+        } catch (_) {}
+        el.style.display = 'flex';
+        return true;
+    };
+    window.closeLagerBulletin = function () {
+        var el = bulletinEl();
+        var cb = document.getElementById('dontShowBulletinAgain');
+        var fp = bulletinFp();
+        if (cb && cb.checked && fp) {
+            try { localStorage.setItem(KEY, fp); } catch (_) {}
+        }
+        if (el) el.style.display = 'none';
+        if (window.__lagerBulletinManualOpen) {
+            window.__lagerBulletinManualOpen = false;
+            return;
+        }
+        if (window.__showHappyHourAfterIntro) {
+            window.__showHappyHourAfterIntro = false;
+            if (typeof showHappyHourModal === 'function') showHappyHourModal();
+            var hh = document.getElementById('happy-hour-modal');
+            if (hh && hh.style.display === 'flex') return;
+        }
+        if (typeof maybeShowRepairWarning === 'function') maybeShowRepairWarning();
+    };
+    window.openLagerBulletin = function () {
+        if (typeof __lagerArenaLocked !== 'undefined' && __lagerArenaLocked) return false;
+        var el = bulletinEl();
+        if (!el) return false;
+        try { localStorage.removeItem(KEY); } catch (_) {}
+        var cb = document.getElementById('dontShowBulletinAgain');
+        if (cb) cb.checked = false;
+        window.__lagerBulletinManualOpen = true;
+        el.style.display = 'flex';
+        return true;
+    };
+    if (/(?:^|[?&])bulletin=1(?:&|$)/.test(String(window.location.search || ''))) {
+        document.addEventListener('DOMContentLoaded', function () {
+            window.openLagerBulletin();
+        });
+    }
+})();
+</script>
+<style>
+#chatmod-apply-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 10050;
+  background: rgba(0, 0, 0, 0.72);
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+#chatmod-apply-modal.is-open { display: flex; }
+#chatmod-apply-modal .chatmod-card {
+  width: min(560px, 100%);
+  background: linear-gradient(180deg, #3a2414 0%, #1c1008 100%);
+  border: 2px solid #c9a962;
+  border-radius: 6px;
+  color: #f3e6c4;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+  padding: 16px 16px 14px;
+  font-family: Georgia, "Times New Roman", serif;
+}
+#chatmod-apply-modal .chatmod-head {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+#chatmod-apply-modal .chatmod-head img {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  flex: 0 0 auto;
+}
+#chatmod-apply-modal h2 {
+  margin: 0;
+  font-size: 18px;
+  letter-spacing: 0.4px;
+  color: #f0d878;
+}
+#chatmod-apply-modal .chatmod-lead {
+  margin: 0 0 12px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #e8d5a0;
+  max-height: 220px;
+  overflow: auto;
+}
+#chatmod-apply-modal .chatmod-role {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+#chatmod-apply-modal .chatmod-role label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 14px;
+  color: #f3e6c4;
+}
+#chatmod-apply-modal label {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: #c4a574;
+  margin: 8px 0 4px;
+}
+#chatmod-apply-modal input[type="text"],
+#chatmod-apply-modal textarea {
+  width: 100%;
+  box-sizing: border-box;
+  background: #120c07;
+  border: 1px solid #8a6a32;
+  color: #f3e6c4;
+  border-radius: 3px;
+  padding: 7px 8px;
+  font-size: 14px;
+}
+#chatmod-apply-modal input[readonly] { opacity: 0.9; }
+#chatmod-apply-modal textarea { min-height: 88px; resize: vertical; }
+#chatmod-apply-modal .chatmod-captcha-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+#chatmod-apply-modal .chatmod-captcha-row img {
+  height: 40px;
+  width: 118px;
+  background: #fff;
+  border-radius: 3px;
+}
+#chatmod-apply-modal .chatmod-captcha-row input { flex: 1; }
+#chatmod-apply-modal .chatmod-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 12px;
+}
+#chatmod-apply-modal button {
+  background: linear-gradient(180deg, #4d260f 0%, #2b1509 100%);
+  border: 2px solid #c9a962;
+  color: #f0d878;
+  border-radius: 3px;
+  padding: 6px 12px;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+#chatmod-apply-modal .chatmod-flash {
+  margin: 0 0 8px;
+  font-size: 13px;
+}
+#chatmod-apply-modal .chatmod-flash.ok { color: #b7e3a1; }
+#chatmod-apply-modal .chatmod-flash.err { color: #f0a0a0; }
+#chatmod-apply-modal .hp-chatmod {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+</style>
+
+<script>
+(function () {
+    var modal = document.getElementById('chatmod-apply-modal');
+    var openLink = document.getElementById('lager-chatmod-apply-open');
+    var closeBtn = document.getElementById('chatmod-apply-close');
+    var img = document.getElementById('chatmod-captcha-img');
+    var refreshBtn = document.getElementById('chatmod-captcha-refresh');
+    if (!modal) return;
+    try {
+        var url = new URL(window.location.href);
+        if (url.searchParams.has('chatmod')) {
+            url.searchParams.delete('chatmod');
+            history.replaceState(null, '', url.pathname + url.search + url.hash);
+        }
+    } catch (e) {}
+    function openModal(ev) {
+        if (ev) ev.preventDefault();
+        modal.classList.add('is-open');
+    }
+    function closeModal() {
+        modal.classList.remove('is-open');
+    }
+    if (openLink) openLink.addEventListener('click', openModal);
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', function (ev) {
+        if (ev.target === modal) closeModal();
+    });
+    if (refreshBtn && img) {
+        refreshBtn.addEventListener('click', function () {
+            img.src = "\/public\/api\/chatmod_apply_captcha.php" + '?t=' + Date.now();
+        });
+    }
+    var rolePacks = {"chatmod":{"title":"Chat-Moderator","lead":"Wenn du Interesse hast, dich als ehrenamtlicher Chat-Moderator zu bewerben, dann zögere nicht. Die Voraussetzungen dazu: Du darfst keine gelbe Karte auf deinem Account haben. Du musst bereit sein, dir einen weiteren Account zu erstellen, um dort den Chat-Mod-Rang zu bekommen. Du erklärst dich bereit, 2-3 Stunden am Tag und zu verschiedenen Uhrzeiten präsent zu sein. Du stehst neuen Spielern bei Fragen zum Spiel zur Seite. Du handelst stets neutral.","ph":"Warum möchtest du Chat-Moderator werden?","img":"\/public\/assets\/images\/chatmod_apply.png"},"promoter":{"title":"Promoter","lead":"Bewerbe dich als Promoter. Deine Aufgabe als Promoter ist es, regelmäßig Videos, Screenshots und Livestreams zu machen. Sobald du ins Programm aufgenommen wirst, erhältst du den Titel „Promoter“. Mit diesem Titel steht dir ein lebenslanges Premium zur Verfügung sowie 50 % Rabatt statt 25 %. In diesem lebenslangen Premium-Paket ist alles enthalten. Außerdem bekommst du regelmäßig neue Gutschein-Codes, um neue Spieler anzuwerben. Diese kannst du in deinen Videos, in Beiträgen in den sozialen Medien oder in Livestreams verwenden. Schicke bei der Bewerbung am besten deine Kanäle in den sozialen Medien mit. Der Admin setzt sich dann mit dir in Verbindung und klärt alles Weitere mit dir.","ph":"Deine Kanäle in den sozialen Medien und warum du Promoter werden möchtest","img":"\/public\/assets\/images\/promoter_apply.png"}};
+    var roleTitle = document.getElementById('chatmod-apply-title');
+    var roleLead = document.getElementById('chatmod-apply-lead');
+    var roleImg = document.getElementById('chatmod-apply-img');
+    var roleMsg = document.getElementById('chatmod-message');
+    function applyRole() {
+        var checked = document.querySelector('#chatmod-apply-modal input[name="chatmod_role"]:checked');
+        var key = checked ? checked.value : 'chatmod';
+        var pack = rolePacks[key] || rolePacks.chatmod;
+        if (!pack) return;
+        if (roleTitle) roleTitle.textContent = pack.title;
+        if (roleLead) roleLead.textContent = pack.lead;
+        if (roleImg) roleImg.src = pack.img;
+        if (roleMsg) roleMsg.placeholder = pack.ph;
+    }
+    var roleInputs = document.querySelectorAll('#chatmod-apply-modal input[name="chatmod_role"]');
+    for (var i = 0; i < roleInputs.length; i++) {
+        roleInputs[i].addEventListener('change', applyRole);
+    }
+})();
+</script>
+<script>
+(function () {
+    var link = document.getElementById('lager-bulletin-footer-link');
+    if (!link) return;
+    link.addEventListener('click', function (ev) {
+        if (typeof openLagerBulletin === 'function' && openLagerBulletin()) {
+            ev.preventDefault();
+        }
+    });
+})();
+</script>
+</div>
+</div><!-- #game-wrapper -->
+</div>
+<script>
+(function () {
+    function readContentScale() {
+        var v = getComputedStyle(document.documentElement).getPropertyValue('--lager-content-scale');
+        var n = parseFloat(String(v).trim());
+        return (isNaN(n) || n <= 0) ? 1 : n;
+    }
+
+    function makeFrontLayerSync(config) {
+        var orig = {
+            parent: null,
+            next: null,
+            spacer: null,
+            offsetWidth: 0,
+            offsetHeight: 0
+        };
+
+        function captureLayoutSize(panel, slot) {
+            if (orig.offsetWidth > 0 || panel.parentElement === slot) {
+                return;
+            }
+            orig.offsetWidth = Math.max(panel.offsetWidth, 1);
+            orig.offsetHeight = Math.max(panel.offsetHeight, 1);
+        }
+
+        function applyPanelWidth(panel, slot) {
+            if (!config.preservePanelWidth || orig.offsetWidth <= 0) {
+                return;
+            }
+            var cs = readContentScale();
+            var w = Math.max(Math.round(orig.offsetWidth * cs), 1);
+            slot.style.width = w + 'px';
+            panel.style.width = w + 'px';
+            panel.style.maxWidth = w + 'px';
+        }
+
+        return function syncFrontLayer() {
+            var panel = document.getElementById(config.panelId);
+            var slot = document.getElementById(config.slotId);
+            if (!panel || !slot) {
+                return;
+            }
+
+            var onTop = document.body.classList.contains(config.bodyClass);
+
+            if (!onTop) {
+                if (orig.parent && panel.parentElement === slot) {
+                    if (orig.next) {
+                        orig.parent.insertBefore(panel, orig.next);
+                    } else {
+                        orig.parent.appendChild(panel);
+                    }
+                }
+                if (orig.spacer && orig.spacer.parentNode) {
+                    orig.spacer.parentNode.removeChild(orig.spacer);
+                    orig.spacer = null;
+                }
+                slot.style.left = '';
+                slot.style.top = '';
+                slot.style.width = '';
+                panel.style.width = '';
+                panel.style.maxWidth = '';
+                orig.offsetWidth = 0;
+                orig.offsetHeight = 0;
+                return;
+            }
+
+            if (!orig.parent) {
+                orig.parent = panel.parentElement;
+                orig.next = panel.nextElementSibling;
+            }
+
+            captureLayoutSize(panel, slot);
+
+            if (!orig.spacer && orig.parent && orig.offsetWidth > 0) {
+                var cs0 = readContentScale();
+                orig.spacer = document.createElement('div');
+                orig.spacer.id = config.spacerId;
+                orig.spacer.setAttribute('aria-hidden', 'true');
+                if (config.spacerClass) {
+                    orig.spacer.className = config.spacerClass;
+                }
+                orig.spacer.style.width = Math.max(Math.round(orig.offsetWidth * cs0), 1) + 'px';
+                orig.spacer.style.minHeight = orig.offsetHeight + 'px';
+                orig.parent.insertBefore(orig.spacer, panel);
+            }
+
+            if (panel.parentElement !== slot) {
+                slot.appendChild(panel);
+            }
+
+            applyPanelWidth(panel, slot);
+
+            if (orig.spacer) {
+                var anchor = orig.spacer.getBoundingClientRect();
+                var left = anchor.left;
+                var top = anchor.top;
+                if (document.documentElement.classList.contains('lager-ui-fit')) {
+                    var fitBody = document.body.getBoundingClientRect();
+                    var fitCs = getComputedStyle(document.documentElement);
+                    var fitSx = parseFloat(fitCs.getPropertyValue('--lager-ui-sx')) || 1;
+                    var fitSy = parseFloat(fitCs.getPropertyValue('--lager-ui-sy')) || 1;
+                    if (fitSx > 0) left = (anchor.left - fitBody.left) / fitSx;
+                    if (fitSy > 0) top = (anchor.top - fitBody.top) / fitSy;
+                }
+                slot.style.left = left + 'px';
+                slot.style.top = top + 'px';
+            }
+        };
+    }
+
+    window.syncLagerRightColFront = makeFrontLayerSync({
+        panelId: 'right-col',
+        slotId: 'lager-right-col-front',
+        spacerId: 'lager-right-col-spacer',
+        bodyClass: 'lager-right-col-on-top'
+    });
+
+    window.syncLagerTopHeaderFront = makeFrontLayerSync({
+        panelId: 'top-header',
+        slotId: 'lager-top-header-front',
+        spacerId: 'lager-top-header-spacer',
+        bodyClass: 'lager-top-header-on-top',
+        preservePanelWidth: true
+    });
+
+    function syncAllFrontLayers() {
+        window.syncLagerRightColFront();
+        window.syncLagerTopHeaderFront();
+    }
+
+    function bootFrontLayers() {
+        syncAllFrontLayers();
+        window.addEventListener('resize', syncAllFrontLayers);
+        window.addEventListener('load', syncAllFrontLayers);
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', bootFrontLayers);
+    } else {
+        bootFrontLayers();
+    }
+})();
+</script>
+<div aria-labelledby="lager-msg-modal-title" aria-modal="true" class="lager-msg-modal" id="lager-msg-modal" role="dialog">
+<div class="lager-msg-modal-box">
+<div class="lager-msg-modal-head">
+<span id="lager-msg-modal-title">Nachrichten</span>
+<button class="lager-msg-modal-close" id="lager-msg-modal-close" type="button">X</button>
+</div>
+<iframe class="lager-msg-modal-frame" id="lager-msg-modal-frame" src="/captured/assets/97f9b10039b05e1af4a3c9b7.html" title="Nachrichten"></iframe>
+</div>
+</div>
+<script>
+(function () {
+    var modal = document.getElementById('lager-msg-modal');
+    var frame = document.getElementById('lager-msg-modal-frame');
+    var titleEl = document.getElementById('lager-msg-modal-title');
+    var closeBtn = document.getElementById('lager-msg-modal-close');
+    var defaultTitle = "Nachrichten";
+    var helpTitle = "Hilfe";
+    var opened = false;
+    var reloadOnClose = false;
+
+    function isHilfeUrl(url) {
+        return /(?:\?|&)page=hilfe(?:&|#|$)/.test(String(url || ''));
+    }
+
+    function openLagerMsgModal(url, title) {
+        if (!modal || !frame) return;
+        var href = url || '?page=nachrichten';
+        var help = isHilfeUrl(href);
+        if (titleEl) titleEl.textContent = title || (help ? helpTitle : defaultTitle);
+        frame.title = titleEl ? titleEl.textContent : (help ? helpTitle : defaultTitle);
+        frame.src = href;
+        document.body.classList.add('lager-msg-modal-open');
+        opened = true;
+        reloadOnClose = !help;
+    }
+
+    function closeLagerMsgModal() {
+        if (!modal || !frame) return;
+        document.body.classList.remove('lager-msg-modal-open');
+        frame.src = 'about:blank';
+        if (opened && reloadOnClose) {
+            opened = false;
+            location.reload();
+            return;
+        }
+        opened = false;
+        reloadOnClose = false;
+    }
+
+    window.openLagerMsgModal = openLagerMsgModal;
+    window.closeLagerMsgModal = closeLagerMsgModal;
+    window.openPopup = function (url, title) { openLagerMsgModal(url, title); };
+    window.closePopup = closeLagerMsgModal;
+
+    if (closeBtn) closeBtn.addEventListener('click', closeLagerMsgModal);
+    if (modal) {
+        modal.addEventListener('click', function (e) {
+            if (e.target === modal) closeLagerMsgModal();
+        });
+    }
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && document.body.classList.contains('lager-msg-modal-open')) {
+            closeLagerMsgModal();
+        }
+    });
+    document.addEventListener('click', function (e) {
+        var a = e.target.closest('a[href*="page=nachrichten"], a[href*="page=hilfe"]');
+        if (!a || a.target === '_blank') return;
+        e.preventDefault();
+        var href = a.getAttribute('href') || '';
+        openLagerMsgModal(href, isHilfeUrl(href) ? helpTitle : defaultTitle);
+    });
+})();
+</script>
+<div class="alloy-info-overlay" hidden="" id="weapon-info-modal">
+<div aria-labelledby="weapon-info-title" aria-modal="true" class="alloy-info-box" role="dialog">
+<div class="alloy-info-head">
+<span id="weapon-info-title"></span>
+<button class="alloy-info-close" id="weapon-info-close" type="button">×</button>
+</div>
+<div class="alloy-info-split">
+<div class="alloy-info-video-col">
+<img alt="" id="weapon-info-img"/>
+</div>
+<div class="alloy-info-desc-col" id="weapon-info-desc"></div>
+</div>
+</div>
+</div>
+<script>
+(function () {
+    var overlay = document.getElementById('weapon-info-modal');
+    var titleEl = document.getElementById('weapon-info-title');
+    var descEl = document.getElementById('weapon-info-desc');
+    var imgEl = document.getElementById('weapon-info-img');
+    var closeBtn = document.getElementById('weapon-info-close');
+    if (!overlay) return;
+
+    function closeWeaponInfo() {
+        overlay.hidden = true;
+        overlay.classList.remove('is-open');
+        if (imgEl) {
+            imgEl.removeAttribute('src');
+            imgEl.alt = '';
+        }
+    }
+
+    function openWeaponInfo(btn) {
+        if (!btn) return;
+        if (titleEl) titleEl.textContent = btn.getAttribute('data-weapon-title') || '';
+        if (descEl) descEl.textContent = btn.getAttribute('data-weapon-desc') || '';
+        var src = btn.getAttribute('data-weapon-img') || '';
+        if (imgEl) {
+            imgEl.style.display = src ? '' : 'none';
+            if (src) {
+                imgEl.src = src;
+                imgEl.alt = btn.getAttribute('data-weapon-title') || '';
+            }
+        }
+        overlay.hidden = false;
+        overlay.classList.add('is-open');
+    }
+
+    document.addEventListener('click', function (ev) {
+        var btn = ev.target.closest('.weapon-info-open');
+        if (!btn) return;
+        ev.preventDefault();
+        ev.stopPropagation();
+        openWeaponInfo(btn);
+    });
+    if (closeBtn) closeBtn.addEventListener('click', closeWeaponInfo);
+    overlay.addEventListener('click', function (ev) {
+        if (ev.target === overlay) closeWeaponInfo();
+    });
+    document.addEventListener('keydown', function (ev) {
+        if (ev.key === 'Escape' && overlay.classList.contains('is-open')) closeWeaponInfo();
+    });
+})();
+</script>
+<div class="lager-ui-dialog-overlay" id="lager-ui-dialog"><div aria-modal="true" class="lager-ui-dialog-box" role="dialog"><div class="lager-ui-dialog-head" id="lager-ui-dialog-title"></div><div class="lager-ui-dialog-body" id="lager-ui-dialog-msg"></div><input class="lager-ui-dialog-input" id="lager-ui-dialog-input" style="display:none" type="text"/><div class="lager-ui-dialog-actions"><button class="lager-ui-dialog-btn" id="lager-ui-dialog-cancel" type="button"></button><button class="lager-ui-dialog-btn" id="lager-ui-dialog-ok" type="button"></button></div></div></div></body><div id="detach-button-host" style="top: -17px; left: 1236px;"><template shadowrootmode="open"><style type="text/css">
+        :host {
+          --opera-video-toolbar-button-color: #0199FF;
+          --opera-video-toolbar-custom-button-background:
+            linear-gradient(rgba(103,105,105,0.5), rgba(68,70,71,0.5));
+          --opera-video-toolbar-custom-button-background-hovered:
+            linear-gradient(rgba(103,105,105,0.75), rgba(68,70,71,0.75));
+          
+      --opera-video-toolbar-button-color: #5021FF;
+      --opera-video-toolbar-dialog-shadow-color: rgba(80, 33, 255, 0.48);
+      --opera-video-toolbar-dialog-bg-color-dark: rgba(80, 33, 255, 0.12);
+      --opera-video-toolbar-dialog-bg-color-light: #5021FF;
+      --opera-video-toolbar-dialog-text-color-dark: #5021FF;
+      --opera-video-toolbar-dialog-text-color-light: rgba(80, 33, 255, 0.12);
+      --opera-video-toolbar-dialog-icon-color: rgba(80, 33, 255, 0.12);
+      --opera-video-toolbar-dialog-cover-color: rgba(80, 33, 255, 0.12);
+      --opera-video-toolbar-dialog-border-color: #5021FF;
+      --opera-video-toolbar-rgx-button-overlay-background-color: rgba(103, 103, 103, 0.8);
+      --opera-video-toolbar-custom-button-active-border: none;
+      --opera-video-toolbar-custom-button-background: radial-gradient(#3B3C3D, #3B3C3D);
+      --opera-video-toolbar-custom-button-background-hovered: radial-gradient(closest-side, #666667, #3B3C3D);
+      --opera-video-toolbar-custom-button-active-background: radial-gradient(closest-side, #5021FF, #5021FF);
+      --opera-video-toolbar-custom-button-active-background-hovered: radial-gradient(closest-side, #7651FF, #5021FF);
+    ;
+          font-family: system-ui;
+          min-height: 44px;
+          overflow: visible;
+          pointer-events: none;
+          position: fixed;
+          top: 0;
+          width: 68px;
+          z-index: 1;
+        }
+
+        .container {
+          clip: rect(0px, 10000px, 10043px, 0px);
+          position: absolute;
+          height: 44px;
+        }
+
+        .container:has(.rgx-button-wrapper) {
+          clip: rect(0px, 10000px, 10043px, -120px);
+        }
+
+        .button-container {
+          box-sizing: border-box;
+          display: flex;
+          justify-content: space-around;
+          height: 32px;
+          pointer-events: none;
+          position: absolute;
+          text-align: center;
+          top: -32px;
+          transition: top .3s;
+          font-family: system-ui;
+      }
+
+      .custom-button-wrapper {
+        box-sizing: border-box;
+        overflow: visible;
+        pointer-events: none;
+        position: relative;
+      }
+
+      .custom-button {
+        background: var(--opera-video-toolbar-custom-button-background);
+        border-radius: var(--opera-video-toolbar-custom-button-border-radius,
+          16px);
+        font-size: 0px;
+        line-height: 32px;
+        pointer-events: initial;
+        white-space: nowrap;
+        margin: 0 2px;
+        height: 32px;
+      }
+
+      .custom-button:hover {
+        background: var(--opera-video-toolbar-custom-button-background-hovered);
+      }
+
+      .custom-button[active] {
+        background: var(--opera-video-toolbar-custom-button-active-background);
+      }
+
+      .custom-button[active]:hover {
+        background:
+          var(--opera-video-toolbar-custom-button-active-background-hovered);
+      }
+
+      .custom-button-contents {
+        align-items: center;
+        display: inline-flex;
+        height: 32px;
+        justify-content: center;
+        pointer-events: none;
+        vertical-align: middle;
+      }
+
+      .custom-button-image {
+        width: 32px;
+      }
+
+      .custom-button-image .image {
+        background-repeat: no-repeat;
+        background-position: center left;
+        height: 16px;
+        width: 20px;
+      }
+
+      .custom-button-text {
+        color: white;
+        display: inline-block;
+        font-size: 11px;
+        font-weight: 400;
+        line-height: 30px;
+        max-width: 0px;
+        opacity: 0;
+        overflow: hidden;
+        padding: 0;
+        text-align: start;
+        transition: all .2s;
+        user-select: none;
+      }
+
+      .custom-button-popout {
+        padding: 10px;
+        background: white;
+        height: fit-content;
+        width: fit-content;
+      }
+
+      .custom-button-text[enabled] {
+        max-width: 999px;
+        opacity: 1;
+        padding: 0 10px 0 0;
+        transition: all .2s;
+      }
+
+      .custom-button[active][hovered] .custom-button-image .image:not(.animating) {
+        background-image: -webkit-image-set(
+            url(chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/icon_close_1x.png) 1x,
+            url(chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/icon_close_2x.png) 2x
+        ) !important;
+        background-position: center;
+      }
+
+      .custom-button[inactive] {
+        background: linear-gradient(rgba(103,105,105,0.25),
+                                    rgba(68,70,71,0.25)) !important;
+      }
+
+      .custom-button[inactive] .custom-button-contents {
+        opacity: 0.25;
+      }
+
+      .custom-button[disabled] {
+        display: none;
+      }
+
+      .button-container.visible,
+      .underwave .button-container {
+        top: 12px;
+      }
+
+      .hidden {
+        display: none;
+      }
+
+      .button-container.hide {
+        visibility: hidden;
+      }
+
+      .underwave .button-container {
+        opacity: 0;
+        transition: opacity 150ms cubic-bezier(0.82, 0.005, 1, 0.06);
+      }
+
+      .underwave .button-container.visible {
+        opacity: 1;
+        pointer-events: initial;
+      }
+    </style><style type="text/css">
+      .hint {
+          background-color: #f7f9fa;
+          border: solid 1px #c8cbcc;
+          border-radius: 4px;
+          box-shadow: 0 2px 24px 0 rgba(0, 0, 0, .16);
+          padding: 12px 40px 12px 16px;
+          pointer-events: initial;
+          position: absolute;
+          width: 290px;
+          z-index: 2;
+        }
+
+        .hint::after {
+          border-color: #c8cbcc;
+          border-style: solid;
+          border-width: 1px 0 0 1px;;
+          background-color: #f7f9fa;
+          background-clip: content-box;
+          height: 9px;
+          content: '';
+          display: block;
+          width: 9px;
+          position: absolute;
+          transform: rotate(-45deg);
+          z-index: -1;
+        }
+
+        .hint::after {
+          left: -6px;
+          top: 14px;
+        }
+
+        .hint.to-bottom::after {
+          bottom: 14px;
+          top: auto;
+        }
+
+        .hint .hint-title {
+          font-size: 14px;
+          font-weight: 500;
+        }
+
+        .hint .font-label {
+          margin-bottom: 0;
+          font-size: 13px;
+        }
+
+        .hint .font-label + .button {
+          margin-top: 13px;
+        }
+
+        .hint + .tooltip {
+          display: none;
+        }
+
+        .hint-close {
+          background: url(chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/close.svg) no-repeat center;
+          height: 24px;
+          position: absolute;
+          top: 5px;
+          right: 5px;
+          width: 24px;
+        }
+
+        .hint-close:hover {
+          background-image: url(chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/close_hover_round.svg);
+        }
+    </style><style type="text/css">
+        #video-detach-button .custom-button-image .image {
+          background-image: url(
+            chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/icon_popout.svg
+          );
+          height: 16px;
+          width: 16px;
+        }
+      </style><style type="text/css">
+      #send-by-qrcode-button .custom-button-image .image {
+        background-image: -webkit-image-set(
+            url(chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/video_to_phone.svg) 1x,
+            url(chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/video_to_phone.svg) 2x
+        );
+      }
+    </style><style type="text/css">
+      .rgx-button-wrapper {
+        height: 32px;
+        padding: 0 4px;
+        pointer-events: initial;
+        position: relative;
+        white-space: nowrap;
+        width: 32px;
+      }
+
+      .rgx-button-wrapper[disabled] {
+        display: none;
+      }
+
+      .rgx-button-overlay {
+        align-items: center;
+        background: transparent;
+        border-radius: 20px;
+        display: flex;
+        gap: 4px;
+        left: 0;
+        padding: 4px;
+        position: absolute;
+        overflow: hidden;
+        top: -4px;
+        width: 32px;
+        z-index: 1;
+      }
+
+      @keyframes rgx-long-hover {
+        to {
+         background: var(--opera-video-toolbar-rgx-button-overlay-background-color);
+         width: fit-content;
+         backdrop-filter: blur(25px);
+        }
+      }
+
+      .rgx-button-wrapper:has(.enabled-button[active]):hover .rgx-button-overlay {
+        animation: rgx-long-hover 0.2s ease-in-out 0.5s forwards;
+      }
+
+      .rgx-button-overlay:has(.enabled-button[exploding]) {
+        background: var(--opera-video-toolbar-rgx-button-overlay-background-color);
+        overflow: visible;
+        width: fit-content;
+        backdrop-filter: blur(25px);
+       }
+
+      .rgx-button-overlay:has(.rgx-button-text[disabled]):has(.compare-button[disabled]) {
+        background: none;
+      }
+
+      .rgx-button-text {
+        color: #fff;
+        font-family: system-ui;
+        font-size: 11px;
+        font-weight: 400;
+        opacity: 0;
+        padding: 0 6px 0 3px;
+        transition: opacity 0.3s ease-in-out 0.6s;
+        user-select: none;
+      }
+
+      .rgx-button-wrapper:hover .rgx-button-text {
+        opacity: 1;
+      }
+
+      .rgx-button-text[disabled] {
+        display: none;
+      }
+
+      .rgx-button {
+        border-radius: 50%;
+        height: 32px;
+        pointer-events: initial;
+        position: relative;
+        user-select: none;
+        width: 32px;
+      }
+
+      .rgx-button:focus {
+        outline: 0;
+      }
+
+      .rgx-button-text:not([disabled]) + .rgx-button.compare-button {
+         margin-left: -4px;
+      }
+
+      .rgx-button[disabled] {
+        display: none;
+        pointer-events: none;
+      }
+
+      .rgx-button .image {
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: auto;
+        border-radius: 50%;
+        box-sizing: border-box;
+        height: 32px;
+        width: 32px;
+      }
+
+      .rgx-button[active] .image::after {
+        content: '';
+        background-position: center, left;
+        background-repeat: no-repeat;
+        background-size: auto;
+        border-radius: 50%;
+        position: absolute;
+        top: 1px;
+        left: 0;
+        height: 30px;
+        width: 32px;
+      }
+
+
+      .rgx-button.enabled-button .image {
+        background-image: url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/lucid.svg"),
+          var(--opera-video-toolbar-custom-button-background);
+      }
+
+      .rgx-button.enabled-button:hover .image {
+        background-image: url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/lucid.svg"),
+          var(--opera-video-toolbar-custom-button-background-hovered);
+      }
+
+      .rgx-button.enabled-button[active] .image {
+        background-image: url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/lucid.svg"),
+          var(--opera-video-toolbar-custom-button-active-background);
+      }
+
+      .rgx-button.enabled-button[active]:hover .image {
+        background-image: url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/lucid.svg"),
+          var(--opera-video-toolbar-custom-button-active-background-hovered);
+      }
+
+      
+
+      .rgx-button.compare-button {
+        opacity: 0;
+        transition: opacity 0.3s ease-in-out 0.6s;
+      }
+
+      .rgx-button-wrapper:hover .rgx-button.compare-button {
+        opacity: 1;
+      }
+
+      .rgx-button.compare-button .image {
+        background-image: url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/lucid_compare.svg"),
+          var(--opera-video-toolbar-custom-button-background);
+      }
+
+      .rgx-button.compare-button:hover .image {
+        background-image: url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/lucid_compare.svg"),
+          var(--opera-video-toolbar-custom-button-background-hovered);
+      }
+
+      .rgx-button.compare-button[active] .image {
+        background-image: url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/lucid_compare.svg"),
+          var(--opera-video-toolbar-custom-button-active-background);
+      }
+
+      .rgx-button.compare-button[active]:hover .image {
+        background-image: url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/lucid_compare.svg"),
+          var(--opera-video-toolbar-custom-button-active-background-hovered);
+      }
+
+      /* Click animation: Explosion effect */
+      .rgx-button.enabled-button::before,
+      .rgx-button.enabled-button::after {
+        background-repeat: no-repeat;
+        content: "";
+        display: none;
+        left: -20%;
+        width: 140%;
+        height: 100%;
+        position: absolute;
+        z-index: -1000;
+        transition: all ease-in-out 0.5s;
+      }
+
+      .rgx-button.enabled-button::before {
+        top: -75%;
+        background-image: url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg");
+        background-size: 7px, 9px, 6px, 11px, 10px, 7px, 9px, 7px, 10px;
+      }
+
+      .rgx-button.enabled-button::after {
+        bottom: -75%;
+        background-image: url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg");
+        background-size: 9px, 11px, 10px, 11px, 9px, 7px, 11px;
+      }
+
+      .rgx-button.enabled-button[exploding]::before {
+        display: block;
+        animation: topExplosion ease-out 0.75s forwards;
+      }
+
+      .rgx-button.enabled-button[exploding]::after {
+        display: block;
+        animation: bottomExplosion ease-out 0.75s forwards;
+      }
+
+      @keyframes topExplosion {
+        0% {
+          background-position: 20% 110%, 24% 110%, 39% 110%, 45% 110%, 50% 110%,
+                               58% 110%, 62% 110%, 70% 110%, 80% 110%;
+        }
+        50% {
+          background-position: 10% 80%, 14% 40%, 20% 50%, 40% 40%, 60% 45%,
+                               70% 55%, 80% 45%, 84% 50%, 90% 40%;
+        }
+        100% {
+          background-position: 0% 70%, 4% 10%, 1% 30%, 35% -10%, 70% 20%,
+                               82% 40%, 104% 40%, 110% 10%, 130% 20%;
+          background-size: 0, 0, 0, 0, 0, 0;
+        }
+      }
+
+      @keyframes bottomExplosion {
+        0% {
+          background-position: 20% -30%, 30% -10%, 55% -30%, 60% -30%, 65% -30%,
+                               70% -30%, 73% -20%;
+        }
+        50% {
+          background-position: 10% 80%, 20% 80%, 45% 60%, 60% 100%, 75% 70%,
+                               85% 60%, 95% 0%;
+        }
+        100% {
+          background-position: 0% 90%, 20% 90%, 45% 70%, 60% 110%, 75% 80%,
+                               95% 70%, 110% 10%;
+          background-size: 0, 0, 0, 0;
+        }
+      }
+    </style><style type="text/css">
+        #skip-button .custom-button-image .image {
+          background-image: url(
+            chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/skip_button.svg
+          );
+          height: 16px;
+          width: 16px;
+        }
+      </style><div class="container"><div class="button-container visible"><div class="custom-button-wrapper"><div aria-label="Detach button" class="custom-button" disabled="" id="video-detach-button"><div class="custom-button-contents custom-button-image"><div class="image"></div></div><div class="custom-button-contents custom-button-text"></div></div></div><div class="custom-button-wrapper"><div aria-label="Send video to phone" class="custom-button" disabled="" id="send-by-qrcode-button"><div class="custom-button-contents custom-button-image"><div class="image"></div></div><div class="custom-button-contents custom-button-text"></div></div></div><div aria-label="Lucid Mode Button" class="rgx-button-wrapper" disabled=""><div class="rgx-button-overlay"><div active="" class="rgx-button enabled-button" id="lucid-mode-button"><div class="image"></div></div><div class="rgx-button-text" disabled="">Videooptimierung ein</div><div class="rgx-button compare-button"><div class="image"></div></div></div></div><div class="custom-button-wrapper"><div aria-label="Skip button" class="custom-button" id="skip-button"><div class="custom-button-contents custom-button-image"><div class="image"></div></div><div class="custom-button-contents custom-button-text"></div></div></div></div></div></template></div></html>

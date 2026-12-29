@@ -1,0 +1,19 @@
+/* Footer-Designwahl — Gold/Dunkel */
+#game-footer .lager-skin-toggle {
+  letter-spacing: 0.06em;
+  font-weight: 700;
+  text-decoration: none;
+}
+#game-footer .lager-skin-toggle:hover {
+  text-decoration: underline;
+}
+.footer .footer-skin-btn {
+  margin-left: 8px;
+  letter-spacing: 0.06em;
+  font-weight: 700;
+  text-decoration: none;
+  color: inherit;
+}
+.footer .footer-skin-btn:hover {
+  color: #f0d878;
+}

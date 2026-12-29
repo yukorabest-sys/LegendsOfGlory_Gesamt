@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Loch zu (Gitter)</title>
+  <defs>
+    <radialGradient id="void" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#1a120c"/>
+      <stop offset="55%" stop-color="#0a0705"/>
+      <stop offset="100%" stop-color="#020101"/>
+    </radialGradient>
+    <radialGradient id="rim" cx="45%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#c4b49a"/>
+      <stop offset="40%" stop-color="#8a7a62"/>
+      <stop offset="100%" stop-color="#3a3228"/>
+    </radialGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7a7060"/>
+      <stop offset="45%" stop-color="#3a342c"/>
+      <stop offset="100%" stop-color="#12100c"/>
+    </linearGradient>
+    <clipPath id="holeClip">
+      <circle cx="128" cy="128" r="88"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer stone rim -->
+  <circle cx="128" cy="128" r="118" fill="url(#rim)" stroke="#2a2218" stroke-width="3"/>
+  <circle cx="128" cy="128" r="104" fill="none" stroke="#d8c8b0" stroke-width="2" opacity="0.35"/>
+  <circle cx="128" cy="128" r="100" fill="none" stroke="#1a1510" stroke-width="4"/>
+
+  <!-- Dark hole -->
+  <circle cx="128" cy="128" r="92" fill="url(#void)"/>
+
+  <!-- Closed grate (horizontal bars + light verticals) -->
+  <g clip-path="url(#holeClip)">
+    <rect x="36" y="58" width="184" height="10" rx="2" fill="url(#bar)"/>
+    <rect x="36" y="86" width="184" height="10" rx="2" fill="url(#bar)"/>
+    <rect x="36" y="114" width="184" height="11" rx="2" fill="url(#bar)"/>
+    <rect x="36" y="143" width="184" height="10" rx="2" fill="url(#bar)"/>
+    <rect x="36" y="171" width="184" height="10" rx="2" fill="url(#bar)"/>
+    <rect x="36" y="199" width="184" height="10" rx="2" fill="url(#bar)"/>
+    <!-- Center hinge / vertical latch -->
+    <rect x="120" y="40" width="16" height="176" rx="3" fill="#4a4338"/>
+    <rect x="123" y="40" width="4" height="176" fill="#9a8e7a" opacity="0.35"/>
+    <!-- Rivets -->
+    <g fill="#8a8070">
+      <circle cx="70" cy="63" r="3"/><circle cx="128" cy="63" r="3.2"/><circle cx="186" cy="63" r="3"/>
+      <circle cx="70" cy="91" r="3"/><circle cx="128" cy="91" r="3.2"/><circle cx="186" cy="91" r="3"/>
+      <circle cx="70" cy="119.5" r="3"/><circle cx="128" cy="119.5" r="3.2"/><circle cx="186" cy="119.5" r="3"/>
+      <circle cx="70" cy="148" r="3"/><circle cx="128" cy="148" r="3.2"/><circle cx="186" cy="148" r="3"/>
+      <circle cx="70" cy="176" r="3"/><circle cx="128" cy="176" r="3.2"/><circle cx="186" cy="176" r="3"/>
+      <circle cx="70" cy="204" r="3"/><circle cx="128" cy="204" r="3.2"/><circle cx="186" cy="204" r="3"/>
+    </g>
+  </g>
+
+  <!-- Inner rim -->
+  <circle cx="128" cy="128" r="92" fill="none" stroke="#e0d0b8" stroke-width="2" opacity="0.4"/>
+  <circle cx="128" cy="128" r="92" fill="none" stroke="#120e0a" stroke-width="2"/>
+</svg>

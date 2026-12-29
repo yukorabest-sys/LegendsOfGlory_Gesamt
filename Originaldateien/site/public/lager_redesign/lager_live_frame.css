@@ -1,0 +1,491 @@
+/* lager_live_frame.css — Modals, 3D-FX, Loader (ohne Legacy-Layout) */
+/* lager_live_extras.css — modals, hotbar, 3d fx, tooltips, loader */
+
+.lager-bgm-mute-btn {
+  font-family: 'Cinzel', serif;
+  background: linear-gradient(180deg, var(--wood-light) 0%, var(--wood-mid) 100%);
+  border: 1px solid var(--gold-dim);
+  color: var(--text-light);
+  border-radius: 4px;
+  padding: 4px 10px;
+  font-size: 10px;
+  cursor: pointer;
+}
+.lager-bgm-mute-btn:hover { border-color: var(--gold-bright); color: var(--gold-bright); }
+
+.char-bg-img-wrap { position: relative; width: 100%; min-height: 220px; border-radius: 4px; overflow: hidden; background: #000; border: 2px solid var(--gold-dim); margin-bottom: 8px; }
+.char-bg-img { width: 100%; height: 100%; object-fit: contain; position: absolute; inset: 0; }
+.char-bg-img.char-bg-next { opacity: 0; }
+.char-bg-heat-glow { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle at 50% 80%, rgba(255,80,20,calc(0.35 * var(--prot-ratio, 1))) 0%, transparent 60%); }
+.char-bg-embers { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.char-bg-ember { position: absolute; border-radius: 50%; background: var(--gold-bright); box-shadow: 0 0 4px 1px var(--gold-bright); animation: char-bg-ember-rise var(--ember-dur, 2s) ease-out forwards; }
+.char-bg-ember--bright { background: #fff6c8; }
+.char-bg-ember--trail { width: 2px; height: 2px; }
+@keyframes char-bg-ember-rise { from { transform: translate(0,0); opacity: 1; } to { transform: translate(var(--ember-dx,0), var(--ember-dy,-80px)); opacity: 0; } }
+
+.char-selector { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
+.char-selector .char-thumb { width: 52px; height: 52px; border-radius: 4px; border: 2px solid var(--gold-dim); background-size: cover; background-position: center; cursor: pointer; position: relative; }
+.char-selector .char-thumb.active { border-color: var(--gold-bright); box-shadow: 0 0 8px rgba(255,215,0,0.5); }
+.char-selector .char-thumb .lock-overlay, .char-selector .char-thumb .merc-busy-overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.55); border-radius: 3px; font-size: 16px; }
+/* char-switcher-row: Stil kommt aus preview_embed.css (runde 40px Thumbs) */
+.char-switcher-row .char-thumb { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--gold-dim); overflow: hidden; }
+.char-switcher-row .char-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+
+.lager-char-switch-loader { position: fixed; inset: 0; z-index: 9999; display: none; align-items: center; justify-content: center; background: rgba(0,0,0,0.7); }
+.lager-char-switch-loader.is-active { display: flex; }
+.lager-char-switch-loader-inner { text-align: center; color: var(--text-gold); font-family: 'Cinzel', serif; }
+
+#event-banner, #craft-banner {
+  background: linear-gradient(180deg, var(--wood-light) 0%, var(--wood-mid) 100%);
+  border: 1px solid var(--gold-dim);
+  border-radius: 4px;
+  padding: 6px 28px 6px 10px;
+  margin-bottom: 8px;
+  color: var(--text-light);
+  font-size: 11px;
+  position: relative;
+  display: none;
+}
+#event-banner.open, #craft-banner.open { display: block; }
+.event-banner-title, .craft-banner-title { color: var(--gold-bright); font-weight: bold; }
+.event-banner-desc { color: var(--text-muted); font-size: 10px; margin-top: 2px; }
+.event-banner-close, .craft-banner-close { position: absolute; top: 4px; right: 8px; cursor: pointer; color: var(--text-muted); }
+.craft-entry { margin-top: 4px; position: relative; }
+.craft-banner-rest { cursor: default; }
+.craft-tooltip { display: none; position: absolute; left: 0; top: 100%; z-index: 50; background: var(--panel-bg); border: 1px solid var(--gold-dim); border-radius: 4px; padding: 6px; min-width: 180px; }
+.craft-tooltip.open { display: block; }
+.craft-tip-body { display: flex; gap: 6px; align-items: center; }
+.craft-tip-img { width: 32px; height: 32px; flex-shrink: 0; }
+.craft-tip-img img { width: 100%; height: 100%; object-fit: contain; }
+.craft-progress { height: 4px; background: rgba(0,0,0,0.5); border-radius: 2px; margin-top: 4px; overflow: hidden; }
+.craft-progress-fill { height: 100%; background: var(--gold-bright); width: 0; }
+
+.gladiator-portrait { position: relative; overflow: hidden; }
+.gladiator-portrait .char-3d-viewport { position: absolute; inset: 0; width: 100%; height: 100%; min-height: 180px; }
+.gladiator-portrait #char-3d-container { width: 100%; height: 100%; min-height: 180px; }
+
+.char-3d-fx { position: absolute; inset: 0; pointer-events: none; }
+
+.training-header { font-family: 'Cinzel', serif; color: var(--gold-bright); text-transform: uppercase; letter-spacing: 0.5px; border-bottom: 2px solid var(--gold); padding-bottom: 4px; margin-bottom: 6px; }
+.training-grid { display: flex; gap: 6px; }
+.training-item { flex: 1; background: var(--panel-bg); border: 1px solid var(--gold-dim); border-radius: 4px; padding: 6px; text-align: center; }
+.training-item .t-img { width: 36px; height: 36px; margin: 0 auto 4px; object-fit: contain; }
+.training-item .t-name { color: var(--text-gold); font-size: 10px; }
+.tier-owned-check { color: #4caf50; }
+
+.inventory-cols { display: flex; gap: 8px; flex-wrap: wrap; }
+.inv-col { flex: 1; min-width: 220px; background: var(--panel-bg); border: 2px solid var(--gold-dim); border-radius: 4px; padding: 6px; }
+.item-icon { width: 44px; height: 44px; position: relative; flex-shrink: 0; }
+.item-icon-inner { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
+.item-durability-bar { height: 3px; background: rgba(0,0,0,0.5); border-radius: 2px; margin-top: 3px; overflow: hidden; }
+.item-durability-fill { height: 100%; background: #4caf50; }
+.item-info { flex: 1; }
+.item-stats { font-size: 10px; color: var(--text-muted); }
+.item-actions { display: flex; flex-direction: column; gap: 3px; }
+body.page-lager .item-card:not(.slot-card) {
+  display: flex;
+  gap: 8px;
+  padding: 6px;
+  margin-bottom: 6px;
+  align-items: center;
+}
+.item-tooltip { display: none; position: absolute; background: var(--panel-bg); border: 1px solid var(--gold-dim); border-radius: 4px; padding: 8px; z-index: 60; font-size: 10px; width: 200px; max-width: 200px; }
+.item-tooltip .tip-header { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+.item-tooltip .tip-header img { width: 40px; height: 40px; flex-shrink: 0; object-fit: contain; border: 1px solid var(--gold-dim); background: #000; }
+.item-tooltip .tip-title { font-weight: bold; font-size: 11px; color: var(--gold-bright); }
+.item-tooltip .tip-stats { font-size: 10px; line-height: 1.4; color: var(--text-muted); }
+.action-bar { display: flex; gap: 6px; margin: 10px 0; }
+.lager-equip-form { display: inline; }
+
+.weapon-hotbar-panel { background: var(--panel-bg); border: 1px solid var(--gold-dim); border-radius: 4px; margin-bottom: 8px; }
+.weapon-hotbar-panel-toggle { width: 100%; background: linear-gradient(180deg, var(--wood-light) 0%, var(--wood-mid) 100%); border: none; color: var(--text-light); font-family: 'Cinzel', serif; padding: 6px 8px; display: flex; align-items: center; gap: 6px; cursor: pointer; }
+.weapon-hotbar-panel-title { color: var(--gold-bright); font-size: 11px; }
+.weapon-hotbar-panel-hint { font-size: 9px; color: var(--text-muted); flex: 1; }
+.weapon-hotbar-panel-badge { background: rgba(0,0,0,0.4); border: 1px solid var(--gold-dim); border-radius: 3px; padding: 1px 5px; font-size: 10px; }
+.weapon-hotbar-panel-body { padding: 6px; }
+.weapon-hotbar-panel-body[hidden] { display: none; }
+.weapon-hotbar-panel-desc { font-size: 10px; color: var(--text-muted); margin-bottom: 6px; }
+.weapon-hotbar-slots { display: flex; flex-wrap: wrap; gap: 4px; }
+.weapon-hotbar-slot { background: rgba(0,0,0,0.35); border: 1px solid var(--gold-dim); border-radius: 3px; padding: 4px; min-width: 70px; }
+.weapon-hotbar-slot.is-filled { border-color: var(--gold-bright); }
+.weapon-hotbar-slot-head { display: flex; gap: 4px; align-items: center; font-size: 10px; }
+.weapon-hotbar-slot-num { color: var(--gold-bright); font-weight: bold; }
+.weapon-hotbar-slot-action-btn, .weapon-hotbar-slot-pick-btn, .weapon-hotbar-menu-btn { font-family: 'Cinzel', serif; background: linear-gradient(180deg, var(--wood-light) 0%, var(--wood-mid) 100%); border: 1px solid var(--gold-dim); color: var(--text-light); border-radius: 3px; font-size: 9px; padding: 2px 5px; cursor: pointer; }
+.weapon-hotbar-slot-actions[hidden] { display: none; }
+.weapon-hotbar-slot-picker[hidden] { display: none; }
+.weapon-hotbar-slot-picker { background: var(--panel-bg); border: 1px solid var(--gold-dim); border-radius: 3px; padding: 4px; margin-top: 4px; }
+.weapon-hotbar-assign-wrap, .weapon-hotbar-assign-pop { background: var(--panel-bg); border: 1px solid var(--gold-dim); border-radius: 4px; }
+.weapon-hotbar-assign-grid { display: flex; flex-wrap: wrap; gap: 4px; }
+.weapon-hotbar-assign-btn { font-family: 'Cinzel', serif; background: linear-gradient(180deg, var(--wood-light) 0%, var(--wood-mid) 100%); border: 1px solid var(--gold-dim); color: var(--text-light); border-radius: 3px; font-size: 10px; padding: 3px 6px; cursor: pointer; }
+.weapon-hotbar-assign-btn--active { border-color: var(--gold-bright); color: var(--gold-bright); }
+.weapon-hotbar-badge { background: rgba(0,0,0,0.4); border: 1px solid var(--gold-dim); border-radius: 3px; padding: 0 4px; font-size: 9px; }
+
+.alloy-bar { display: flex; gap: 6px; }
+.alloy-btn, .alloy-input { font-family: 'Cinzel', serif; background: linear-gradient(180deg, var(--wood-light) 0%, var(--wood-mid) 100%); border: 1px solid var(--gold-dim); color: var(--text-light); border-radius: 4px; padding: 4px 8px; }
+.alloy-buy-form { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.alloy-desc-box { background: var(--panel-bg); border: 1px solid var(--gold-dim); border-radius: 4px; padding: 6px; margin-top: 6px; }
+.alloy-desc-grid { display: flex; gap: 8px; align-items: center; }
+.alloy-desc-img, .alloy-img-small { width: 32px; height: 32px; object-fit: contain; }
+.alloy-desc-text { font-size: 10px; color: var(--text-light); }
+.alloy-details { font-size: 10px; color: var(--text-muted); }
+.alloy-stat-box { background: rgba(0,0,0,0.3); border-radius: 3px; padding: 4px; margin-top: 4px; }
+.alloy-title { color: var(--gold-bright); font-family: 'Cinzel', serif; }
+.alloy-footer-header { color: var(--gold-bright); font-family: 'Cinzel', serif; text-transform: uppercase; border-bottom: 2px solid var(--gold); padding-bottom: 4px; margin-bottom: 6px; }
+.alloy-info-footer { font-size: 10px; color: var(--text-muted); margin-top: 4px; }
+
+.lager-spec-panel { background: var(--panel-bg); border: 2px solid var(--gold-dim); border-radius: 4px; padding: 8px; margin-top: 10px; }
+.lager-spec-title { color: var(--gold-bright); font-family: 'Cinzel', serif; text-transform: uppercase; border-bottom: 2px solid var(--gold); padding-bottom: 4px; margin-bottom: 6px; }
+.lager-spec-inner { display: flex; gap: 8px; align-items: center; }
+.lager-spec-text { font-size: 11px; color: var(--text-light); }
+.lager-info-toggle-btn { font-family: 'Cinzel', serif; background: linear-gradient(180deg, var(--wood-light) 0%, var(--wood-mid) 100%); border: 1px solid var(--gold-dim); color: var(--text-light); border-radius: 4px; padding: 3px 8px; cursor: pointer; font-size: 10px; }
+
+/* Hover-Ziele für Staub-Partikel — kein position:fixed (zerstörte sonst das gesamte Layout) */
+.lager-alloy-trail-trigger { cursor: default; }
+.lager-to-arena-blink { animation: lager-arena-blink 1.4s ease-in-out infinite; }
+@keyframes lager-arena-blink { 0%, 100% { box-shadow: 0 0 0 0 rgba(255,80,20,0.6); } 50% { box-shadow: 0 0 18px 4px rgba(255,80,20,0.8); } }
+.big-btn.disabled, .t-btn.locked { opacity: 0.6; cursor: not-allowed; }
+
+.lager-container.lager-glory-theme {
+  font-family: 'Cinzel', serif;
+  color: var(--text-light);
+  max-width: 1040px;
+  margin: 0 auto;
+  position: relative;
+}
+.stats-panel { background: var(--panel-bg); border: 2px solid var(--gold-dim); border-radius: 4px; margin-bottom: 8px; }
+.stats-header, .col-header {
+  background: linear-gradient(180deg, var(--wood-light) 0%, var(--wood-mid) 100%);
+  border-bottom: 2px solid var(--gold);
+  color: var(--gold-bright);
+  font-family: 'Cinzel', serif;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 6px 10px;
+  border-radius: 4px 4px 0 0;
+}
+.stats-split-container { display: flex; gap: 10px; padding: 8px; flex-wrap: wrap; }
+.stats-content { flex: 1; min-width: 200px; }
+.stat-row { display: flex; justify-content: space-between; gap: 8px; padding: 3px 4px; border-bottom: 1px solid rgba(201,162,39,0.18); font-size: 11px; }
+.stat-row span:first-child { color: var(--text-muted); }
+.t-btn, .big-btn, .mini-btn, .upgrade-btn {
+  font-family: 'Cinzel', serif;
+  background: linear-gradient(180deg, var(--wood-light) 0%, var(--wood-mid) 100%);
+  border: 1px solid var(--gold-dim);
+  color: var(--text-light);
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 10px;
+  cursor: pointer;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.8);
+}
+.t-btn:hover, .big-btn:hover, .mini-btn:hover, .upgrade-btn:hover {
+  background: linear-gradient(180deg, var(--gold-dim) 0%, var(--wood-mid) 100%);
+  border-color: var(--gold-bright);
+  color: var(--gold-bright);
+}
+.t-btn.done { background: linear-gradient(180deg, #2e7d32 0%, #1b5e20 100%); border-color: #4caf50; color: #d8ffd8; }
+.big-btn.arena-btn { font-size: 13px; padding: 10px; }
+.item-card .item-name { color: var(--text-gold); font-weight: bold; font-size: 11px; }
+.item-card.equipped:not(.slot-card):not(.broken) { border: 1px solid var(--gold-bright); box-shadow: 0 0 6px rgba(255,215,0,0.3); }
+.weapon-hotbar-panel-chevron { color: var(--gold-bright); }
+.weapon-hotbar-slot-actions--empty, .weapon-hotbar-slot-actions--filled { display: flex; gap: 3px; margin-top: 3px; }
+.weapon-hotbar-slot-name { color: var(--text-light); flex: 1; overflow: hidden; text-overflow: ellipsis; }
+.weapon-hotbar-slot-action-btn--clear, .weapon-hotbar-slot-clear { color: #ff8080; }
+.weapon-hotbar-slot-picker-title { color: var(--gold-bright); font-size: 10px; margin-bottom: 4px; }
+.weapon-hotbar-slot-picker-list { display: flex; flex-direction: column; gap: 3px; }
+.weapon-hotbar-slot-pick-open { }
+.lager-char-switch-loader-sakura { font-size: 28px; }
+.lager-char-switch-loader-text { margin-top: 8px; }
+.char-bg-current { z-index: 1; }
+.char-3d-fx-storm-bg, .char-3d-fx-bg-illum, .char-3d-fx-lightning, .char-3d-fx-sakura, .char-3d-fx-smoke { opacity: 0.5; }
+.craft-tip-info { flex: 1; }
+.craft-tip-head, .tip-header, .tip-title { color: var(--gold-bright); font-size: 10px; }
+.tip-stats { font-size: 10px; color: var(--text-muted); }
+
+
+
+#char-3d-container {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 3;
+    }
+    #char-3d-container canvas {
+        display: block;
+        position: relative;
+        z-index: 0;
+    }
+    .char-3d-fx {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+    }
+    .char-3d-fx-storm-bg {
+        z-index: 0;
+        background:
+            radial-gradient(ellipse 85% 55% at 50% 100%, rgba(55, 42, 28, 0.75) 0%, transparent 58%),
+            radial-gradient(ellipse 90% 70% at 22% 15%, rgba(35, 38, 72, 0.35) 0%, transparent 45%),
+            radial-gradient(ellipse 70% 50% at 82% 25%, rgba(30, 25, 55, 0.25) 0%, transparent 50%),
+            linear-gradient(180deg, #121018 0%, #0a0608 45%, #181008 100%);
+    }
+    /* Sanfte Szene-Aufhellung im Takt der Blitze (hinter dem Modell) */
+    .char-3d-fx-bg-illum {
+        z-index: 1;
+        opacity: 0;
+        mix-blend-mode: normal;
+        background:
+            radial-gradient(ellipse 130% 115% at 50% 40%, rgba(255, 252, 240, 0.9) 0%, rgba(200, 215, 255, 0.5) 32%, rgba(60, 70, 100, 0.22) 58%, transparent 76%);
+        will-change: opacity;
+    }
+    .char-3d-fx-bg-illum-a { animation: char3dBgIllumA 10.2s ease-in-out infinite; }
+    .char-3d-fx-bg-illum-b { animation: char3dBgIllumB 12.3s ease-in-out infinite 1.35s; }
+    .char-3d-fx-bg-illum-c { animation: char3dBgIllumC 11.1s ease-in-out infinite 0.6s; }
+    .char-3d-fx-bg-illum-d { animation: char3dBgIllumD 14.4s ease-in-out infinite 3.3s; }
+    .char-3d-fx-bg-illum-a2 { animation: char3dBgIllumA 8.7s ease-in-out infinite 4.95s; }
+    .char-3d-fx-bg-illum-b2 { animation: char3dBgIllumB 10.8s ease-in-out infinite 6.9s; }
+    .char-3d-fx-bg-illum-c2 { animation: char3dBgIllumC 13.2s ease-in-out infinite 8.4s; }
+    .char-3d-fx-bg-illum-d2 { animation: char3dBgIllumD 9.6s ease-in-out infinite 2.55s; }
+    @keyframes char3dBgIllumA {
+        0%, 100% { opacity: 0; }
+        8% { opacity: 0; } 8.25% { opacity: 0.28; } 8.5% { opacity: 0; }
+        34% { opacity: 0; } 34.2% { opacity: 0.22; } 34.45% { opacity: 0.04; } 34.7% { opacity: 0.24; } 35% { opacity: 0; }
+        71% { opacity: 0; } 71.15% { opacity: 0.18; } 71.4% { opacity: 0; }
+        88% { opacity: 0; } 88.3% { opacity: 0.34; } 88.55% { opacity: 0.06; } 88.85% { opacity: 0.27; } 89.2% { opacity: 0; }
+    }
+    @keyframes char3dBgIllumB {
+        0%, 100% { opacity: 0; }
+        12% { opacity: 0; } 12.2% { opacity: 0.26; } 12.5% { opacity: 0; }
+        41% { opacity: 0; } 41.25% { opacity: 0.3; } 41.5% { opacity: 0.06; } 41.75% { opacity: 0.23; } 42.1% { opacity: 0; }
+        63% { opacity: 0; } 63.18% { opacity: 0.19; } 63.4% { opacity: 0; }
+        91% { opacity: 0; } 91.2% { opacity: 0.33; } 91.45% { opacity: 0; }
+        96% { opacity: 0; } 96.15% { opacity: 0.17; } 96.35% { opacity: 0; }
+    }
+    @keyframes char3dBgIllumC {
+        0%, 100% { opacity: 0; }
+        5% { opacity: 0; } 5.2% { opacity: 0.25; } 5.45% { opacity: 0; }
+        22% { opacity: 0; } 22.1% { opacity: 0.16; } 22.25% { opacity: 0; } 22.4% { opacity: 0.21; } 22.6% { opacity: 0; }
+        51% { opacity: 0; } 51.2% { opacity: 0.32; } 51.5% { opacity: 0.05; } 51.75% { opacity: 0.28; } 52.05% { opacity: 0; }
+        76% { opacity: 0; } 76.12% { opacity: 0.15; } 76.3% { opacity: 0; }
+        93% { opacity: 0; } 93.22% { opacity: 0.29; } 93.5% { opacity: 0; }
+    }
+    @keyframes char3dBgIllumD {
+        0%, 100% { opacity: 0; }
+        18% { opacity: 0; } 18.15% { opacity: 0.23; } 18.4% { opacity: 0; }
+        29% { opacity: 0; } 29.08% { opacity: 0.14; } 29.22% { opacity: 0.25; } 29.45% { opacity: 0; }
+        55% { opacity: 0; } 55.2% { opacity: 0.34; } 55.48% { opacity: 0.04; } 55.7% { opacity: 0.21; } 55.95% { opacity: 0; }
+        82% { opacity: 0; } 82.18% { opacity: 0.19; } 82.4% { opacity: 0; }
+    }
+    /* Normal-Blend + stärkere Farben: soft-light war auf WebGL praktisch unsichtbar */
+    .char-3d-fx-smoke {
+        z-index: 10;
+        inset: -14% -12% -28% -12%;
+        width: auto;
+        height: auto;
+        filter: blur(22px);
+        mix-blend-mode: normal;
+        will-change: transform, opacity;
+        -webkit-mask-image: linear-gradient(to top, #000 0%, #000 52%, rgba(0, 0, 0, 0.88) 72%, rgba(0, 0, 0, 0.45) 88%, rgba(0, 0, 0, 0.15) 100%);
+        mask-image: linear-gradient(to top, #000 0%, #000 52%, rgba(0, 0, 0, 0.88) 72%, rgba(0, 0, 0, 0.45) 88%, rgba(0, 0, 0, 0.15) 100%);
+    }
+    .char-3d-fx-smoke-1 {
+        background: radial-gradient(ellipse 88% 50% at 48% 100%, rgba(228, 222, 212, 0.72) 0%, rgba(160, 152, 142, 0.35) 45%, transparent 72%);
+        animation: char3dSmokeDrift1 9s ease-in-out infinite;
+    }
+    .char-3d-fx-smoke-2 {
+        background: radial-gradient(ellipse 78% 52% at 62% 100%, rgba(200, 194, 186, 0.68) 0%, rgba(130, 124, 118, 0.32) 48%, transparent 70%);
+        animation: char3dSmokeDrift2 11s ease-in-out infinite 1.2s;
+    }
+    .char-3d-fx-smoke-3 {
+        background: radial-gradient(ellipse 70% 44% at 32% 100%, rgba(190, 184, 176, 0.62) 0%, rgba(110, 106, 100, 0.3) 50%, transparent 68%);
+        animation: char3dSmokeDrift3 7.5s ease-in-out infinite 0.6s;
+    }
+    .char-3d-fx-smoke-4 {
+        background: radial-gradient(ellipse 95% 55% at 72% 98%, rgba(210, 204, 196, 0.58) 0%, rgba(140, 134, 128, 0.28) 46%, transparent 68%);
+        animation: char3dSmokeDrift4 13s ease-in-out infinite 2.4s;
+    }
+    .char-3d-fx-smoke-5 {
+        background: radial-gradient(ellipse 62% 58% at 18% 94%, rgba(198, 192, 184, 0.6) 0%, rgba(120, 115, 110, 0.3) 52%, transparent 66%);
+        animation: char3dSmokeDrift5 10.5s ease-in-out infinite 0.3s;
+    }
+    .char-3d-fx-smoke-6 {
+        background:
+            radial-gradient(ellipse 75% 42% at 50% 100%, rgba(215, 208, 200, 0.55) 0%, rgba(145, 138, 132, 0.28) 48%, transparent 64%),
+            radial-gradient(ellipse 50% 34% at 85% 98%, rgba(175, 168, 162, 0.45) 0%, transparent 58%);
+        animation: char3dSmokeDrift6 8s ease-in-out infinite 1.8s;
+    }
+    @keyframes char3dSmokeDrift1 {
+        0%, 100% { transform: translate3d(0, 14%, 0) scale(1); opacity: 0.65; }
+        50% { transform: translate3d(6%, -28%, 0) scale(1.14); opacity: 0.92; }
+    }
+    @keyframes char3dSmokeDrift2 {
+        0%, 100% { transform: translate3d(0, 18%, 0) scale(1.02); opacity: 0.58; }
+        50% { transform: translate3d(-10%, -32%, 0) scale(1.2); opacity: 0.88; }
+    }
+    @keyframes char3dSmokeDrift3 {
+        0%, 100% { transform: translate3d(0, 12%, 0) scale(1); opacity: 0.6; }
+        50% { transform: translate3d(12%, -22%, 0) scale(1.12); opacity: 0.9; }
+    }
+    @keyframes char3dSmokeDrift4 {
+        0%, 100% { transform: translate3d(-4%, 16%, 0) scale(1.05); opacity: 0.55; }
+        50% { transform: translate3d(8%, -26%, 0) scale(1.18); opacity: 0.85; }
+    }
+    @keyframes char3dSmokeDrift5 {
+        0%, 100% { transform: translate3d(0, 20%, 0) scale(1.08); opacity: 0.52; }
+        50% { transform: translate3d(-14%, -20%, 0) scale(1.14); opacity: 0.82; }
+    }
+    @keyframes char3dSmokeDrift6 {
+        0%, 100% { transform: translate3d(4%, 10%, 0) scale(1); opacity: 0.58; }
+        50% { transform: translate3d(-6%, -30%, 0) scale(1.16); opacity: 0.9; }
+    }
+    .char-3d-fx-lightning {
+        z-index: 2;
+        opacity: 0;
+        mix-blend-mode: screen;
+        background:
+            linear-gradient(118deg, transparent 42%, rgba(200, 215, 255, 0.12) 47%, rgba(255, 255, 255, 0.92) 49.8%, rgba(160, 185, 255, 0.4) 51.5%, transparent 56%),
+            linear-gradient(96deg, transparent 58%, rgba(255, 250, 220, 0.75) 50%, transparent 52%);
+        animation: char3dLightningA 10.2s ease-in-out infinite;
+        will-change: opacity;
+    }
+    .char-3d-fx-lightning-2 {
+        animation: char3dLightningB 12.3s ease-in-out infinite 1.35s;
+        background:
+            linear-gradient(72deg, transparent 48%, rgba(255, 255, 255, 0.88) 50.5%, transparent 53%),
+            linear-gradient(154deg, transparent 60%, rgba(180, 200, 255, 0.35) 50%, transparent 51%);
+    }
+    .char-3d-fx-lightning-3 {
+        animation: char3dLightningC 11.1s ease-in-out infinite 0.6s;
+        background:
+            linear-gradient(132deg, transparent 44%, rgba(255, 255, 255, 0.9) 49.5%, transparent 54%),
+            linear-gradient(88deg, transparent 52%, rgba(220, 235, 255, 0.55) 50%, transparent 51%);
+    }
+    .char-3d-fx-lightning-4 {
+        animation: char3dLightningD 14.4s ease-in-out infinite 3.3s;
+        background:
+            linear-gradient(64deg, transparent 46%, rgba(255, 252, 240, 0.85) 50.2%, transparent 52%),
+            linear-gradient(168deg, transparent 38%, rgba(170, 190, 255, 0.45) 50%, transparent 51.5%);
+    }
+    .char-3d-fx-lightning-5 {
+        animation: char3dLightningA 8.7s ease-in-out infinite 4.95s;
+        background:
+            linear-gradient(102deg, transparent 40%, rgba(255, 255, 255, 0.78) 50%, transparent 53%),
+            linear-gradient(22deg, transparent 62%, rgba(200, 210, 255, 0.5) 50%, transparent 51%);
+    }
+    .char-3d-fx-lightning-6 {
+        animation: char3dLightningB 10.8s ease-in-out infinite 6.9s;
+        background:
+            linear-gradient(142deg, transparent 50%, rgba(255, 255, 255, 0.82) 50.4%, transparent 51%),
+            linear-gradient(56deg, transparent 48%, rgba(240, 248, 255, 0.65) 50%, transparent 52%);
+    }
+    .char-3d-fx-lightning-7 {
+        animation: char3dLightningC 13.2s ease-in-out infinite 8.4s;
+        background:
+            linear-gradient(78deg, transparent 43%, rgba(255, 255, 255, 0.88) 50.1%, transparent 52.5%),
+            linear-gradient(110deg, transparent 55%, rgba(160, 175, 255, 0.4) 50%, transparent 51%);
+    }
+    .char-3d-fx-lightning-8 {
+        animation: char3dLightningD 9.6s ease-in-out infinite 2.55s;
+        background:
+            linear-gradient(125deg, transparent 47%, rgba(255, 255, 255, 0.75) 49.8%, transparent 51.2%),
+            linear-gradient(95deg, transparent 44%, rgba(255, 255, 255, 0.55) 50%, transparent 51%);
+    }
+    @keyframes char3dLightningA {
+        0%, 100% { opacity: 0; }
+        8% { opacity: 0; } 8.25% { opacity: 0.72; } 8.5% { opacity: 0; }
+        34% { opacity: 0; } 34.2% { opacity: 0.55; } 34.45% { opacity: 0.08; } 34.7% { opacity: 0.62; } 35% { opacity: 0; }
+        71% { opacity: 0; } 71.15% { opacity: 0.48; } 71.4% { opacity: 0; }
+        88% { opacity: 0; } 88.3% { opacity: 0.82; } 88.55% { opacity: 0.12; } 88.85% { opacity: 0.68; } 89.2% { opacity: 0; }
+    }
+    @keyframes char3dLightningB {
+        0%, 100% { opacity: 0; }
+        12% { opacity: 0; } 12.2% { opacity: 0.68; } 12.5% { opacity: 0; }
+        41% { opacity: 0; } 41.25% { opacity: 0.78; } 41.5% { opacity: 0.15; } 41.75% { opacity: 0.58; } 42.1% { opacity: 0; }
+        63% { opacity: 0; } 63.18% { opacity: 0.5; } 63.4% { opacity: 0; }
+        91% { opacity: 0; } 91.2% { opacity: 0.88; } 91.45% { opacity: 0; }
+        96% { opacity: 0; } 96.15% { opacity: 0.45; } 96.35% { opacity: 0; }
+    }
+    @keyframes char3dLightningC {
+        0%, 100% { opacity: 0; }
+        5% { opacity: 0; } 5.2% { opacity: 0.65; } 5.45% { opacity: 0; }
+        22% { opacity: 0; } 22.1% { opacity: 0.42; } 22.25% { opacity: 0; } 22.4% { opacity: 0.55; } 22.6% { opacity: 0; }
+        51% { opacity: 0; } 51.2% { opacity: 0.8; } 51.5% { opacity: 0.1; } 51.75% { opacity: 0.7; } 52.05% { opacity: 0; }
+        76% { opacity: 0; } 76.12% { opacity: 0.38; } 76.3% { opacity: 0; }
+        93% { opacity: 0; } 93.22% { opacity: 0.74; } 93.5% { opacity: 0; }
+    }
+    @keyframes char3dLightningD {
+        0%, 100% { opacity: 0; }
+        18% { opacity: 0; } 18.15% { opacity: 0.58; } 18.4% { opacity: 0; }
+        29% { opacity: 0; } 29.08% { opacity: 0.35; } 29.22% { opacity: 0.62; } 29.45% { opacity: 0; }
+        55% { opacity: 0; } 55.2% { opacity: 0.85; } 55.48% { opacity: 0.05; } 55.7% { opacity: 0.52; } 55.95% { opacity: 0; }
+        82% { opacity: 0; } 82.18% { opacity: 0.48; } 82.4% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+        .char-3d-fx-bg-illum-a,
+        .char-3d-fx-bg-illum-b,
+        .char-3d-fx-bg-illum-c,
+        .char-3d-fx-bg-illum-d,
+        .char-3d-fx-bg-illum-a2,
+        .char-3d-fx-bg-illum-b2,
+        .char-3d-fx-bg-illum-c2,
+        .char-3d-fx-bg-illum-d2,
+        .char-3d-fx-smoke-1,
+        .char-3d-fx-smoke-2,
+        .char-3d-fx-smoke-3,
+        .char-3d-fx-smoke-4,
+        .char-3d-fx-smoke-5,
+        .char-3d-fx-smoke-6,
+        .char-3d-fx-lightning,
+        .char-3d-fx-lightning-2,
+        .char-3d-fx-lightning-3,
+        .char-3d-fx-lightning-4,
+        .char-3d-fx-lightning-5,
+        .char-3d-fx-lightning-6,
+        .char-3d-fx-lightning-7,
+        .char-3d-fx-lightning-8 {
+            animation: none !important;
+        }
+        .char-3d-fx-smoke { opacity: 0.4; transform: none; }
+    }
+.lager-alloy-trail-particle {
+        position: fixed;
+        left: 0;
+        top: 0;
+        border-radius: 50%;
+        pointer-events: none;
+        z-index: 99990;
+        opacity: 0.92;
+        transform: translate(-50%, -50%) scale(1);
+        will-change: transform, opacity;
+    }
+    .lager-alloy-trail-particle--ice {
+        background: radial-gradient(circle at 35% 30%, #f0feff 0%, #7fd4ff 42%, rgba(60, 150, 255, 0.45) 68%, transparent 92%);
+        box-shadow: 0 0 5px 2px rgba(160, 230, 255, 0.65), 0 0 12px 3px rgba(80, 180, 255, 0.35);
+    }
+    .lager-alloy-trail-particle--poison {
+        background: radial-gradient(circle at 35% 30%, #e8ffd8 0%, #6fe86a 38%, rgba(40, 160, 60, 0.5) 65%, transparent 92%);
+        box-shadow: 0 0 5px 2px rgba(140, 255, 140, 0.55), 0 0 12px 3px rgba(60, 200, 80, 0.4);
+    }
+    .lager-alloy-trail-particle--ruby {
+        background: radial-gradient(circle at 35% 30%, #fff5e8 0%, #ff8a4a 36%, rgba(255, 60, 40, 0.5) 64%, transparent 92%);
+        box-shadow: 0 0 5px 2px rgba(255, 180, 120, 0.6), 0 0 12px 3px rgba(255, 100, 60, 0.38);
+    }
+    .lager-alloy-trail-particle--gold {
+        background: radial-gradient(circle at 35% 30%, #fff8dc 0%, #ffd27a 36%, rgba(204, 150, 40, 0.5) 64%, transparent 92%);
+        box-shadow: 0 0 5px 2px rgba(255, 220, 120, 0.65), 0 0 12px 3px rgba(212, 175, 55, 0.4);
+    }
+    .lager-alloy-trail-particle.lager-alloy-trail-particle--go {
+        animation: lagerAlloyTrailParticle 0.95s ease-out forwards;
+    }
+    @keyframes lagerAlloyTrailParticle {
+        from {
+            opacity: 0.92;
+            transform: translate(-50%, -50%) scale(1);
+        }
+        to {
+            opacity: 0;
+            transform: translate(calc(-50% + var(--dx, 0px)), calc(-50% + var(--dy, 14px))) scale(0.15);
+        }
+    }
+

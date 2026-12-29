@@ -1,0 +1,1918 @@
+/* Marktplatz — klassisches Layout (Screenshot-Referenz) */
+
+/* Marktplatz — gleicher Chrome wie Lagerstätte (beige Leisten, Holz-Bühne) */
+
+body.page-lager.lager-has-layout.markt-preview-page .lager-content-stage > #game-wrapper.lager-classic-screen {
+  min-height: 100vh !important;
+}
+
+body.page-lager.lager-has-layout.markt-preview-page #main-frame.markt-main-frame {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0 0 4px 0 !important;
+  overflow: visible !important;
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  background: #312114 !important;
+  background-image: none !important;
+}
+
+body.page-lager.lager-has-layout.markt-preview-page #lager-chrome-below {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 8px 0 !important;
+}
+
+body.markt-preview-page .markt-classic-theme.market-wrapper {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 6px 8px 12px !important;
+  background: #312114 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 11px !important;
+  color: #1a1008 !important;
+}
+
+/* ── Kopfbereich ── */
+body.markt-preview-page .markt-classic-header {
+  display: flex;
+  gap: 10px;
+  align-items: stretch;
+  border: 1px solid #6a4028;
+  background: #312114;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+  box-shadow: none;
+}
+
+body.markt-preview-page .markt-classic-header-text {
+  flex: 1;
+  min-width: 0;
+}
+
+body.markt-preview-page .markt-classic-welcome-title {
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  color: #f0e0c0;
+  text-shadow: none;
+  margin-bottom: 6px;
+  line-height: 1.15;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  background: url("/assets/classic-reference/panel-header.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #7a3a20 0%, #4a2010 100%);
+  border: 1px solid #8a5030;
+  padding: 4px 8px;
+}
+
+body.markt-preview-page .markt-classic-welcome-desc {
+  font-size: 10px;
+  color: #e8dcc4;
+  line-height: 1.45;
+  padding: 0 2px;
+}
+
+body.markt-preview-page .markt-classic-mode-btns {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  gap: 4px;
+  flex-shrink: 0;
+  width: auto;
+}
+
+body.markt-preview-page .markt-mode-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 76px;
+  padding: 0;
+  border: 1px solid #6a5030;
+  background: url("/assets/classic-reference/button-normal.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #d4b888 0%, #a08058 100%);
+  color: #1a1208;
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: none;
+  overflow: hidden;
+}
+
+body.markt-preview-page .markt-mode-btn-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 4px;
+  background: #1a1008 url("/assets/classic-reference/item-slot.webp") center / 100% 100% no-repeat;
+  border-bottom: 1px solid #3a2418;
+}
+
+body.markt-preview-page .markt-mode-btn-icon img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+body.markt-preview-page .markt-mode-btn-label {
+  display: block;
+  text-align: center;
+  padding: 4px 2px;
+  font-size: 9px;
+  letter-spacing: 0.04em;
+  color: #1a1208;
+  background: transparent;
+  border-top: 1px solid #6a5030;
+  text-shadow: none;
+  text-transform: uppercase;
+}
+
+body.markt-preview-page .markt-mode-btn:hover .markt-mode-btn-icon {
+  filter: brightness(1.08);
+}
+
+body.markt-preview-page .markt-mode-btn.is-active {
+  border-color: #6a5030;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.2);
+}
+
+body.markt-preview-page .markt-merchant-bar {
+  text-align: center;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  color: #f0d9a0;
+  background: linear-gradient(180deg, #5a2010 0%, #3a1208 100%);
+  border: 1px solid #2a1008;
+  padding: 4px 8px;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+
+/* ── Kategorie-Tabs ── */
+body.markt-preview-page .markt-classic-theme .market-tabs {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  gap: 0 !important;
+  margin: 0 0 6px !important;
+  padding: 0 !important;
+  background: url("/assets/classic-reference/navigation-bg.webp") center / cover no-repeat,
+    linear-gradient(180deg, #d8c09a 0%, #b89468 50%, #9a7348 100%) !important;
+  border: 1px solid #3a2818 !important;
+  border-radius: 0 !important;
+  overflow: hidden !important;
+}
+
+body.markt-preview-page .markt-classic-theme .m-tab {
+  flex: 1 1 0 !important;
+  min-width: 0 !important;
+  padding: 7px 2px !important;
+  text-align: center !important;
+  text-decoration: none !important;
+  font-size: 9px !important;
+  font-weight: 700 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  letter-spacing: 0.04em !important;
+  text-transform: uppercase !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  border: none !important;
+  border-right: 1px solid #4a3020 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: #1a1208 !important;
+  box-shadow: none !important;
+}
+
+body.markt-preview-page .markt-classic-theme .m-tab:last-child {
+  border-right: none !important;
+}
+
+body.markt-preview-page .markt-classic-theme .m-tab:hover {
+  background: rgba(255, 235, 190, 0.22) !important;
+  color: #000 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .m-tab.m-tab-active {
+  background: rgba(70, 40, 18, 0.18) !important;
+  color: #000 !important;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* ── Hauptinhalt ── */
+body.markt-preview-page .markt-classic-theme .market-content {
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  padding: 4px 0 !important;
+  min-height: 0 !important;
+  box-shadow: none !important;
+  color: #e8dcc4 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .depot-container {
+  display: flex !important;
+  height: 300px !important;
+  gap: 8px !important;
+  margin-bottom: 8px !important;
+}
+
+body.markt-preview-page .markt-classic-theme .depot-grid-area {
+  flex: 1 !important;
+  border: 1px solid #6a4028 !important;
+  border-radius: 0 !important;
+  background: #312114 !important;
+  padding: 8px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  overflow: hidden !important;
+}
+
+body.markt-preview-page .markt-classic-theme .depot-header {
+  text-align: left !important;
+  background: url("/assets/classic-reference/panel-header.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #7a3a20 0%, #4a2010 100%) !important;
+  color: #f0e0c0 !important;
+  font-size: 10px !important;
+  font-weight: bold !important;
+  margin: 0 0 4px 0 !important;
+  padding: 3px 6px !important;
+  border: 1px solid #8a5030 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+}
+
+body.markt-preview-page .markt-classic-theme .depot-desc {
+  text-align: left !important;
+  color: #c9b896 !important;
+  font-size: 10px !important;
+  margin-bottom: 8px !important;
+  line-height: 1.35 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .item-grid {
+  display: grid !important;
+  grid-template-columns: repeat(7, 1fr) !important;
+  gap: 6px 4px !important;
+  overflow-y: auto !important;
+  flex: 1 !important;
+  align-content: start !important;
+  padding-right: 4px !important;
+}
+
+body.markt-preview-page .markt-classic-theme .item-wrapper {
+  width: 52px !important;
+  height: auto !important;
+  min-height: 58px !important;
+  margin: 0 auto 4px !important;
+  overflow: visible !important;
+}
+
+body.markt-preview-page .markt-classic-theme .item-slot-label {
+  display: block !important;
+  visibility: visible !important;
+  flex-shrink: 0;
+  z-index: 2;
+}
+
+body.markt-preview-page .markt-classic-theme .item-slot {
+  width: 48px !important;
+  height: 48px !important;
+  background: #1a1008 url("/assets/classic-reference/item-slot.webp") center / 100% 100% no-repeat !important;
+  border: 1px solid #3a2418 !important;
+  border-radius: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  position: relative !important;
+}
+
+body.markt-preview-page .markt-classic-theme .item-slot:hover {
+  border-color: #8c734b !important;
+  box-shadow: 0 0 6px rgba(212, 175, 55, 0.25) !important;
+}
+
+body.markt-preview-page .markt-classic-theme .item-slot.item-disabled {
+  border-color: #8b0000 !important;
+  background: #2a0808 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .item-slot-x {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 42px;
+  font-weight: bold;
+  color: #cc0000;
+  line-height: 1;
+  pointer-events: none;
+  text-shadow: 0 0 4px #000;
+  z-index: 3;
+}
+
+body.markt-preview-page .markt-classic-theme .item-slot-label {
+  width: 48px;
+  margin: 2px auto 0;
+  text-align: center;
+  font-size: 9px;
+  color: #ccc;
+  background: #111;
+  border: 1px solid #333;
+  padding: 1px 0;
+  line-height: 1.2;
+}
+
+body.markt-preview-page .markt-classic-theme .item-count-badge {
+  display: none !important;
+}
+
+body.markt-preview-page .markt-classic-theme .item-img {
+  width: 40px !important;
+  height: 40px !important;
+  pointer-events: none;
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+body.markt-preview-page .markt-classic-theme .depot-info-area {
+  width: 200px !important;
+  flex-shrink: 0 !important;
+  border: 1px solid #6a4028 !important;
+  border-radius: 0 !important;
+  background: #312114 !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+body.markt-preview-page .markt-classic-theme .info-header {
+  background: url("/assets/classic-reference/panel-header.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #7a3a20 0%, #4a2010 100%) !important;
+  color: #f0e0c0 !important;
+  font-size: 10px !important;
+  font-weight: bold !important;
+  text-align: left !important;
+  padding: 3px 6px !important;
+  border: 1px solid #8a5030 !important;
+  text-transform: uppercase !important;
+}
+
+body.markt-preview-page .markt-classic-theme .info-content {
+  flex: 1 !important;
+  padding: 4px 8px 8px !important;
+  font-size: 10px !important;
+  color: #c9b896 !important;
+  text-align: left !important;
+}
+
+body.markt-preview-page .markt-classic-theme .info-content .price-display {
+  color: #d4af37 !important;
+  font-weight: bold !important;
+  margin: 8px 0 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .info-content .buy-section {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #4a3020;
+}
+
+body.markt-preview-page .markt-classic-theme .info-content .buy-controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: flex-start;
+  margin-bottom: 6px;
+}
+
+body.markt-preview-page .markt-classic-theme .info-content .amount-input {
+  width: 48px;
+  background: #1a1008;
+  border: 1px solid #6a5030;
+  color: #f0e0c0;
+  text-align: center;
+  font-size: 11px;
+  padding: 4px 2px;
+}
+
+body.markt-preview-page .markt-classic-theme .info-content .buy-btn {
+  width: 100%;
+  padding: 6px 8px;
+  cursor: pointer;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+body.markt-preview-page .markt-classic-theme .belt-slot > .item-slot:not([data-id]) {
+  pointer-events: none;
+}
+
+body.markt-preview-page .markt-classic-theme .info-hint-line {
+  font-size: 10px;
+  color: #a08060;
+  margin-top: 12px;
+  line-height: 1.35;
+}
+
+/* ── Item-Leiste ── */
+body.markt-preview-page .markt-classic-theme .belt-area {
+  border: 1px solid #6a4028 !important;
+  border-radius: 0 !important;
+  background: #312114 !important;
+  padding: 8px !important;
+  text-align: left !important;
+}
+
+body.markt-preview-page .markt-classic-theme .belt-area .depot-header {
+  margin: 0 0 4px 0 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .belt-desc {
+  color: #c9b896 !important;
+  font-size: 10px !important;
+  margin-bottom: 8px !important;
+  text-align: left !important;
+}
+
+body.markt-preview-page .markt-classic-theme .belt-slots {
+  display: flex !important;
+  align-items: flex-end !important;
+  justify-content: flex-start !important;
+  gap: 4px !important;
+  flex-wrap: nowrap !important;
+  overflow-x: auto !important;
+}
+
+body.markt-preview-page .markt-classic-theme .belt-slot {
+  width: 52px !important;
+  height: auto !important;
+  background: transparent !important;
+  border: none !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 2px !important;
+  position: relative !important;
+}
+
+body.markt-preview-page .markt-classic-theme .belt-slot .item-slot {
+  width: 44px !important;
+  height: 44px !important;
+}
+
+body.markt-preview-page .markt-classic-theme .belt-number {
+  position: static !important;
+  font-size: 9px !important;
+  color: #ccc !important;
+  background: #111 !important;
+  border: 1px solid #333 !important;
+  width: 44px !important;
+  text-align: center !important;
+  padding: 1px 0 !important;
+  order: 2 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .belt-slot .item-slot {
+  order: 1 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .belt-slot.drag-over .item-slot,
+body.markt-preview-page .markt-classic-theme .item-grid.drag-over .item-slot,
+body.markt-preview-page .markt-classic-theme .depot-trash-zone.drag-over {
+  border-color: #5cb85c !important;
+  background: #1a2518 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .depot-trash-zone.drag-over {
+  border-color: #c44 !important;
+  background: rgba(120, 24, 24, 0.35) !important;
+}
+
+body.markt-preview-page .markt-classic-theme .belt-confirm-btn {
+  margin-left: 8px !important;
+  align-self: center !important;
+  padding: 10px 14px !important;
+  background: linear-gradient(180deg, #6b4a2a 0%, #3d2510 100%) !important;
+  border: 2px solid #5e4b35 !important;
+  color: #f0e6d4 !important;
+  font-size: 11px !important;
+  font-weight: bold !important;
+  cursor: pointer !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  white-space: nowrap !important;
+}
+
+body.markt-preview-page .markt-classic-theme .depot-trash-zone {
+  display: none !important;
+}
+
+/* ── Shop-Zeilen (Waffen/Rüstung) — gleiche dunkle Holzleiste wie Lager-Itemkarten ── */
+body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic {
+  display: flex !important;
+  align-items: stretch !important;
+  gap: 6px !important;
+  min-height: 0 !important;
+  padding: 4px 6px !important;
+  margin: 0 0 3px 0 !important;
+  background:
+    linear-gradient(180deg, rgba(8, 4, 2, 0.58) 0%, rgba(6, 3, 1, 0.68) 100%),
+    url("/assets/classic-reference/item-row.webp") center / 100% 100% no-repeat,
+    #1a0e08 !important;
+  border: 1px solid #3a2418 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  color: #e8dcc4 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic .market-shop-icon {
+  width: 36px !important;
+  height: 40px !important;
+  margin: 2px 0 0 !important;
+  flex-shrink: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  background: #1a1008 url("/assets/classic-reference/item-slot.webp") center / 100% 100% no-repeat !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-shadow: none !important;
+}
+
+body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic .market-shop-icon img {
+  max-width: 28px !important;
+  max-height: 32px !important;
+  object-fit: contain !important;
+}
+
+body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic .market-shop-main {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  padding: 1px 4px 1px 0 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic .market-shop-title-row {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 8px !important;
+  margin-bottom: 2px !important;
+}
+
+body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic .market-shop-name,
+body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic h3.market-shop-name {
+  margin: 0 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 10px !important;
+  font-weight: bold !important;
+  color: #f0e4c8 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.02em !important;
+  line-height: 1.15 !important;
+}
+
+/* Glory-Inline-Styles in markt.php überschreiben */
+body.markt-preview-page .markt-glory-theme.markt-classic-theme .market-shop-row.market-shop-row-classic .market-shop-name {
+  color: #f0e4c8 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.02em !important;
+}
+
+body.markt-preview-page .markt-glory-theme.markt-classic-theme .market-shop-row.market-shop-row-classic .market-shop-desc {
+  color: #d4c4a0 !important;
+  font-style: normal !important;
+}
+
+body.markt-preview-page .markt-glory-theme.markt-classic-theme .market-shop-row.market-shop-row-classic .market-shop-stat-line,
+body.markt-preview-page .markt-glory-theme.markt-classic-theme .market-shop-row.market-shop-row-classic .market-shop-price-line {
+  color: #d4c4a0 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic .market-shop-stars {
+  display: flex !important;
+  align-items: center !important;
+  gap: 1px !important;
+  flex-shrink: 0 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic .market-shop-star {
+  width: 9px !important;
+  height: 9px !important;
+  display: inline-block !important;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23666' d='M12 2l2.9 6.9 7.5.6-5.7 4.9 1.8 7.3L12 18.8 5.5 21.7l1.8-7.3L1.6 9.5l7.5-.6z'/%3E%3C/svg%3E") center / contain no-repeat !important;
+  opacity: 0.35 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic .market-shop-stars.is-gold .market-shop-star.is-lit {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23d4c4a0' d='M12 2l2.9 6.9 7.5.6-5.7 4.9 1.8 7.3L12 18.8 5.5 21.7l1.8-7.3L1.6 9.5l7.5-.6z'/%3E%3C/svg%3E") !important;
+  opacity: 1 !important;
+  filter: none !important;
+}
+
+body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic .market-shop-stars.is-silver .market-shop-star.is-lit {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23c0c0c0' d='M12 2l2.9 6.9 7.5.6-5.7 4.9 1.8 7.3L12 18.8 5.5 21.7l1.8-7.3L1.6 9.5l7.5-.6z'/%3E%3C/svg%3E") !important;
+  opacity: 1 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic .market-shop-desc {
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 8px !important;
+  font-style: normal !important;
+  color: #d4c4a0 !important;
+  line-height: 1.35 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: none !important;
+}
+
+body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic .market-shop-side {
+  width: 148px !important;
+  flex-shrink: 0 !important;
+  border-left: 1px solid #3a2418 !important;
+  padding: 1px 0 1px 8px !important;
+  text-align: left !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-start !important;
+}
+
+body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic .market-shop-stat-line,
+body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic .market-shop-price-line {
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 8px !important;
+  color: #d4c4a0 !important;
+  line-height: 1.3 !important;
+  margin: 0 0 1px 0 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic .market-shop-price-line {
+  margin: 1px 0 4px 0 !important;
+  font-weight: bold !important;
+}
+
+body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic .market-shop-price-line.gold,
+body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic .market-shop-price-line.silver {
+  color: #e8d4a0 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic .market-shop-actions {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 2px !important;
+  margin-top: auto !important;
+}
+
+body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic .market-shop-buy-form {
+  margin: 0 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic .market-buy-btn {
+  width: 100% !important;
+  min-height: 18px !important;
+  padding: 2px 4px !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 7px !important;
+  font-weight: bold !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+  line-height: 1.2 !important;
+  border: 1px solid #6a5030 !important;
+  border-radius: 0 !important;
+  cursor: pointer !important;
+  background: url("/assets/classic-reference/button-normal.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #d4b888 0%, #a08058 100%) !important;
+  color: #1a1208 !important;
+  box-shadow: none !important;
+}
+
+body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic .market-buy-btn:hover:not(:disabled) {
+  background: url("/assets/classic-reference/button-hover.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #ead4a8 0%, #c4a070 100%) !important;
+  color: #1a1208 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic .market-owned-badge {
+  margin-top: 2px !important;
+  padding: 2px 4px !important;
+  font-size: 8px !important;
+  text-align: center !important;
+  color: #e8dcc4 !important;
+  background: rgba(0, 0, 0, 0.28) !important;
+  border: 1px solid #3a2418 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .market-shop-row:not(.market-shop-row-classic) {
+  background:
+    linear-gradient(180deg, rgba(8, 4, 2, 0.58) 0%, rgba(6, 3, 1, 0.68) 100%),
+    url("/assets/classic-reference/item-row.webp") center / 100% 100% no-repeat,
+    #1a0e08 !important;
+  border: 1px solid #3a2418 !important;
+  border-radius: 0 !important;
+  margin-bottom: 3px !important;
+  padding: 4px 6px !important;
+}
+
+body.markt-preview-page .markt-classic-theme .market-buy-btn,
+body.markt-preview-page .markt-classic-theme .buy-btn {
+  background: url("/assets/classic-reference/button-normal.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #d4b888 0%, #a08058 100%) !important;
+  border: 1px solid #6a5030 !important;
+  color: #1a1208 !important;
+  border-radius: 0 !important;
+  font-size: 9px !important;
+}
+
+body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic .market-buy-btn,
+body.markt-preview-page .markt-classic-theme .market-shop-row:not(.market-shop-row-classic) .market-buy-btn,
+body.markt-preview-page .markt-classic-theme .market-shop-row:not(.market-shop-row-classic) .buy-btn {
+  background: url("/assets/classic-reference/button-normal.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #d4b888 0%, #a08058 100%) !important;
+  border: 1px solid #6a5030 !important;
+  color: #1a1208 !important;
+}
+
+@media (max-width: 900px) {
+  body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic {
+    flex-wrap: wrap !important;
+  }
+  body.markt-preview-page .markt-classic-theme .market-shop-row.market-shop-row-classic .market-shop-side {
+    width: 100% !important;
+    border-left: none !important;
+    border-top: 1px solid rgba(107, 26, 26, 0.35) !important;
+    padding: 8px 0 0 !important;
+  }
+}
+
+body.markt-preview-page .msg {
+  border-radius: 0 !important;
+  margin-bottom: 6px !important;
+}
+
+body.markt-preview-page .markt-classic-theme .market-header-box,
+body.markt-preview-page .markt-classic-theme .auction-header-stack,
+body.markt-preview-page .markt-classic-theme .auction-my-leads {
+  display: none !important;
+}
+
+body.markt-preview-page .markt-classic-craft-link {
+  text-align: right;
+  font-size: 9px;
+  margin: -2px 0 6px;
+}
+
+body.markt-preview-page .markt-classic-craft-link a {
+  color: #8b0000;
+}
+
+body.markt-preview-page .markt-classic-theme .info-empty-prompt {
+  margin-top: 40px;
+  color: #c9b896;
+}
+
+body.markt-preview-page .markt-classic-theme .price-display-idle {
+  margin-top: 12px;
+  color: #d4af37;
+  font-weight: bold;
+}
+
+body.markt-preview-page .modal-overlay {
+  z-index: 50000 !important;
+}
+
+/* ── Ansichten: Händler / Auktionshaus ── */
+body.markt-preview-page .markt-classic-theme .markt-main-view {
+  display: none;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-main-view.is-active {
+  display: block;
+}
+
+/* ── Auktionshaus (Classic — Screenshot-Layout) ── */
+body.markt-preview-page .markt-classic-theme.is-auction-view .market-tabs {
+  display: none !important;
+}
+
+body.markt-preview-page .markt-classic-header-auction {
+  display: none;
+  flex-direction: column;
+  gap: 0;
+  border: 2px solid #2b1509;
+  background: linear-gradient(180deg, #2a1808 0%, #1a0f06 100%);
+  padding: 0;
+  margin-bottom: 4px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 2px 6px rgba(0, 0, 0, 0.45);
+}
+
+body.markt-preview-page .markt-auction-title-bar {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  gap: 6px;
+  padding: 6px 8px;
+}
+
+body.markt-preview-page .markt-auction-title-main {
+  flex: 0 1 34%;
+  min-width: 140px;
+}
+
+body.markt-preview-page .markt-auction-welcome-title {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 16px;
+  font-weight: bold;
+  color: #cc2222;
+  text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.65);
+  line-height: 1.1;
+  margin-bottom: 2px;
+  letter-spacing: 0.02em;
+}
+
+body.markt-preview-page .markt-auction-timer-inline {
+  font-size: 10px;
+  color: #f0e6d4;
+  line-height: 1.3;
+  margin-bottom: 2px;
+}
+
+body.markt-preview-page .markt-auction-timer-inline.is-muted {
+  opacity: 0.75;
+}
+
+body.markt-preview-page .markt-auction-timer-inline .markt-auction-timer-value {
+  font-weight: bold;
+  font-variant-numeric: tabular-nums;
+  margin-left: 2px;
+}
+
+body.markt-preview-page .markt-auction-warn-inline {
+  font-size: 8px;
+  font-weight: bold;
+  color: #ff8888;
+  line-height: 1.25;
+}
+
+body.markt-preview-page .markt-auction-char-hint {
+  font-size: 8px;
+  font-weight: bold;
+  color: #e8d5a0;
+  line-height: 1.25;
+  margin-top: 2px;
+}
+
+body.markt-preview-page .markt-auction-tab-btns {
+  display: flex;
+  flex: 1 1 auto;
+  gap: 4px;
+  align-items: stretch;
+  min-width: 0;
+}
+
+body.markt-preview-page .markt-auction-tab-btn {
+  flex: 1 1 50%;
+  min-height: 52px;
+  padding: 4px 6px;
+  border: 1px solid #888;
+  background: linear-gradient(180deg, #c8c8c8 0%, #a0a0a0 55%, #888 100%);
+  color: #111;
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 9px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
+body.markt-preview-page .markt-auction-tab-btn.is-active {
+  background: linear-gradient(180deg, #f0e6c8 0%, #dcc89b 55%, #c9a96a 100%);
+  color: #1a1008;
+  border-color: #8b6914;
+}
+
+body.markt-preview-page .markt-auction-tab-btn:hover {
+  filter: brightness(1.06);
+}
+
+body.markt-preview-page .markt-classic-mode-btns-inline {
+  flex: 0 0 auto;
+  display: flex;
+  gap: 4px;
+}
+
+body.markt-preview-page .markt-classic-header-auction .markt-mode-btn {
+  width: 68px;
+  border-color: #5e4b35;
+}
+
+body.markt-preview-page .markt-classic-header-auction .markt-mode-btn-icon {
+  min-height: 48px;
+  background: linear-gradient(180deg, #e8d5a8 0%, #c9a96a 55%, #a8844a 100%);
+  border-bottom: 1px solid #5e4b35;
+}
+
+body.markt-preview-page .markt-classic-header-auction .markt-mode-btn-icon img {
+  width: 34px;
+  height: 34px;
+}
+
+body.markt-preview-page .markt-classic-theme.is-auction-view .markt-merchant-bar {
+  margin-bottom: 4px;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-panel.market-content {
+  min-height: 320px !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 2px 8px !important;
+  color: #1a1008 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-category-label {
+  text-align: center;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #2a1a0a;
+  padding: 2px 0 6px;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-start-btn {
+  background: linear-gradient(180deg, #e8e8e8 0%, #b8b8b8 55%, #9a9a9a 100%) !important;
+  border: 1px solid #666 !important;
+  color: #111 !important;
+  min-width: 220px;
+  padding: 8px 14px;
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 10px !important;
+  font-weight: bold !important;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-leads {
+  font-size: 10px;
+  color: #3d2814;
+  margin-bottom: 6px;
+  line-height: 1.4;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-leads-label {
+  font-weight: bold;
+  color: #2a1a0a;
+  margin-right: 6px;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-lead-chip {
+  display: inline-block;
+  margin: 2px 4px 2px 0;
+  padding: 2px 6px;
+  border: 1px solid #5e4b35;
+  background: rgba(0, 0, 0, 0.12);
+  color: #8b6914;
+  font-size: 9px;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-start-row {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-list {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 5px !important;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: stretch !important;
+  gap: 0 !important;
+  width: 100% !important;
+  min-height: 88px;
+  background: linear-gradient(180deg, rgba(42, 28, 16, 0.94) 0%, rgba(26, 16, 8, 0.98) 100%) !important;
+  border: 1px solid #a08050 !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.55) !important;
+  color: #f0e6d4 !important;
+  overflow: hidden;
+  text-align: left !important;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row.is-gold-auction {
+  border-color: #c9a96a !important;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row-icon {
+  flex: 0 0 78px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  border-right: 1px solid #5e4b35;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row-icon img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  image-rendering: auto;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row-body {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 6px 8px 5px;
+  border-right: 1px solid #5e4b35;
+  position: relative;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row-name {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 14px;
+  font-weight: bold;
+  color: #e8a820;
+  line-height: 1.15;
+  margin-bottom: 3px;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row-meta {
+  font-size: 9px;
+  color: #c9b896;
+  margin-bottom: 3px;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row-desc {
+  flex: 1 1 auto;
+  font-size: 10px;
+  color: #e8dcc4;
+  line-height: 1.35;
+  margin-bottom: 4px;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row-desc p {
+  margin: 0 0 4px;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row-leader {
+  margin-top: auto;
+  text-align: right;
+  font-size: 10px;
+  color: #f0e6d4;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row-leader-label {
+  color: #cc2222;
+  font-weight: bold;
+  margin-right: 3px;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row-leader-name {
+  color: #f0e6d4;
+  font-weight: bold;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row-leader-name.is-you {
+  color: #e8a820;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row-leader-none {
+  font-style: italic;
+  color: #9a8878;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row-side {
+  flex: 0 0 182px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 6px 8px;
+  background: rgba(0, 0, 0, 0.18);
+  position: relative;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row-side .markt-auction-row-power {
+  text-align: right;
+  margin-bottom: 2px;
+  font-size: 10px;
+  color: #f0e6d4;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row-bid-form {
+  margin-top: auto;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row-bid-form,
+body.markt-preview-page .markt-classic-theme .markt-auction-row-buyout-form {
+  margin: 0;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row-bid-row {
+  display: flex;
+  gap: 3px;
+  margin-top: auto;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row-bid-input {
+  flex: 1 1 auto;
+  min-width: 0;
+  width: auto !important;
+  max-width: 72px;
+  background: #fff !important;
+  border: 1px solid #666 !important;
+  border-radius: 0 !important;
+  color: #111 !important;
+  font-size: 10px !important;
+  padding: 3px 4px !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row-bid-btn,
+body.markt-preview-page .markt-classic-theme .markt-auction-row-buyout-btn {
+  background: linear-gradient(180deg, #f0f0f0 0%, #c8c8c8 45%, #a8a8a8 100%) !important;
+  border: 1px solid #666 !important;
+  color: #111 !important;
+  border-radius: 0 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 9px !important;
+  font-weight: bold !important;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row-bid-btn {
+  flex: 0 0 auto;
+  padding: 4px 7px !important;
+  white-space: nowrap;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row-bid-btn:hover,
+body.markt-preview-page .markt-classic-theme .markt-auction-row-buyout-btn:hover {
+  filter: brightness(1.05);
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row-buyout-label {
+  font-size: 9px;
+  color: #e8dcc4;
+  line-height: 1.25;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row-buyout-qty {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-qty-select {
+  width: 100%;
+  background: #fff;
+  border: 1px solid #666;
+  color: #111;
+  font-size: 10px;
+  padding: 1px 2px;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row-buyout-qty-hint {
+  font-size: 8px;
+  color: #c9b896;
+  line-height: 1.2;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-row-buyout-btn {
+  width: 100% !important;
+  padding: 5px 6px !important;
+  margin-top: 1px;
+}
+
+body.markt-preview-page .markt-classic-theme .markt-auction-empty {
+  width: 100%;
+  text-align: center;
+  color: #3d2814;
+  font-style: italic;
+  padding: 24px 12px;
+  font-size: 11px;
+}
+
+@media (max-width: 820px) {
+  body.markt-preview-page .markt-auction-title-bar {
+    flex-wrap: wrap;
+  }
+
+  body.markt-preview-page .markt-classic-theme .markt-auction-row {
+    flex-wrap: wrap !important;
+  }
+
+  body.markt-preview-page .markt-classic-theme .markt-auction-row-icon {
+    flex: 0 0 64px;
+  }
+
+  body.markt-preview-page .markt-classic-theme .markt-auction-row-body {
+    flex: 1 1 calc(100% - 64px);
+    border-right: none;
+  }
+
+  body.markt-preview-page .markt-classic-theme .markt-auction-row-name {
+    padding-right: 0;
+  }
+
+  body.markt-preview-page .markt-classic-theme .markt-auction-row-side {
+    flex: 1 1 100%;
+    border-top: 1px solid #5e4b35;
+  }
+
+  body.markt-preview-page .markt-classic-mode-btns-inline {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Unter-Dialoge (Letzte Gewinner, eigene Auktion) — klassisch */
+body.markt-preview-page .markt-classic-modal .auction-box {
+  width: min(520px, 94vw) !important;
+  max-height: 78vh !important;
+  background: linear-gradient(180deg, #e8d5a8 0%, #c9a96a 45%, #a8844a 100%) !important;
+  border: 3px solid #2b1509 !important;
+  border-radius: 0 !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 8px 24px rgba(0, 0, 0, 0.55) !important;
+  color: #1a1008 !important;
+  padding: 12px !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+}
+
+body.markt-preview-page .markt-classic-modal .auction-title {
+  font-family: 'Times New Roman', Times, serif !important;
+  font-size: 16px !important;
+  font-weight: bold !important;
+  color: #8b0000 !important;
+  background: none !important;
+  -webkit-background-clip: unset !important;
+  background-clip: unset !important;
+  border-bottom: 1px solid #5a3d22 !important;
+  letter-spacing: 0.04em !important;
+}
+
+body.markt-preview-page .markt-classic-modal .auction-intro {
+  color: #2a1a0a !important;
+  font-size: 10px !important;
+  text-align: left !important;
+}
+
+body.markt-preview-page .markt-classic-modal .close-btn {
+  background: linear-gradient(#3d2b1f, #1a0d00) !important;
+  border: 1px solid #5e4b35 !important;
+  color: #dcc89b !important;
+  border-radius: 0 !important;
+  margin-top: 10px !important;
+}
+
+body.markt-preview-page .markt-classic-modal .player-auction-start-form select,
+body.markt-preview-page .markt-classic-modal .player-auction-start-form input[type="number"] {
+  background: #1a1410 !important;
+  border: 1px solid #4a3b2a !important;
+  color: #f0e6d4 !important;
+  border-radius: 0 !important;
+  font-size: 10px !important;
+  padding: 4px 6px !important;
+}
+
+body.markt-preview-page #auction-last-winners-modal.markt-classic-modal .auction-last-modal-body,
+body.markt-preview-page #auction-last-winners-modal.markt-classic-modal .auction-last-end,
+body.markt-preview-page #auction-last-winners-modal.markt-classic-modal .auction-last-empty,
+body.markt-preview-page #auction-last-winners-modal.markt-classic-modal .auction-last-list,
+body.markt-preview-page #auction-last-winners-modal.markt-classic-modal .auction-last-list li,
+body.markt-preview-page #auction-last-winners-modal.markt-classic-modal .auction-last-list strong,
+body.markt-preview-page #auction-last-winners-modal.markt-classic-modal .auction-last-msg {
+  color: #000 !important;
+  font-size: 10px;
+}
+
+body.markt-preview-page #auction-last-winners-modal.markt-classic-modal .auction-last-list strong {
+  font-weight: bold;
+}
+
+body.markt-preview-page #auction-last-winners-modal.markt-classic-modal .auction-last-entry-row {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+body.markt-preview-page #auction-last-winners-modal.markt-classic-modal .auction-last-item-icon {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  background: #1a1410;
+  border: 1px solid #4a3b2a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+body.markt-preview-page #auction-last-winners-modal.markt-classic-modal .auction-last-item-icon img {
+  max-width: 32px;
+  max-height: 32px;
+  object-fit: contain;
+}
+
+body.markt-preview-page #auction-last-winners-modal.markt-classic-modal .auction-last-entry-text {
+  flex: 1;
+  min-width: 0;
+}
+
+/* ── Crafting-Tab — Classic Holz/Pergament ── */
+body.markt-preview-page .markt-classic-theme .crafting-page-wrap,
+body.markt-preview-page .markt-classic-theme .craft-workspace {
+  font-family: Verdana, Geneva, sans-serif !important;
+  color: #e8dcc4 !important;
+  gap: 8px !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-ambient {
+  display: none !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-hero-band {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  padding: 8px !important;
+  border: 1px solid #4a3b2a !important;
+  border-radius: 0 !important;
+  background: rgba(0, 0, 0, 0.35) !important;
+  box-shadow: none !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-hero-crest {
+  width: 40px !important;
+  height: 40px !important;
+  border: 1px solid #5e4b35 !important;
+  border-radius: 0 !important;
+  background: #1a1410 !important;
+  filter: none !important;
+  animation: none !important;
+  box-shadow: none !important;
+  object-fit: contain !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-hero-copy {
+  flex: 1 !important;
+  min-width: 0 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-hero-title {
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 12px !important;
+  font-weight: bold !important;
+  letter-spacing: 0.04em !important;
+  color: #f0e6d4 !important;
+  text-transform: uppercase !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-hero-sub {
+  margin-top: 2px !important;
+  font-size: 10px !important;
+  color: #c9b896 !important;
+  line-height: 1.35 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-hero-slots {
+  margin-left: auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-end !important;
+  gap: 4px !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-status-chip {
+  font-size: 10px !important;
+  color: #c9b896 !important;
+  background: transparent !important;
+  border: none !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-status-chip strong {
+  color: #d4af37 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-status-chip--plus {
+  color: #d4af37 !important;
+  border: 1px solid #5e4b35 !important;
+  background: #1a1410 !important;
+  padding: 2px 6px !important;
+  font-size: 9px !important;
+  font-weight: bold !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-job-slots {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 6px !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-job-slot-btn {
+  appearance: none !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 9px !important;
+  font-weight: bold !important;
+  text-transform: uppercase !important;
+  padding: 6px 8px !important;
+  border: 1px solid #4a3b2a !important;
+  border-radius: 0 !important;
+  background: #1a1410 !important;
+  color: #c9b896 !important;
+  cursor: pointer !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-job-slot-btn.is-empty {
+  color: #8c734b !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-job-slot-btn.is-busy,
+body.markt-preview-page .markt-classic-theme .craft-job-slot-btn.is-selected {
+  border-color: #8c734b !important;
+  color: #f0e6d4 !important;
+  background: #2a1a10 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-status-strip,
+body.markt-preview-page .markt-classic-theme .craft-active-banner {
+  border: 1px solid #4a3b2a !important;
+  border-radius: 0 !important;
+  background: rgba(0, 0, 0, 0.35) !important;
+  box-shadow: none !important;
+  color: #e8dcc4 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-active-banner-head {
+  color: #d4af37 !important;
+  font-size: 11px !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-active-banner-name {
+  color: #f0e6d4 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-progress-track {
+  border: 1px solid #4a3b2a !important;
+  background: #111 !important;
+  border-radius: 0 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-progress-fill {
+  background: linear-gradient(90deg, #6b4e12, #d4af37, #f0d878) !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-stat-chip {
+  border: 1px solid #4a3b2a !important;
+  border-radius: 0 !important;
+  background: #1a1410 !important;
+  color: #c9b896 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-stat-chip__val {
+  color: #d4af37 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-stat-chip--time .craft-stat-chip__val {
+  color: #8fd9a8 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-forge-stage {
+  border: 1px solid #5e4b35 !important;
+  border-radius: 0 !important;
+  background: #1a1410 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-forge-glow {
+  background: radial-gradient(circle at 50% 72%, rgba(212, 175, 55, 0.22), transparent 52%) !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-forge-anvil {
+  background: linear-gradient(180deg, #6b4a2a, #3d2510) !important;
+  border-color: #2b1509 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-cancel-btn {
+  font-family: Verdana, Geneva, sans-serif !important;
+  border: 2px solid #5e4b35 !important;
+  border-radius: 0 !important;
+  background: linear-gradient(180deg, #6b4a2a 0%, #3d2510 100%) !important;
+  color: #f0e6d4 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu {
+  --cm-navy: #120c08;
+  --cm-panel: #1a1410;
+  --cm-panel-2: #16100c;
+  --cm-gold: #c9a962;
+  --cm-gold-hi: #f0d878;
+  --cm-cyan: #c9a962;
+  --cm-cyan-hi: #f0d878;
+  --cm-text: #e8dcc4;
+  --cm-muted: #c9b896;
+  --cm-ok: #8fd9a8;
+  --cm-bad: #cc6666;
+  font-family: Verdana, Geneva, sans-serif !important;
+  border: 1px solid #4a3b2a !important;
+  border-radius: 0 !important;
+  background: rgba(0, 0, 0, 0.4) !important;
+  box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.45) !important;
+  color: #e8dcc4 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu::before,
+body.markt-preview-page .markt-classic-theme .craft-menu::after {
+  display: none !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu-side {
+  border-right: 1px solid #4a3b2a !important;
+  background: rgba(0, 0, 0, 0.28) !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu-cats {
+  border-bottom: 1px solid #4a3b2a !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu-cat {
+  border: 1px solid #4a3b2a !important;
+  border-radius: 0 !important;
+  background: #1a1410 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu-cat:hover {
+  border-color: #8c734b !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu-cat.is-active {
+  border-color: #c9a962 !important;
+  background: #2a1a10 !important;
+  box-shadow: 0 0 6px rgba(212, 175, 55, 0.25) !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu-cat-title {
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 11px !important;
+  font-weight: bold !important;
+  color: #f0e6d4 !important;
+  letter-spacing: 0.04em !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu-cat-rule,
+body.markt-preview-page .markt-classic-theme .craft-mat-exchange-rule {
+  height: 1px !important;
+  background: #5e4b35 !important;
+  opacity: 1 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu-item {
+  color: #e8dcc4 !important;
+  background: transparent !important;
+  border: none !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 11px !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu-item:hover {
+  background: rgba(201, 169, 98, 0.12) !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu-item.is-active {
+  background: rgba(201, 169, 98, 0.2) !important;
+  color: #f0d878 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu-empty,
+body.markt-preview-page .markt-classic-theme .craft-menu-detail-placeholder {
+  color: #c9b896 !important;
+  font-size: 11px !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu-main {
+  background: rgba(0, 0, 0, 0.22) !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu-detail {
+  border-bottom: 1px solid #4a3b2a !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu-detail-name strong,
+body.markt-preview-page .markt-classic-theme .craft-menu-detail-tier,
+body.markt-preview-page .markt-classic-theme .craft-menu-detail-held {
+  color: #f0d878 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu-detail-desc {
+  color: #e8dcc4 !important;
+  font-size: 11px !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu-recipe-bg {
+  color: rgba(201, 169, 98, 0.08) !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu-ing-icon,
+body.markt-preview-page .markt-classic-theme .craft-menu .item-slot,
+body.markt-preview-page .markt-classic-theme .craft-workspace .item-slot,
+body.markt-preview-page .markt-classic-theme .craft-workspace .craft-slot {
+  border: 1px solid #4a3b2a !important;
+  border-radius: 0 !important;
+  background: #1a1410 !important;
+  box-shadow: none !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu .item-slot.selected,
+body.markt-preview-page .markt-classic-theme .craft-slot--filled {
+  border-color: #8c734b !important;
+  box-shadow: 0 0 6px rgba(212, 175, 55, 0.25) !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu-ing-name {
+  color: #e8dcc4 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu-result {
+  background: #1a1410 !important;
+  border: 1px solid #5e4b35 !important;
+  border-radius: 0 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu-result img {
+  filter: none !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu-actions {
+  border-top: 1px solid #4a3b2a !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu-meta .craft-stat-chip,
+body.markt-preview-page .markt-classic-theme .craft-menu-chip {
+  border: 1px solid #4a3b2a !important;
+  background: #1a1410 !important;
+  color: #c9b896 !important;
+  border-radius: 0 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu-start,
+body.markt-preview-page .markt-classic-theme .craft-start-btn,
+body.markt-preview-page .markt-classic-theme .craft-mat-exchange-btn,
+body.markt-preview-page .markt-classic-theme .craft-mat-exchange .buy-btn {
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 11px !important;
+  font-weight: bold !important;
+  letter-spacing: 0.04em !important;
+  border: 2px solid #5e4b35 !important;
+  border-radius: 0 !important;
+  background: linear-gradient(180deg, #6b4a2a 0%, #3d2510 100%) !important;
+  color: #f0e6d4 !important;
+  box-shadow: none !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu-start:hover:not(:disabled),
+body.markt-preview-page .markt-classic-theme .craft-mat-exchange-btn:hover {
+  border-color: #c9a962 !important;
+  color: #fff6d8 !important;
+  box-shadow: none !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-mat-exchange {
+  --cm-gold: #c9a962;
+  --cm-gold-hi: #f0d878;
+  --cm-cyan: #c9a962;
+  --cm-text: #e8dcc4;
+  --cm-muted: #c9b896;
+  margin-top: 8px !important;
+  padding: 8px !important;
+  border: 1px solid #4a3b2a !important;
+  border-radius: 0 !important;
+  background: rgba(0, 0, 0, 0.35) !important;
+  box-shadow: none !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  color: #e8dcc4 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-mat-exchange-title {
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 11px !important;
+  font-weight: bold !important;
+  color: #f0e6d4 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-mat-exchange-hint,
+body.markt-preview-page .markt-classic-theme .craft-mat-exchange-meta,
+body.markt-preview-page .markt-classic-theme .craft-mat-exchange-field {
+  color: #c9b896 !important;
+  font-size: 10px !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-mat-exchange-icon {
+  border: 1px solid #4a3b2a !important;
+  border-radius: 0 !important;
+  background: #1a1410 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-mat-exchange-form select,
+body.markt-preview-page .markt-classic-theme .craft-mat-exchange-form input[type=number],
+body.markt-preview-page .markt-classic-theme .craft-qty-input {
+  border: 1px solid #4a3b2a !important;
+  border-radius: 0 !important;
+  background: #1a1410 !important;
+  color: #f0e6d4 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  box-shadow: none !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-menu-form .craft-qty-row {
+  margin: 0 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-qty-input {
+  width: 58px !important;
+  min-height: 28px !important;
+  height: 28px !important;
+  padding: 2px 6px !important;
+  line-height: 24px !important;
+  font-size: 12px !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-mat-exchange-form select:focus,
+body.markt-preview-page .markt-classic-theme .craft-mat-exchange-form input[type=number]:focus {
+  border-color: #8c734b !important;
+  box-shadow: none !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-mat-exchange-preview {
+  color: #d4af37 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-cancel-dialog {
+  border: 3px solid #2b1509 !important;
+  border-radius: 0 !important;
+  background: linear-gradient(180deg, #e8d5a8 0%, #c9a96a 45%, #a8844a 100%) !important;
+  color: #1a1008 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-cancel-dialog-title {
+  color: #8b0000 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-cancel-dialog-text {
+  color: #1a1008 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-cancel-dialog-no,
+body.markt-preview-page .markt-classic-theme .craft-cancel-dialog-yes {
+  border-radius: 0 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-cancel-dialog-no {
+  border: 2px solid #5e4b35 !important;
+  background: linear-gradient(180deg, #6b4a2a 0%, #3d2510 100%) !important;
+  color: #f0e6d4 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-cancel-dialog-yes {
+  border: 2px solid #5e4b35 !important;
+  background: linear-gradient(180deg, #5a2a18 0%, #3d1508 100%) !important;
+  color: #f0e6d4 !important;
+}
+
+body.markt-preview-page .markt-classic-theme .craft-qty-row label {
+  color: #c9b896 !important;
+}
+
+/* Gladiatoren-Karten (Classic + Valerias) */
+body.markt-preview-page .markt-classic-theme .market-gladiator-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+  gap: 12px;
+  padding: 8px 6px 12px;
+}
+
+body.markt-preview-page .markt-classic-theme .market-gladiator-card {
+  background: linear-gradient(180deg, #2a1c12 0%, #140c08 100%);
+  border: 1px solid #5e4b35;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+}
+
+body.markt-preview-page .markt-classic-theme .market-gladiator-card:not(.is-owned):hover {
+  border-color: #c9a96a;
+}
+
+body.markt-preview-page .markt-classic-theme .market-gladiator-card.is-owned {
+  opacity: 0.55;
+  filter: grayscale(0.85);
+  pointer-events: none;
+}
+
+body.markt-preview-page .markt-classic-theme .market-gladiator-card-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 10px 10px 12px;
+  text-align: center;
+  min-height: 100%;
+}
+
+body.markt-preview-page .markt-classic-theme .market-gladiator-card-art {
+  position: relative;
+  height: 140px;
+  margin-bottom: 8px;
+  background: radial-gradient(circle at 50% 20%, rgba(201, 169, 98, 0.14), rgba(0, 0, 0, 0.65) 70%);
+  border: 1px solid #3d2814;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: hidden;
+}
+
+body.markt-preview-page .markt-classic-theme .market-gladiator-card-art img {
+  max-height: 130px;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: bottom center;
+}
+
+body.markt-preview-page .markt-classic-theme .market-gladiator-card-badge {
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 9px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #f1c40f;
+  background: rgba(0, 0, 0, 0.7);
+  border: 1px solid rgba(241, 196, 15, 0.4);
+  border-radius: 999px;
+  padding: 3px 10px;
+  white-space: nowrap;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+body.markt-preview-page .markt-classic-theme .market-gladiator-card-desc {
+  font-size: 11px;
+  color: #d4c4a8;
+  margin: 6px 0 8px;
+  line-height: 1.4;
+  min-height: 32px;
+}
+
+body.markt-preview-page .markt-classic-theme .market-gladiator-card-price {
+  font-size: 11px;
+  font-weight: bold;
+  color: #d4c4a8;
+  margin-bottom: 8px;
+}
+
+body.markt-preview-page .markt-classic-theme .market-gladiator-card .market-owned-badge {
+  display: block;
+  text-align: center;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  color: #f1c40f;
+  padding: 6px 0 2px;
+}
+
+body.markt-preview-page .markt-classic-theme .market-gladiator-card .market-buy-btn {
+  width: 100% !important;
+  background: linear-gradient(180deg, #3d2b1f, #1a0d00) !important;
+  border: 1px solid #5e4b35 !important;
+  color: #f0e6c8 !important;
+  border-radius: 0 !important;
+  padding: 8px !important;
+  font-size: 10px !important;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+}
+
+body.markt-preview-page .markt-classic-theme .market-gladiator-card .market-buy-btn:hover:not(:disabled) {
+  filter: brightness(1.12);
+  color: #fff8e0 !important;
+}

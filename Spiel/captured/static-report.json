@@ -1,0 +1,322 @@
+[
+  {
+    "path": "assets/css/advent_calendar.css",
+    "error": null
+  },
+  {
+    "path": "assets/css/auktionshaus_classic.css",
+    "error": null
+  },
+  {
+    "path": "assets/css/christmas_lager.css",
+    "error": null
+  },
+  {
+    "path": "assets/css/crafting_menu.css",
+    "error": null
+  },
+  {
+    "path": "assets/css/lager_duster.css",
+    "error": null
+  },
+  {
+    "path": "assets/css/log-responsive-global.css",
+    "error": null
+  },
+  {
+    "path": "assets/css/nachtlager_chrome.css",
+    "error": null
+  },
+  {
+    "path": "assets/css/nachtlager_pages.css",
+    "error": null
+  },
+  {
+    "path": "assets/css/soeldner.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/bank_classic.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/glory_skin.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/glory_skin_dark.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/glory_skin_dark.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/katakomben_classic.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/lager_classic_inventory.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/lager_classic_stage.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/lager_live_frame.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/lager_preview_match.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/liga_classic.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/loader_classic.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/markt_classic.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/preview_child_chrome.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/preview_embed.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/rangliste_classic.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/soeldner_classic.css",
+    "error": null
+  },
+  {
+    "path": "assets/assets/classic-reference/button-normal.webp",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "path": "assets/classic-reference/alloy-panel.webp",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/button-hover.webp",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/button-normal.webp",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/curtain-left.webp",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/curtain-right.webp",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/curtain-top.webp",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/alloy-panel.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/button-hover.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/button-hover.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/button-normal.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/button-normal.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/button-normal.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/button-normal.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/button-normal.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/button-normal.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/curtain-left.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/curtain-right.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/curtain-top.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/header-bg.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/item-row.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/item-row.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/item-row.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/item-slot.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/item-slot.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/item-slot.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/lager.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/market-panel.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/navigation-bg.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/navigation-bg.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/panel-header.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/panel-header.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/panel-header.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/dark/panel-header.png",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/header-bg.webp",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/item-row.webp",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/item-slot.webp",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/lager.webp",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/market-panel.webp",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/navigation-bg.webp",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/panel-header.webp",
+    "error": null
+  },
+  {
+    "path": "assets/images/advent/door-green.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/advent/door-red.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/advent/inside.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/loader/controls/brief_inner_bg.svg",
+    "error": null
+  },
+  {
+    "path": "assets/images/newlogo4433.webp",
+    "error": null
+  },
+  {
+    "path": "assets/img/crafting/result-frame.svg",
+    "error": null
+  },
+  {
+    "path": "assets/img/crafting/title-rule.svg",
+    "error": null
+  },
+  {
+    "path": "assets/img/katakomben/clan-panel.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/img/katakomben/hero-bg.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/img/lager/duster/lager_duster_bg.webp",
+    "error": null
+  },
+  {
+    "path": "assets/img/lager/nachtlager/hero-atmosphere.png",
+    "error": null
+  },
+  {
+    "path": "assets/img/schmied/nachtlager/forge-bg.png",
+    "error": null
+  },
+  {
+    "path": "assets/img/schmied/nachtlager/rune-circle.png",
+    "error": null
+  },
+  {
+    "path": "assets/img/soeldner/arena-bg.jpg",
+    "error": null
+  }
+]

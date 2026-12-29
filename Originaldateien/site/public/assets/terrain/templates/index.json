@@ -1,0 +1,197 @@
+{
+  "format": "log-terrain-1",
+  "templates": [
+    {
+      "id": "roman-sand",
+      "name": "Römische Sandarena",
+      "text": "Goldener Sand, dunklere Flecken, abgenutzte Erde in der Mitte und schmale Kieswege.",
+      "slots": [
+        {
+          "id": "sand_gold",
+          "tile_m": 12,
+          "color": 1.08
+        },
+        {
+          "id": "sand_dark",
+          "tile_m": 7,
+          "color": 0.92
+        },
+        {
+          "id": "earth_dry",
+          "tile_m": 6,
+          "color": 0.96
+        },
+        {
+          "id": "gravel",
+          "tile_m": 5,
+          "color": 0.88
+        }
+      ],
+      "macro": 0.55,
+      "antitile": 0.7,
+      "splat": "assets/terrain/templates/roman-sand.png",
+      "shade": "assets/terrain/templates/roman-sand-shade.png",
+      "preview": "assets/terrain/templates/roman-sand-preview.png"
+    },
+    {
+      "id": "grass",
+      "name": "Gras- und Waldarena",
+      "text": "Dichtes Gras, trockenes Gras, Erde und ein abgenutzter Weg.",
+      "slots": [
+        {
+          "id": "grass",
+          "tile_m": 5,
+          "color": 1.08
+        },
+        {
+          "id": "grass_dark",
+          "tile_m": 6,
+          "color": 0.9
+        },
+        {
+          "id": "earth_dry",
+          "tile_m": 5,
+          "color": 0.98
+        },
+        {
+          "id": "worn",
+          "tile_m": 6,
+          "color": 0.95
+        }
+      ],
+      "macro": 0.48,
+      "antitile": 0.72,
+      "splat": "assets/terrain/templates/grass.png",
+      "shade": "assets/terrain/templates/grass-shade.png",
+      "preview": "assets/terrain/templates/grass-preview.png"
+    },
+    {
+      "id": "forest",
+      "name": "Waldarena",
+      "text": "Dunkles Gras, Moos, feuchte Erde und ein weicher Waldweg.",
+      "slots": [
+        {
+          "id": "grass_dark",
+          "tile_m": 5,
+          "color": 0.82
+        },
+        {
+          "id": "moss",
+          "tile_m": 4.5,
+          "color": 1.0
+        },
+        {
+          "id": "forest",
+          "tile_m": 5,
+          "color": 0.7
+        },
+        {
+          "id": "earth_dry",
+          "tile_m": 6,
+          "color": 0.9
+        }
+      ],
+      "macro": 0.62,
+      "antitile": 0.68,
+      "splat": "assets/terrain/templates/forest.png",
+      "shade": "assets/terrain/templates/forest-shade.png",
+      "preview": "assets/terrain/templates/forest-preview.png"
+    },
+    {
+      "id": "stone",
+      "name": "Stein- und Ruinenarena",
+      "text": "Fels, Kies, Erde in den Fugen und Moos.",
+      "slots": [
+        {
+          "id": "stone",
+          "tile_m": 8,
+          "color": 0.95
+        },
+        {
+          "id": "gravel",
+          "tile_m": 4.5,
+          "color": 0.9
+        },
+        {
+          "id": "earth_dry",
+          "tile_m": 5,
+          "color": 0.85
+        },
+        {
+          "id": "moss",
+          "tile_m": 5,
+          "color": 0.9
+        }
+      ],
+      "macro": 0.4,
+      "antitile": 0.66,
+      "splat": "assets/terrain/templates/stone.png",
+      "shade": "assets/terrain/templates/stone-shade.png",
+      "preview": "assets/terrain/templates/stone-preview.png"
+    },
+    {
+      "id": "desert",
+      "name": "Trockene Wüstenarena",
+      "text": "Heller und goldener Sand, rötliche Erde und rissige Flächen.",
+      "slots": [
+        {
+          "id": "sand_light",
+          "tile_m": 6,
+          "color": 1.12
+        },
+        {
+          "id": "sand_gold",
+          "tile_m": 14,
+          "color": 1.02
+        },
+        {
+          "id": "earth_dry",
+          "tile_m": 7,
+          "color": 1.05
+        },
+        {
+          "id": "cracked",
+          "tile_m": 16,
+          "color": 0.98
+        }
+      ],
+      "macro": 0.58,
+      "antitile": 0.74,
+      "splat": "assets/terrain/templates/desert.png",
+      "shade": "assets/terrain/templates/desert-shade.png",
+      "preview": "assets/terrain/templates/desert-preview.png"
+    },
+    {
+      "id": "mixed",
+      "name": "Gemischte Sand-, Erd- und Grasarena",
+      "text": "Sand, Erde, Gras und ein abgenutzter Weg, einzeln weiter bemalbar.",
+      "slots": [
+        {
+          "id": "sand_light",
+          "tile_m": 6,
+          "color": 1.05
+        },
+        {
+          "id": "earth_dry",
+          "tile_m": 5.5,
+          "color": 0.98
+        },
+        {
+          "id": "grass",
+          "tile_m": 5,
+          "color": 1.04
+        },
+        {
+          "id": "path",
+          "tile_m": 7,
+          "color": 0.92
+        }
+      ],
+      "macro": 0.52,
+      "antitile": 0.7,
+      "splat": "assets/terrain/templates/mixed.png",
+      "shade": "assets/terrain/templates/mixed-shade.png",
+      "preview": "assets/terrain/templates/mixed-preview.png"
+    }
+  ]
+}

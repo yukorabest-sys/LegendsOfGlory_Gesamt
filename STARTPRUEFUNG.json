@@ -1,0 +1,28 @@
+{
+  "project_root": "C:\\Users\\apexl\\Desktop\\LegendsOfGlory_Gesamt\\Spiel",
+  "/index.php?page=lager": {
+    "status": 200,
+    "bytes": 176050
+  },
+  "/index.php?page=markt&cat=items": {
+    "status": 200,
+    "bytes": 84961
+  },
+  "/index.php?page=arena&preview=1": {
+    "status": 200,
+    "bytes": 746114
+  },
+  "/api/get_arena_list.php": {
+    "status": 200,
+    "bytes": 2404
+  },
+  "/assets/models/priscus_tier1/priscus_tier1_full.glb": {
+    "status": 200,
+    "bytes": 5125780
+  },
+  "save_copy_matches_current": true,
+  "unit_tests_passed": 26,
+  "maps": 7,
+  "models": 221,
+  "source_independent": true
+}

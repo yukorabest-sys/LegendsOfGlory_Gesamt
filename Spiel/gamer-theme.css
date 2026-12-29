@@ -1,0 +1,1382 @@
+/* Modern gamer UI layer.
+   Visual overrides only: original artwork, textures, models, controls and game logic stay intact. */
+:root {
+  color-scheme: dark;
+  --g-surf: 9, 18, 29;
+  --g-bg: #090f18;
+  --g-bg-soft: #101a27;
+  --g-panel: rgba(var(--g-surf), .94);
+  --g-panel-2: rgba(var(--g-surf), .94);
+  --g-line: rgba(128, 183, 210, .28);
+  --g-line-strong: rgba(93, 204, 229, .52);
+  --g-text: #e8f1fa;
+  --g-muted: #9db0c3;
+  --g-cyan: #62d7ee;
+  --g-blue: #389fce;
+  --g-gold: #f0c66c;
+  --g-red: #ff727d;
+  --g-green: #75dfa7;
+  --g-radius-sm: 9px;
+  --g-radius: 14px;
+  --g-radius-lg: 20px;
+  --g-shadow: 0 14px 36px rgba(0, 0, 0, .38);
+  --g-glow: 0 0 18px rgba(77, 201, 231, .14);
+}
+
+html {
+  scrollbar-color: #3a566b #0a111b;
+}
+
+::selection {
+  color: #07121a;
+  background: var(--g-cyan);
+}
+
+/* -------------------------------------------------------------------------
+   Captured camp / menu pages: modern frame around the original artwork.
+   Keep background-image and all artwork URLs untouched.
+   ------------------------------------------------------------------------- */
+body.page-lager {
+  color: var(--g-text) !important;
+  font-family: "Segoe UI", Inter, system-ui, Arial, sans-serif !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+body.page-lager.lager-has-layout .lager-classic-screen,
+body.page-lager .lager-redesign-root {
+  font-family: "Segoe UI", Inter, system-ui, Arial, sans-serif !important;
+}
+
+body.page-lager a {
+  color: #a9eaff;
+  text-underline-offset: 3px;
+  transition: color .16s ease, filter .16s ease;
+}
+
+body.page-lager a:hover {
+  color: #fff;
+  filter: brightness(1.12);
+}
+
+body.page-lager.lager-has-layout .lager-content-stage {
+  width: min(1135px, 100vw) !important;
+  max-width: 100vw !important;
+  margin-inline: auto !important;
+}
+
+body.page-lager.lager-has-layout .lager-content-stage > #game-wrapper.lager-redesign-root,
+body.page-lager.lager-has-layout #game-wrapper.lager-classic-screen {
+  width: min(1135px, 100vw) !important;
+  max-width: 100vw !important;
+  padding-left: clamp(10px, 3.7vw, 42px) !important;
+  padding-right: clamp(10px, 3.7vw, 42px) !important;
+  padding-bottom: 18px !important;
+  border: 1px solid rgba(117, 176, 204, .22);
+  border-top: 0;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .5), 0 0 32px rgba(49, 146, 180, .08);
+}
+
+body.page-lager.lager-has-layout #game-wrapper.lager-classic-screen {
+  border-radius: 0 0 22px 22px;
+}
+
+body.page-lager.lager-has-layout #game-wrapper.lager-classic-screen::before,
+body.page-lager.lager-has-layout #game-wrapper.lager-classic-screen::after {
+  width: 42px !important;
+  background-size: 42px 100% !important;
+}
+
+@media (max-width: 1180px) {
+  html.lager-ui-fit {
+    width: 100% !important;
+    height: auto !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+  }
+
+  html.lager-ui-fit body.page-lager {
+    width: 100vw !important;
+    height: auto !important;
+    min-height: 100vh !important;
+    transform: none !important;
+    overflow-x: hidden !important;
+    overflow-y: visible !important;
+  }
+}
+
+body.page-lager.lager-has-layout::before,
+body.page-lager.lager-has-layout::after {
+  width: max(0px, calc((100vw - 1135px) / 2)) !important;
+}
+
+/* Decorative embers are kept, but constrained to the viewport so they cannot
+   create a 2500px-wide page on a smaller browser window. */
+body.page-lager #lager-page-embers {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  overflow: hidden !important;
+  pointer-events: none !important;
+  z-index: 1 !important;
+}
+
+body.page-lager.lager-has-layout #top-header,
+body.page-lager.lager-has-layout #nav-bar,
+body.page-lager.lager-has-layout #prepare-banner,
+body.page-lager.lager-has-layout #main-frame,
+body.page-lager.lager-has-layout #lager-chrome-below,
+body.page-lager.lager-has-layout #alloy-purchase-box,
+body.page-lager.lager-has-layout #market-box,
+body.page-lager.lager-has-layout #game-footer {
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body.page-lager.lager-has-layout #top-header {
+  min-height: 70px !important;
+  border: 1px solid rgba(172, 207, 225, .25) !important;
+  border-bottom: 1px solid var(--g-line-strong) !important;
+  border-radius: 0 0 16px 16px !important;
+  box-shadow: 0 12px 26px rgba(0, 0, 0, .28), inset 0 1px 0 rgba(255,255,255,.16) !important;
+  backdrop-filter: blur(12px);
+}
+
+body.page-lager.lager-has-layout .header-left-side .user-info-box,
+body.page-lager.lager-has-layout .header-left-side .currency-bar,
+body.page-lager.lager-has-layout .header-link-row,
+body.page-lager.lager-has-layout .header-link-subrow {
+  border-color: rgba(135, 192, 220, .27) !important;
+  border-radius: 9px !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.05);
+}
+
+body.page-lager.lager-has-layout .header-left-side .user-info-box,
+body.page-lager.lager-has-layout .header-left-side .currency-label,
+body.page-lager.lager-has-layout .header-left-side .currency-val,
+body.page-lager.lager-has-layout .header-left-side .stat-val,
+body.page-lager.lager-has-layout .header-link-row .link-prefix,
+body.page-lager.lager-has-layout .header-link-row .link-text,
+body.page-lager.lager-has-layout .header-link-subrow,
+body.page-lager.lager-has-layout .header-link-subrow a {
+  color: var(--g-text) !important;
+  text-shadow: none !important;
+}
+
+body.page-lager.lager-has-layout #nav-bar {
+  gap: 6px !important;
+  padding: 7px 8px !important;
+  margin: 8px 0 !important;
+  border: 1px solid var(--g-line) !important;
+  border-radius: 14px !important;
+  box-shadow: var(--g-shadow);
+  backdrop-filter: blur(10px);
+}
+
+body.page-lager.lager-has-layout #nav-bar .nav-tab {
+  color: #cbd9e7 !important;
+  padding: 9px 13px !important;
+  border: 1px solid transparent !important;
+  border-radius: 10px !important;
+  background: rgba(var(--g-surf), .42) !important;
+  box-shadow: none !important;
+  font: 700 11px/1.1 "Segoe UI", Inter, system-ui, sans-serif !important;
+  letter-spacing: .07em !important;
+  text-shadow: none !important;
+  transition: color .16s ease, background .16s ease, border-color .16s ease, transform .16s ease;
+}
+
+body.page-lager.lager-has-layout #nav-bar .nav-tab:hover {
+  color: #fff !important;
+  border-color: rgba(98, 215, 238, .4) !important;
+  background: rgba(58, 149, 183, .18) !important;
+  transform: translateY(-1px);
+}
+
+body.page-lager.lager-has-layout #nav-bar .nav-tab.active {
+  color: #effcff !important;
+  border-color: rgba(98, 215, 238, .6) !important;
+  background: linear-gradient(135deg, rgba(47, 147, 181, .45), rgba(32, 74, 106, .48)) !important;
+  box-shadow: inset 0 0 14px rgba(98, 215, 238, .08), 0 0 14px rgba(98, 215, 238, .08) !important;
+}
+
+body.page-lager.lager-has-layout #prepare-banner {
+  height: auto !important;
+  min-height: 32px;
+  padding: 7px 14px !important;
+  border: 1px solid var(--g-line) !important;
+  border-radius: 11px !important;
+  color: #d7e5f1 !important;
+  font: 700 10px/1.35 "Segoe UI", Inter, system-ui, sans-serif !important;
+  letter-spacing: .09em;
+  box-shadow: 0 5px 16px rgba(0,0,0,.2);
+}
+
+body.page-lager.lager-has-layout #main-frame,
+body.page-lager.lager-has-layout #lager-chrome-below {
+  border: 1px solid var(--g-line) !important;
+  border-radius: 17px !important;
+  box-shadow: var(--g-shadow);
+}
+
+body.page-lager.lager-has-layout #main-frame {
+  overflow: hidden;
+}
+
+body.page-lager.lager-has-layout #market-box {
+  border: 1px solid var(--g-line) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 8px 24px rgba(0,0,0,.28);
+}
+
+/* Panels, inventory and arena selector */
+body.page-lager .stats-panel,
+body.page-lager .gladiator-profile-container,
+body.page-lager .training-box,
+body.page-lager .training-grid .training-item,
+body.page-lager .arena-content-box,
+body.page-lager .local-map-list,
+body.page-lager .bank-pay-welcome-bar,
+body.page-lager .bank-pay-panel,
+body.page-lager .bank-pay-balance-card,
+body.page-lager .bank-pay-exchange-box,
+body.page-lager .bank-pay-gift-box,
+body.page-lager .bank-pay-ssl-box,
+body.page-lager .bank-pay-gateway-col,
+body.page-lager .premium-card,
+body.page-lager .market-content,
+body.page-lager .depot-container,
+body.page-lager .depot-info-area,
+body.page-lager .belt-area,
+body.page-lager .league-card,
+body.page-lager .duel-panels-wrap,
+body.page-lager .arena-sub-header,
+body.page-lager .liga-duel-meta {
+  border: 1px solid var(--g-line) !important;
+  border-radius: var(--g-radius) !important;
+  box-shadow: 0 10px 24px rgba(0,0,0,.24), inset 0 1px 0 rgba(255,255,255,.035);
+}
+
+html.glory-skin-dark body.page-lager.lager-has-layout .lager-classic-screen #gladiator-col {
+  border: 1px solid rgba(98, 215, 238, .34) !important;
+  border-radius: 17px !important;
+  background: linear-gradient(145deg, rgba(var(--g-surf), .96), rgba(var(--g-surf), .96)) !important;
+  box-shadow: 0 12px 30px rgba(0,0,0,.33), inset 0 1px 0 rgba(255,255,255,.07);
+  overflow: hidden;
+}
+
+html.glory-skin-dark body.page-lager.lager-has-layout .lager-classic-screen .gladiator-stats-table > .stat-item:nth-of-type(odd),
+html.glory-skin-dark body.page-lager.lager-has-layout .lager-classic-screen .training-box > .training-tier:nth-child(1),
+html.glory-skin-dark body.page-lager.lager-has-layout .lager-classic-screen .training-box > .training-tier:nth-child(3) {
+  background: rgba(var(--g-surf), .62) !important;
+  border-color: rgba(112, 184, 213, .3) !important;
+}
+
+html.glory-skin-dark body.page-lager.lager-has-layout .lager-classic-screen .gladiator-stats-table > .stat-item:nth-of-type(even),
+html.glory-skin-dark body.page-lager.lager-has-layout .lager-classic-screen .training-box > .training-tier:nth-child(2) {
+  background: rgba(var(--g-surf), .78) !important;
+  border-color: rgba(112, 184, 213, .25) !important;
+}
+
+html.glory-skin-dark body.page-lager.lager-has-layout .lager-classic-screen .training-tier.active {
+  border-color: rgba(98, 215, 238, .78) !important;
+  box-shadow: inset 0 0 18px rgba(98, 215, 238, .12), 0 0 14px rgba(98, 215, 238, .12) !important;
+}
+
+body.page-lager #arena-repair-row,
+body.page-lager #alloy-row,
+body.page-lager #special-ability-row {
+  border-color: rgba(128, 183, 210, .24) !important;
+  border-radius: 12px !important;
+}
+
+body.page-lager .training-box,
+body.page-lager .training-tier,
+body.page-lager .slot-card,
+body.page-lager .slot-card.alloy-box {
+  border-color: var(--g-line) !important;
+  border-radius: 12px !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.04), 0 5px 14px rgba(0,0,0,.18);
+}
+
+body.page-lager .training-tier.active {
+  border-color: rgba(98, 215, 238, .6) !important;
+  box-shadow: inset 0 0 18px rgba(98,215,238,.1), 0 0 14px rgba(98,215,238,.1);
+}
+
+body.page-lager .stats-header,
+body.page-lager .col-header,
+body.page-lager .arena-sub-header,
+body.page-lager .bank-pay-welcome-title,
+body.page-lager .market-header-box,
+body.page-lager .markt-classic-welcome-title,
+body.page-lager .depot-header,
+body.page-lager .info-header,
+body.page-lager .belt-area > h2,
+body.page-lager .bank-pay-balance-feat-title,
+body.page-lager .liga-duel-h3 {
+  border-radius: 12px 12px 0 0 !important;
+  border-bottom-color: var(--g-line-strong) !important;
+  color: var(--g-cyan) !important;
+  font-family: "Segoe UI", Inter, system-ui, sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 800 !important;
+  letter-spacing: .06em;
+}
+
+body.page-lager .markt-classic-welcome-title,
+body.page-lager .market-header-box,
+body.page-lager .bank-pay-welcome-title,
+body.page-lager .depot-header,
+body.page-lager .info-header {
+  background: linear-gradient(110deg, rgba(var(--g-surf), .72), rgba(var(--g-surf), .55)) !important;
+}
+
+body.page-lager .market-content,
+body.page-lager .depot-container,
+body.page-lager .depot-info-area,
+body.page-lager .belt-area {
+  border: 1px solid var(--g-line) !important;
+  border-radius: 15px !important;
+  background-color: rgba(var(--g-surf), .72) !important;
+}
+
+body.page-lager .market-content,
+body.page-lager .depot-container {
+  padding: 12px !important;
+}
+
+body.page-lager .item-slot,
+body.page-lager .belt-slot {
+  border: 1px solid rgba(123, 179, 205, .32) !important;
+  border-radius: 12px !important;
+  background-color: rgba(var(--g-surf), .85) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.07), 0 4px 11px rgba(0,0,0,.2);
+}
+
+body.page-lager #depot-grid .item-slot,
+body.page-lager .belt-slots .belt-slot {
+  border-radius: 12px !important;
+  overflow: hidden;
+}
+
+body.page-lager .item-slot:hover,
+body.page-lager .belt-slot:hover,
+body.page-lager .item-slot:focus-visible {
+  border-color: var(--g-line-strong) !important;
+  box-shadow: 0 0 14px rgba(98, 215, 238, .14);
+}
+
+body.page-lager.markt-preview-page .markt-classic-welcome-title,
+body.page-lager.bank-preview-page .bank-pay-welcome-title {
+  color: #eaf8ff !important;
+  background: linear-gradient(110deg, rgba(var(--g-surf), .72), rgba(var(--g-surf), .55)) !important;
+  border: 1px solid var(--g-line) !important;
+  border-radius: 12px !important;
+}
+
+body.page-lager .item-card,
+body.page-lager .market-shop-row,
+body.page-lager .market-gladiator-card,
+body.page-lager .bank-pay-gateway-col,
+body.page-lager .bank-pay-detail,
+body.page-lager .local-map-row,
+body.page-lager .premium-card,
+body.page-lager .arena-list-row {
+  border: 1px solid var(--g-line) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 7px 18px rgba(0,0,0,.2);
+  transition: transform .16s ease, border-color .16s ease, box-shadow .16s ease;
+}
+
+body.page-lager .item-card:hover,
+body.page-lager .market-shop-row:hover,
+body.page-lager .market-gladiator-card:hover,
+body.page-lager .local-map-row:hover,
+body.page-lager .league-card:hover {
+  border-color: var(--g-line-strong) !important;
+  box-shadow: 0 10px 24px rgba(0,0,0,.3), var(--g-glow);
+  transform: translateY(-2px);
+}
+
+body.page-lager .item-card.equipped {
+  border-color: rgba(98, 215, 238, .58) !important;
+  box-shadow: inset 0 0 18px rgba(67, 181, 210, .1), 0 0 14px rgba(67, 181, 210, .1);
+}
+
+body.page-lager .item-icon,
+body.page-lager .item-icon-inner,
+body.page-lager .market-shop-icon,
+body.page-lager .item-slot,
+body.page-lager .belt-slot {
+  border-radius: 11px !important;
+}
+
+body.page-lager .arena-gate-container {
+  border: 1px solid var(--g-line-strong) !important;
+  border-radius: 15px !important;
+  box-shadow: 0 10px 24px rgba(0,0,0,.35), 0 0 22px rgba(66, 190, 219, .12);
+}
+
+body.page-lager .arena-gate-main-btn {
+  color: #06121a !important;
+  border-radius: 13px 13px 0 0 !important;
+  background: linear-gradient(135deg, #7be8f3, #35aaca 56%, #24749d) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.45), 0 0 18px rgba(69, 205, 231, .16) !important;
+  font: 800 12px/1.15 "Segoe UI", Inter, system-ui, sans-serif !important;
+  letter-spacing: .1em !important;
+}
+
+body.page-lager .arena-gate-sub-btn,
+body.page-lager .arena-gate-sub-btn:first-child {
+  border-radius: 0 0 12px 12px !important;
+  font: 700 10px/1.2 "Segoe UI", Inter, system-ui, sans-serif !important;
+}
+
+body.page-lager .a-tab,
+body.page-lager .m-tab,
+body.page-lager .bank-pay-mode-btn,
+body.page-lager .markt-mode-btn {
+  border-radius: 10px !important;
+  transition: color .16s ease, border-color .16s ease, background .16s ease, transform .16s ease;
+}
+
+body.page-lager .market-tabs,
+body.page-lager .arena-tabs,
+body.page-lager .bank-pay-mode-tabs {
+  gap: 6px !important;
+  padding: 6px !important;
+  border: 1px solid var(--g-line) !important;
+  border-radius: 13px !important;
+  background-color: rgba(var(--g-surf), .7) !important;
+}
+
+body.page-lager .markt-classic-theme .m-tab,
+body.page-lager .liga-classic-theme .a-tab,
+body.page-lager .bank-pay-mode-btn {
+  border: 1px solid rgba(128, 183, 210, .22) !important;
+  border-radius: 9px !important;
+  background: rgba(var(--g-surf), .74) !important;
+  color: #c9d8e6 !important;
+  font: 700 10px/1.2 "Segoe UI", Inter, system-ui, sans-serif !important;
+  text-shadow: none !important;
+}
+
+body.page-lager .markt-classic-theme .m-tab-active,
+body.page-lager .liga-classic-theme .a-tab.active,
+body.page-lager .bank-pay-mode-btn.is-active {
+  border-color: var(--g-line-strong) !important;
+  color: #effcff !important;
+  background: linear-gradient(135deg, rgba(47, 147, 181, .48), rgba(32, 74, 106, .52)) !important;
+  box-shadow: inset 0 0 12px rgba(98, 215, 238, .08);
+}
+
+body.page-lager .league-card {
+  overflow: hidden;
+  background-color: rgba(var(--g-surf), .88) !important;
+}
+
+body.page-lager .league-card.active {
+  border-color: rgba(98, 215, 238, .66) !important;
+  box-shadow: inset 0 0 20px rgba(62, 177, 210, .1), 0 0 18px rgba(62, 177, 210, .13);
+}
+
+body.page-lager .local-map-list {
+  padding: 14px !important;
+  background: rgba(var(--g-surf), .8) !important;
+}
+
+body.page-lager .local-map-row {
+  padding: 10px !important;
+  margin: 5px 0;
+  background: rgba(var(--g-surf), .64);
+}
+
+body.liga-preview-page .liga-classic-theme .lc-title {
+  color: var(--g-gold) !important;
+  -webkit-text-fill-color: var(--g-gold) !important;
+  font: 700 13px/1.2 "Segoe UI", Inter, system-ui, sans-serif !important;
+}
+
+body.liga-preview-page .liga-classic-theme .lc-desc,
+body.liga-preview-page .liga-classic-theme .lc-footer-text {
+  color: var(--g-muted) !important;
+  font: 500 10px/1.3 "Segoe UI", Inter, system-ui, sans-serif !important;
+}
+
+body.liga-preview-page .liga-classic-theme .lc-footer {
+  flex-wrap: wrap !important;
+}
+
+body.liga-preview-page .liga-classic-theme .btn-los,
+body.liga-preview-page .liga-classic-theme .btn-locked {
+  min-width: 0 !important;
+  padding: 6px 8px !important;
+  font-size: 9px !important;
+}
+
+/* Controls: keep the original elements/actions, refresh only their appearance. */
+body.page-lager button,
+body.page-lager .aog-btn,
+body.page-lager .modal-btn,
+body.page-lager .mini-btn,
+body.page-lager .big-btn,
+body.page-lager .t-btn,
+body.page-lager .bank-pay-ok-btn,
+body.page-lager .bank-pay-select-btn,
+body.page-lager .btn-los,
+body.page-lager .local-map-row a {
+  border: 1px solid rgba(98, 215, 238, .38) !important;
+  border-radius: 10px !important;
+  color: #eaf8ff !important;
+  background: linear-gradient(135deg, rgba(42, 116, 150, .88), rgba(var(--g-surf), .94)) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 5px 14px rgba(0,0,0,.23);
+  font: 700 11px/1.2 "Segoe UI", Inter, system-ui, sans-serif !important;
+  letter-spacing: .025em;
+  text-shadow: none !important;
+  padding: 7px 12px !important;
+  transition: transform .15s ease, filter .15s ease, border-color .15s ease, box-shadow .15s ease;
+}
+
+body.page-lager button:hover:not(:disabled),
+body.page-lager .aog-btn:hover,
+body.page-lager .modal-btn:hover:not(:disabled),
+body.page-lager .mini-btn:hover:not(:disabled),
+body.page-lager .big-btn:hover:not(:disabled),
+body.page-lager .t-btn:hover:not(:disabled),
+body.page-lager .bank-pay-select-btn:hover,
+body.page-lager .btn-los:hover {
+  border-color: rgba(117, 231, 248, .78) !important;
+  filter: brightness(1.12);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.17), 0 7px 18px rgba(0,0,0,.3), 0 0 16px rgba(98,215,238,.13);
+  transform: translateY(-1px);
+}
+
+body.page-lager button:disabled,
+body.page-lager .btn-locked,
+body.page-lager [aria-disabled="true"] {
+  cursor: not-allowed !important;
+  opacity: .48 !important;
+  filter: saturate(.55);
+}
+
+body.page-lager input:not([type="checkbox"]):not([type="radio"]),
+body.page-lager select,
+body.page-lager textarea,
+body.page-lager .market-search-input,
+body.page-lager .bank-input-num {
+  border: 1px solid rgba(133, 186, 212, .35) !important;
+  border-radius: 9px !important;
+  color: var(--g-text) !important;
+  background: rgba(var(--g-surf), .82) !important;
+  box-shadow: inset 0 2px 6px rgba(0,0,0,.25);
+  font: 500 13px/1.35 "Segoe UI", Inter, system-ui, sans-serif !important;
+  padding: 8px 10px !important;
+}
+
+body.page-lager input:focus,
+body.page-lager select:focus,
+body.page-lager textarea:focus,
+body.page-lager button:focus-visible,
+body.page-lager a:focus-visible {
+  outline: 2px solid rgba(98, 215, 238, .86) !important;
+  outline-offset: 2px;
+}
+
+body.page-lager .item-name,
+body.page-lager .market-shop-name,
+body.page-lager .lc-title,
+body.page-lager .bank-pay-balance-val,
+body.page-lager .premium-card h3 {
+  color: #eaf8ff !important;
+}
+
+body.page-lager .stat-label,
+body.page-lager .item-stats,
+body.page-lager .market-shop-desc,
+body.page-lager .market-shop-stat-line,
+body.page-lager .bank-pay-balance-sub,
+body.page-lager .lc-desc,
+body.page-lager .text-muted {
+  color: var(--g-muted) !important;
+}
+
+body.page-lager .gladiator-hp-bar,
+body.page-lager .item-durability-bar,
+body.page-lager .progress-track,
+body.page-lager .progress {
+  border-radius: 999px !important;
+  overflow: hidden;
+}
+
+body.page-lager .modal-overlay,
+body.page-lager .bank-modal-overlay,
+body.page-lager dialog::backdrop {
+  background: rgba(var(--g-surf), .72) !important;
+  backdrop-filter: blur(8px);
+}
+
+body.page-lager .modal-box,
+body.page-lager .bank-modal,
+body.page-lager .lager-ui-dialog-box,
+body.page-lager .modal-content {
+  border: 1px solid var(--g-line-strong) !important;
+  border-radius: 18px !important;
+  color: var(--g-text) !important;
+  background: linear-gradient(155deg, rgba(var(--g-surf), .98), rgba(var(--g-surf), .98)) !important;
+  box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 30px rgba(62, 177, 210, .1);
+}
+
+body.page-lager #lager-gladiator-toast,
+body.page-lager .native-local-toast,
+body.page-lager #native-local-toast {
+  border: 1px solid var(--g-line-strong) !important;
+  border-radius: 12px !important;
+  color: var(--g-text) !important;
+  background: rgba(var(--g-surf), .94) !important;
+  box-shadow: var(--g-shadow);
+}
+
+/* Existing page background and decorative art stay loaded; glass is layered on the UI panels only. */
+body.page-lager .lager-stage,
+body.page-lager .bank-pay-panel,
+body.page-lager .market-content,
+body.page-lager .depot-container,
+body.page-lager .arena-content-box {
+  backdrop-filter: blur(8px);
+}
+
+/* -------------------------------------------------------------------------
+   Supplied local single-player pages, when the extracted page is unavailable.
+   ------------------------------------------------------------------------- */
+body:not(.page-lager):not(.arenada) {
+  color: var(--g-text);
+}
+
+.game-shell {
+  max-width: 1260px !important;
+  border: 1px solid var(--g-line) !important;
+  border-top: 0 !important;
+  border-radius: 0 0 22px 22px;
+  padding-inline: clamp(12px, 3.4vw, 40px) !important;
+  background-color: #0d1622 !important;
+  box-shadow: 0 24px 80px rgba(0,0,0,.5), var(--g-glow) !important;
+}
+
+.game-shell header {
+  border: 1px solid var(--g-line) !important;
+  border-radius: 0 0 16px 16px;
+  box-shadow: var(--g-shadow);
+}
+
+.game-shell nav {
+  gap: 6px !important;
+  padding: 7px !important;
+  border: 1px solid var(--g-line) !important;
+  border-radius: 14px !important;
+  background-color: rgba(var(--g-surf), .9) !important;
+}
+
+.game-shell nav a {
+  border: 1px solid transparent !important;
+  border-radius: 10px !important;
+  color: #d7e5f1 !important;
+  text-shadow: none !important;
+  transition: .16s ease;
+}
+
+.game-shell nav a:hover,
+.game-shell nav a.active {
+  border-color: var(--g-line-strong) !important;
+  color: #f4fcff !important;
+  background: rgba(62, 177, 210, .17) !important;
+}
+
+.game-shell .announcement {
+  border: 1px solid rgba(98, 215, 238, .22) !important;
+  border-radius: 11px !important;
+  color: #cfe0ed !important;
+  background: rgba(var(--g-surf), .88) !important;
+}
+
+.game-shell main {
+  border: 1px solid var(--g-line) !important;
+  border-radius: 18px !important;
+  color: var(--g-text) !important;
+  background-color: rgba(var(--g-surf), .92) !important;
+  box-shadow: var(--g-shadow);
+}
+
+.game-shell .page-title {
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--g-line);
+}
+
+.game-shell .page-title h1,
+.game-shell h2,
+.game-shell h3 {
+  color: #eaf8ff !important;
+}
+
+.game-shell .panel,
+.game-shell .item,
+.game-shell .training,
+.game-shell .quest,
+.game-shell .bank-balance,
+.game-shell .stats-final {
+  border: 1px solid var(--g-line) !important;
+  border-radius: 14px !important;
+  background-color: rgba(var(--g-surf), .9) !important;
+  box-shadow: 0 8px 20px rgba(0,0,0,.22);
+}
+
+.game-shell .panel h2 {
+  border-bottom-color: var(--g-line-strong) !important;
+  border-radius: 13px 13px 0 0;
+  color: var(--g-cyan) !important;
+  background-color: rgba(var(--g-surf), .75) !important;
+}
+
+.game-shell .item-icon,
+.game-shell .item-icon img,
+.game-shell .training img {
+  border-radius: 11px !important;
+}
+
+.game-shell button,
+.game-shell a.button,
+.game-shell .button,
+.game-shell .tabs a {
+  border: 1px solid rgba(98, 215, 238, .4) !important;
+  border-radius: 10px !important;
+  color: #eaf8ff !important;
+  background: linear-gradient(135deg, #28799b, #204563) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 5px 14px rgba(0,0,0,.22);
+  font: 700 12px/1.25 "Segoe UI", Inter, system-ui, sans-serif !important;
+  text-shadow: none !important;
+  transition: .16s ease;
+}
+
+.game-shell button:hover:not(:disabled),
+.game-shell a.button:hover,
+.game-shell .tabs a:hover {
+  border-color: var(--g-cyan) !important;
+  filter: brightness(1.12);
+  transform: translateY(-1px);
+}
+
+.game-shell input,
+.game-shell select,
+.game-shell textarea {
+  border: 1px solid var(--g-line) !important;
+  border-radius: 9px !important;
+  color: var(--g-text) !important;
+  background: rgba(var(--g-surf), .86) !important;
+}
+
+.game-shell footer {
+  color: var(--g-muted) !important;
+}
+
+/* -------------------------------------------------------------------------
+   Map editor and model viewer.
+   ------------------------------------------------------------------------- */
+body:has(#map-workshop),
+body:has(#viewport) {
+  color: var(--g-text) !important;
+  font-family: "Segoe UI", Inter, system-ui, Arial, sans-serif !important;
+  background-color: var(--g-bg) !important;
+}
+
+body:has(#map-workshop) #map-workshop {
+  max-width: 1680px;
+  margin: 0 auto;
+  padding: clamp(10px, 2vw, 22px);
+}
+
+body:has(#map-workshop) #map-workshop h1,
+body:has(#map-workshop) #map-workshop h2 {
+  color: #eaf8ff;
+  font: 800 15px/1.2 "Segoe UI", Inter, system-ui, sans-serif;
+  letter-spacing: .035em;
+}
+
+body:has(#map-workshop) #map-workshop p,
+body:has(#map-workshop) #map-workshop .hint,
+body:has(#map-workshop) #map-workshop #source-info {
+  color: var(--g-muted);
+  font-family: "Segoe UI", Inter, system-ui, sans-serif;
+}
+
+body:has(#map-workshop) #map-workshop .toolbar,
+body:has(#map-workshop) #map-workshop aside,
+body:has(#map-workshop) #map-workshop #status {
+  border: 1px solid var(--g-line);
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgba(var(--g-surf), .94), rgba(var(--g-surf), .94));
+  box-shadow: 0 10px 24px rgba(0,0,0,.24), inset 0 1px 0 rgba(255,255,255,.04);
+}
+
+body:has(#map-workshop) #map-workshop .toolbar {
+  padding: 10px;
+}
+
+body:has(#map-workshop) #map-workshop aside {
+  padding: 14px;
+}
+
+body:has(#map-workshop) #map-workshop button,
+body:has(#map-workshop) #map-workshop input,
+body:has(#map-workshop) #map-workshop select,
+body:has(#map-workshop) #map-workshop textarea {
+  border: 1px solid rgba(128, 183, 210, .34);
+  border-radius: 9px;
+  color: var(--g-text);
+  background: rgba(var(--g-surf), .86);
+  font: 500 12px/1.35 "Segoe UI", Inter, system-ui, sans-serif;
+  padding: 8px 10px;
+}
+
+body:has(#map-workshop) #map-workshop button {
+  border-color: rgba(98, 215, 238, .4);
+  background: linear-gradient(135deg, #28799b, #204563);
+  box-shadow: 0 5px 14px rgba(0,0,0,.22);
+  cursor: pointer;
+  transition: .15s ease;
+}
+
+body:has(#map-workshop) #map-workshop button:hover:not(:disabled) {
+  border-color: var(--g-cyan);
+  filter: brightness(1.12);
+  transform: translateY(-1px);
+}
+
+body:has(#map-workshop) #map-workshop #map-canvas {
+  border: 1px solid var(--g-line-strong);
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0,0,0,.32);
+}
+
+body:has(#map-workshop) #map-workshop .legend span {
+  border: 1px solid var(--g-line);
+  border-radius: 999px;
+  background: rgba(var(--g-surf), .75);
+  padding: 4px 8px;
+}
+
+body:has(#viewport) header {
+  border-bottom: 1px solid var(--g-line-strong) !important;
+  color: var(--g-text);
+  background: linear-gradient(115deg, rgba(var(--g-surf), .96), rgba(var(--g-surf), .96)) !important;
+  box-shadow: var(--g-shadow);
+}
+
+body:has(#viewport) header strong {
+  font: 800 15px/1.2 "Segoe UI", Inter, system-ui, sans-serif;
+  letter-spacing: .08em;
+  color: #bdefff;
+}
+
+body:has(#viewport) main {
+  min-height: calc(100dvh - 60px);
+  grid-template-columns: minmax(250px, 320px) minmax(0, 1fr);
+}
+
+body:has(#viewport) input,
+body:has(#viewport) select,
+body:has(#viewport) button {
+  border: 1px solid rgba(128, 183, 210, .34) !important;
+  border-radius: 9px !important;
+  color: var(--g-text) !important;
+  background: rgba(var(--g-surf), .86) !important;
+  font: 500 12px/1.35 "Segoe UI", Inter, system-ui, sans-serif !important;
+}
+
+body:has(#viewport) button {
+  border-color: rgba(98, 215, 238, .4) !important;
+  background: linear-gradient(135deg, #28799b, #204563) !important;
+  cursor: pointer;
+}
+
+body:has(#viewport) button:hover {
+  border-color: var(--g-cyan) !important;
+  filter: brightness(1.12);
+}
+
+body:has(#viewport) aside {
+  border-right: 1px solid var(--g-line);
+  color: var(--g-text);
+  background: linear-gradient(180deg, rgba(var(--g-surf), .97), rgba(var(--g-surf), .98)) !important;
+  box-shadow: 8px 0 26px rgba(0,0,0,.2);
+}
+
+body:has(#viewport) aside h1 {
+  color: #bdefff;
+  font: 800 18px/1.2 "Segoe UI", Inter, system-ui, sans-serif;
+}
+
+body:has(#viewport) #stage {
+  background: radial-gradient(ellipse at 50% 40%, #263b4a, #080e16 78%) !important;
+}
+
+body:has(#viewport) #status,
+body:has(#viewport) #meta {
+  border: 1px solid var(--g-line);
+  border-radius: 12px;
+  color: var(--g-muted);
+  background: rgba(var(--g-surf), .86) !important;
+  font-family: "Segoe UI", Inter, system-ui, sans-serif;
+  backdrop-filter: blur(8px);
+}
+
+/* -------------------------------------------------------------------------
+   Arena HUD. The 3D canvas, map, terrain, models and textures are untouched.
+   ------------------------------------------------------------------------- */
+body.glory-skin-gold,
+body.glory-skin-gold {
+  font-family: "Segoe UI", Inter, system-ui, Arial, sans-serif;
+}
+
+body.glory-skin-gold .aog-header-bg {
+  background: linear-gradient(180deg, rgba(var(--g-surf), .82), rgba(var(--g-surf), .3)) !important;
+}
+
+body.glory-skin-gold .aog-status-panel,
+body.glory-skin-gold #aog-status-panel,
+body.glory-skin-gold .aog-player-frame {
+  border: 1px solid rgba(124, 201, 228, .42) !important;
+  border-radius: 16px !important;
+  color: var(--g-text) !important;
+  background: linear-gradient(145deg, rgba(var(--g-surf), .92), rgba(var(--g-surf), .87)) !important;
+  box-shadow: 0 10px 28px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.09), 0 0 20px rgba(75, 196, 224, .1);
+  backdrop-filter: blur(10px);
+}
+
+body.glory-skin-gold .aog-status-header,
+body.glory-skin-gold .aog-label,
+body.glory-skin-gold .aog-status-level {
+  color: #bdefff !important;
+  font-family: "Segoe UI", Inter, system-ui, sans-serif !important;
+  letter-spacing: .035em;
+}
+
+body.glory-skin-gold .aog-bar-track {
+  border: 1px solid rgba(135, 184, 207, .26) !important;
+  border-radius: 999px !important;
+  background: rgba(var(--g-surf), .7) !important;
+  overflow: hidden;
+}
+
+body.glory-skin-gold .aog-bar-fill,
+body.glory-skin-gold .aog-bar-fill-schutz,
+body.glory-skin-gold .aog-bar-fill-sp,
+body.glory-skin-gold .aog-bar-fill-dura {
+  border-radius: 999px !important;
+  box-shadow: 0 0 10px rgba(98, 215, 238, .2);
+}
+
+body.glory-skin-gold .aog-menu-bar {
+  padding: 5px 8px !important;
+  border: 1px solid rgba(135, 184, 207, .25) !important;
+  border-radius: 0 0 14px 14px !important;
+  background: linear-gradient(180deg, rgba(var(--g-surf), .93), rgba(var(--g-surf), .72)) !important;
+  box-shadow: 0 8px 22px rgba(0,0,0,.24);
+  backdrop-filter: blur(9px);
+}
+
+body.glory-skin-gold .aog-btn,
+body.glory-skin-gold .aog-side-btn,
+body.glory-skin-gold .chat-tab,
+body.glory-skin-gold .modal-btn,
+body.glory-skin-gold .alloy-mini-btn,
+body.glory-skin-gold .slot-action-btn,
+body.glory-skin-gold .arena-skill-dust-orb-legend button {
+  min-height: 28px;
+  padding: 5px 10px !important;
+  border: 1px solid rgba(115, 194, 224, .35) !important;
+  border-radius: 9px !important;
+  color: #e4f4ff !important;
+  background: linear-gradient(135deg, rgba(35, 89, 119, .94), rgba(var(--g-surf), .94)) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.1), 0 4px 12px rgba(0,0,0,.24);
+  font: 700 10px/1.2 "Segoe UI", Inter, system-ui, sans-serif !important;
+  letter-spacing: .03em;
+  text-shadow: none !important;
+  transition: .15s ease;
+}
+
+body.glory-skin-gold .aog-btn:hover,
+body.glory-skin-gold .aog-side-btn:hover,
+body.glory-skin-gold .chat-tab:hover,
+body.glory-skin-gold .modal-btn:hover,
+body.glory-skin-gold .alloy-mini-btn:hover {
+  border-color: var(--g-cyan) !important;
+  filter: brightness(1.12);
+  transform: translateY(-1px);
+}
+
+body.glory-skin-gold .aog-btn-red,
+body.glory-skin-gold #arena-mobile-attack {
+  border-color: rgba(255, 114, 125, .58) !important;
+  color: #fff0f1 !important;
+  background: linear-gradient(135deg, #a43e4e, #652839) !important;
+}
+
+body.glory-skin-gold .aog-chat,
+body.glory-skin-gold #game-chat,
+body.glory-skin-gold .aog-sidebar,
+body.glory-skin-gold .aog-stats-box,
+body.glory-skin-gold .arena-name-hud-box,
+body.glory-skin-gold .arena-minimap-draggable,
+body.glory-skin-gold .arena-list-classic,
+body.glory-skin-gold .alloy-modal,
+body.glory-skin-gold .modal-box,
+body.glory-skin-gold .wb-briefing-box,
+body.glory-skin-gold .ee-modal-box,
+body.glory-skin-gold .wb-drop-box,
+body.glory-skin-gold .jackpot-battle-hud,
+body.glory-skin-gold .jackpot-battle-win-box,
+body.glory-skin-gold .cvp-panel,
+body.glory-skin-gold .arena-event-panel {
+  border: 1px solid rgba(124, 201, 228, .4) !important;
+  border-radius: 15px !important;
+  color: var(--g-text) !important;
+  background: linear-gradient(145deg, rgba(var(--g-surf), .94), rgba(var(--g-surf), .92)) !important;
+  box-shadow: 0 12px 32px rgba(0,0,0,.42), inset 0 1px 0 rgba(255,255,255,.055);
+  backdrop-filter: blur(10px);
+}
+
+body.glory-skin-gold .aog-chat-header,
+body.glory-skin-gold .minimap-title,
+body.glory-skin-gold .arena-name-hud-frame,
+body.glory-skin-gold .arena-list-frame,
+body.glory-skin-gold .alloy-header,
+body.glory-skin-gold .wb-briefing-header,
+body.glory-skin-gold .ee-title,
+body.glory-skin-gold .wb-drop-header {
+  border-radius: 13px 13px 0 0 !important;
+  color: #bdefff !important;
+  background: rgba(38, 78, 105, .52) !important;
+  border-bottom: 1px solid rgba(124, 201, 228, .35) !important;
+}
+
+body.glory-skin-gold .arena-minimap-draggable,
+body.glory-skin-gold #arena-minimap {
+  border-radius: 13px !important;
+  overflow: hidden;
+}
+
+body.glory-skin-gold .arena-skill-dust-orb {
+  filter: drop-shadow(0 6px 16px rgba(0,0,0,.46)) drop-shadow(0 0 12px rgba(81, 209, 235, .22));
+}
+
+body.glory-skin-gold .aog-bottom-bar {
+  border-top: 1px solid rgba(124, 201, 228, .34) !important;
+  border-radius: 16px 16px 0 0 !important;
+  background: linear-gradient(180deg, rgba(var(--g-surf), .74), rgba(var(--g-surf), .95)) !important;
+  box-shadow: 0 -12px 30px rgba(0,0,0,.25);
+  backdrop-filter: blur(9px);
+}
+
+body.glory-skin-gold #local-workbench {
+  gap: 8px !important;
+  padding: 8px 12px !important;
+  border: 1px solid rgba(124, 201, 228, .38) !important;
+  border-radius: 12px !important;
+  color: var(--g-text) !important;
+  background: rgba(var(--g-surf), .92) !important;
+  box-shadow: 0 10px 26px rgba(0,0,0,.38), var(--g-glow);
+  font: 600 11px/1.25 "Segoe UI", Inter, system-ui, sans-serif !important;
+  backdrop-filter: blur(10px);
+}
+
+body.glory-skin-gold #local-workbench a {
+  color: #a9eaff !important;
+}
+
+body.glory-skin-gold .arena-name-hud-close,
+body.glory-skin-gold .summary-leave-cancel-btn {
+  border-radius: 50% !important;
+}
+
+body.glory-skin-gold #ui-layer.arena-classic-hud .aog-header-bg {
+  height: 48px !important;
+  border-bottom: 1px solid rgba(124, 201, 228, .42) !important;
+  background: linear-gradient(180deg, rgba(var(--g-surf), .96), rgba(var(--g-surf), .68)) !important;
+  box-shadow: 0 8px 20px rgba(0,0,0,.26) !important;
+  backdrop-filter: blur(10px) !important;
+}
+
+body.glory-skin-gold #ui-layer.arena-classic-hud .aog-player-frame {
+  border: 1px solid rgba(124, 201, 228, .45) !important;
+  border-radius: 14px !important;
+  padding: 7px 10px !important;
+  color: var(--g-text) !important;
+  background: linear-gradient(145deg, rgba(var(--g-surf), .94), rgba(var(--g-surf), .9)) !important;
+  box-shadow: 0 8px 20px rgba(0,0,0,.34), inset 0 1px 0 rgba(255,255,255,.08) !important;
+  backdrop-filter: blur(8px);
+}
+
+body.glory-skin-gold #ui-layer.arena-classic-hud #aog-status-panel {
+  border: 1px solid rgba(124, 201, 228, .45) !important;
+  border-radius: 14px !important;
+  padding: 7px 10px !important;
+  color: var(--g-text) !important;
+  background: linear-gradient(145deg, rgba(var(--g-surf), .94), rgba(var(--g-surf), .9)) !important;
+  box-shadow: 0 8px 20px rgba(0,0,0,.34), inset 0 1px 0 rgba(255,255,255,.08) !important;
+  backdrop-filter: blur(8px);
+}
+
+body.glory-skin-gold #ui-layer.arena-classic-hud .arena-classic-player-name {
+  color: #bdefff !important;
+  font-family: "Segoe UI", Inter, system-ui, sans-serif !important;
+}
+
+body.glory-skin-gold #ui-layer.arena-classic-hud .aog-player-frame .aog-label,
+body.glory-skin-gold #ui-layer.arena-classic-hud .aog-player-frame .aog-status-level {
+  color: #bdefff !important;
+  font-family: "Segoe UI", Inter, system-ui, sans-serif !important;
+  text-shadow: none !important;
+}
+
+body.glory-skin-gold #ui-layer.arena-classic-hud .aog-btn {
+  min-height: 28px !important;
+  border: 1px solid rgba(115, 194, 224, .42) !important;
+  border-radius: 9px !important;
+  color: #e4f4ff !important;
+  background: linear-gradient(135deg, rgba(35, 89, 119, .96), rgba(var(--g-surf), .96)) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.1), 0 4px 12px rgba(0,0,0,.26) !important;
+  font: 700 10px/1.2 "Segoe UI", Inter, system-ui, sans-serif !important;
+  text-shadow: none !important;
+}
+
+body.glory-skin-gold #ui-layer.arena-classic-hud .aog-btn-red {
+  border-color: rgba(255, 114, 125, .58) !important;
+  color: #fff0f1 !important;
+  background: linear-gradient(135deg, #a43e4e, #652839) !important;
+}
+
+body.glory-skin-gold #ui-layer.arena-classic-hud #arena-minimap-container {
+  border: 1px solid rgba(124, 201, 228, .52) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 10px 24px rgba(0,0,0,.38), 0 0 14px rgba(81, 209, 235, .12) !important;
+  overflow: hidden !important;
+}
+
+/* Local generated dialogs use the same visual language as the captured pages. */
+body.glory-skin-gold dialog::backdrop,
+body.glory-skin-gold .modal-overlay {
+  background: rgba(var(--g-surf), .72) !important;
+  backdrop-filter: blur(7px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.page-lager *,
+  body.glory-skin-gold *,
+  .game-shell * {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+/* Narrow view: keep the original controls reachable without a fixed-width horizontal page. */
+@media (max-width: 1180px) {
+  body.page-lager.lager-has-layout::before,
+  body.page-lager.lager-has-layout::after {
+    display: none !important;
+  }
+
+  body.page-lager.lager-has-layout .lager-content-stage,
+  body.page-lager.lager-has-layout .lager-content-stage > #game-wrapper.lager-redesign-root,
+  body.page-lager.lager-has-layout #game-wrapper.lager-classic-screen {
+    width: 100vw !important;
+    max-width: 100vw !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  body.page-lager.lager-has-layout #game-wrapper.lager-classic-screen {
+    padding-left: 28px !important;
+    padding-right: 28px !important;
+  }
+
+  body.page-lager.lager-has-layout #game-wrapper.lager-classic-screen::before,
+  body.page-lager.lager-has-layout #game-wrapper.lager-classic-screen::after {
+    width: 24px !important;
+    background-size: 24px 100% !important;
+  }
+
+  body.page-lager.lager-has-layout #top-header,
+  body.page-lager.lager-has-layout #nav-bar,
+  body.page-lager.lager-has-layout #prepare-banner,
+  body.page-lager.lager-has-layout #main-frame,
+  body.page-lager.lager-has-layout #lager-chrome-below,
+  body.page-lager.lager-has-layout #alloy-purchase-box,
+  body.page-lager.lager-has-layout #market-box,
+  body.page-lager.lager-has-layout #game-footer {
+    width: 100% !important;
+    max-width: 100% !important;
+    left: auto !important;
+    right: auto !important;
+  }
+}
+
+@media (max-width: 760px) {
+  body.page-lager.lager-has-layout #game-wrapper.lager-classic-screen {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+  }
+
+  body.page-lager.lager-has-layout #nav-bar {
+    justify-content: flex-start !important;
+    overflow-x: auto !important;
+    scrollbar-width: thin;
+  }
+
+  body.page-lager.lager-has-layout #nav-bar .nav-tab {
+    flex: 0 0 auto !important;
+    padding: 9px 11px !important;
+    white-space: nowrap;
+  }
+
+  body.page-lager.lager-has-layout #slots-row-container {
+    position: relative !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+
+  body.page-lager.lager-has-layout #left-col,
+  body.page-lager.lager-has-layout #gladiator-col,
+  body.page-lager.lager-has-layout #right-col,
+  body.page-lager.lager-has-layout #lager-switchable-left-col,
+  body.page-lager.lager-has-layout #lager-switchable-center-col,
+  body.page-lager.lager-has-layout #lager-switchable-right-col {
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    transform: none !important;
+  }
+
+  body.page-lager.lager-has-layout .inventory-cols,
+  body.page-lager.lager-has-layout .market-content,
+  body.page-lager.lager-has-layout .bank-pay-balance-grid,
+  body.page-lager.lager-has-layout .premium-grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  body.page-lager.lager-has-layout .league-list {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  body.page-lager.lager-has-layout .local-map-row {
+    flex-wrap: wrap;
+  }
+
+  body.page-lager.lager-has-layout .market-shop-row,
+  body.page-lager.lager-has-layout .item-card {
+    max-width: 100% !important;
+  }
+
+  .game-shell {
+    padding-inline: 8px !important;
+  }
+
+  .game-shell header {
+    height: auto !important;
+    min-height: 84px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px !important;
+  }
+
+  .game-shell .wallet {
+    flex-wrap: wrap;
+    gap: 8px 14px !important;
+  }
+
+  .game-shell nav {
+    justify-content: flex-start !important;
+    overflow-x: auto;
+  }
+
+  .game-shell nav a {
+    flex: 0 0 auto;
+  }
+
+  .game-shell .camp-grid,
+  .game-shell .inventory {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  body.glory-skin-gold .aog-chat {
+    width: min(284px, calc(100vw - 130px)) !important;
+  }
+}
+
+@media (max-width: 420px) {
+  body.page-lager.lager-has-layout #top-header {
+    min-height: 62px !important;
+  }
+
+  body.page-lager .item-card {
+    gap: 8px !important;
+    padding: 8px !important;
+  }
+
+  body.glory-skin-gold #local-workbench {
+    max-width: calc(100vw - 18px);
+    flex-wrap: wrap;
+    left: 8px !important;
+    bottom: 76px !important;
+  }
+}
+
+/* -------------------------------------------------------------------------
+   Modus-Umschalter: DUNKEL (Standard) und HELL. Die Wahl steuert gamer-theme.js.
+   Rote Glut- und Funkenpartikel werden in beiden Modi ausgeblendet.
+   ------------------------------------------------------------------------- */
+html .char-bg-embers,
+html .char-bg-ember,
+html .char-bg-heat-glow,
+html .lager-page-embers,
+html #lager-page-embers {
+  display: none !important;
+}
+
+html.ui-light {
+  color-scheme: light;
+  --g-surf: 244, 248, 253;
+  --g-bg: #e9f0f7;
+  --g-bg-soft: #dfe9f3;
+  --g-line: rgba(40, 96, 130, .26);
+  --g-line-strong: rgba(30, 124, 160, .5);
+  --g-cyan: #13809f;
+  --g-blue: #1d6fa0;
+  --g-gold: #8a5d0d;
+  --g-shadow: 0 10px 26px rgba(40, 70, 100, .16);
+  --g-glow: 0 0 14px rgba(19, 128, 159, .12);
+}
+
+html.ui-light ::selection {
+  color: #ffffff;
+  background: #13809f;
+}
+
+html.ui-light body.page-lager .lager-skin-toggle,
+html.ui-light .lager-skin-toggle {
+  color: #14283c !important;
+}
+
+html.ui-light body.page-lager.lager-has-layout #gladiator-col *:not(button):not(a):not(input):not(select):not(img):not(canvas) {
+  color: #14283c !important;
+  text-shadow: none !important;
+}

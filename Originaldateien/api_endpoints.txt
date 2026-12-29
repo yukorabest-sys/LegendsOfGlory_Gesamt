@@ -1,0 +1,41 @@
+PHP endpoints referenced by the client (frequency):
+   75  gameloop.php
+   66  index.php
+   11  api/terrain.php
+    9  get_level.php
+    7  arena.php
+    6  api/jackpot_battle_signup.php
+    5  weapon_attach_save.php
+    3  duel_api.php
+    3  get_arena_list.php
+    3  impressum.php
+    3  agb.php
+    3  datenschutz.php
+    3  widerruf.php
+    3  jackpot_battle_signup.php
+    2  arena_hud_layout.php
+    2  api/chatmod_apply_captcha.php
+    2  chatmod_apply_captcha.php
+    2  arena_logic.php
+    2  chatmod_api.php
+    1  api/arena_net_speed.php
+    1  arena_net_speed.php
+    1  arena_join_password_verify.php
+    1  arena_ws_join_token.php
+    1  chat_report.php
+    1  clan_member_roster.php
+    1  chat_team_roster.php
+    1  arena_pn_history.php
+    1  chatmod_status.php
+    1  chat_badwords.php
+    1  chat_pinned.php
+    1  create_arena.php
+    1  chat_filter_strike.php
+    1  api/gameloop.php
+    1  api/get_level.php
+
+WebSocket URLs:
+wss://legendsofglory.de/socket.io/
+
+Seiten (page=...):
+advent, arena, bank, chatmod, editor, editor_arena, hilfe, katakomben, lager, liga, loader, login, logout, markt, nachrichten, quests, rank, soeldner, support

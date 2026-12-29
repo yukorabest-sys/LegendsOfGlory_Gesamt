@@ -1,0 +1,573 @@
+/* Söldner — gleicher Chrome wie Lagerstätte */
+
+body.page-lager.lager-has-layout.soeldner-preview-page .lager-content-stage > #game-wrapper.lager-classic-screen {
+  min-height: 100vh !important;
+}
+
+body.page-lager.lager-has-layout.soeldner-preview-page #main-frame.soeldner-main-frame {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0 0 4px 0 !important;
+  overflow: visible !important;
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  background: #312114 !important;
+  background-image: none !important;
+}
+
+body.page-lager.lager-has-layout.soeldner-preview-page #lager-chrome-below {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 8px 0 !important;
+}
+
+body.soeldner-preview-page .merc-page.merc-classic-theme {
+  --merc-bg: #312114;
+  --merc-glass: #312114;
+  --merc-glass-border: #6a4028;
+  --merc-glass-highlight: rgba(0, 0, 0, 0.2);
+  --merc-panel: #312114;
+  --merc-gold: #f0d9a0;
+  --merc-gold-bright: #ffcc00;
+  --merc-gold-dim: #c8b090;
+  --merc-accent: #f0d9a0;
+  --merc-cyan: #e8dcc4;
+  --merc-success: #9fdf9f;
+  --merc-text: #e8dcc4;
+  --merc-muted: #c8b090;
+  --merc-font-display: Verdana, Geneva, sans-serif;
+  --merc-font-ui: Verdana, Geneva, sans-serif;
+  --merc-radius: 0;
+  --merc-shadow: none;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 6px 8px 14px !important;
+  background: #312114 !important;
+  color: #e8dcc4 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 11px !important;
+  animation: none !important;
+}
+
+body.soeldner-preview-page .merc-page.merc-classic-theme::before {
+  display: none !important;
+}
+
+body.soeldner-preview-page .merc-page.merc-classic-theme > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Kampfplätze-Tabs */
+body.soeldner-preview-page .merc-classic-theme .arena-tabs {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  gap: 0 !important;
+  margin: 0 0 4px !important;
+  padding: 0 !important;
+  background: url("../assets/classic-reference/navigation-bg.webp") center / cover no-repeat,
+    linear-gradient(180deg, #d8c09a 0%, #b89468 50%, #9a7348 100%) !important;
+  border: 1px solid #3a2818 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .a-tab {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  padding: 7px 4px !important;
+  text-align: center !important;
+  text-decoration: none !important;
+  font-size: 9px !important;
+  font-weight: 700 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  letter-spacing: 0.04em !important;
+  text-transform: uppercase !important;
+  border: none !important;
+  border-right: 1px solid #4a3020 !important;
+  background: transparent !important;
+  color: #1a1208 !important;
+  cursor: pointer;
+}
+
+body.soeldner-preview-page .merc-classic-theme .a-tab:last-child {
+  border-right: none !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .a-tab:hover {
+  background: rgba(255, 235, 190, 0.22) !important;
+  color: #000 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .a-tab.active {
+  background: rgba(70, 40, 18, 0.18) !important;
+  color: #000 !important;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.15) !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .arena-sub-header {
+  text-align: center !important;
+  font-size: 10px !important;
+  font-weight: bold !important;
+  letter-spacing: 0.08em !important;
+  color: #f0d9a0 !important;
+  background: linear-gradient(180deg, #5a2010 0%, #3a1208 100%) !important;
+  border: 1px solid #2a1008 !important;
+  border-radius: 0 !important;
+  padding: 4px 8px !important;
+  margin: 0 0 6px !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  text-transform: uppercase !important;
+}
+
+/* Kopf */
+body.soeldner-preview-page .merc-classic-theme .merc-head {
+  margin-bottom: 8px !important;
+  animation: none !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-head__top {
+  display: flex;
+  gap: 10px;
+  align-items: stretch;
+  border: 1px solid #8a5030;
+  background: url("../assets/classic-reference/panel-header.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #7a3a20 0%, #4a2010 100%);
+  padding: 10px 12px;
+  margin-bottom: 6px;
+  box-shadow: none;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-head__emblem {
+  width: 48px !important;
+  height: 48px !important;
+  border-radius: 0 !important;
+  border: 2px solid #5e4b35 !important;
+  background: linear-gradient(180deg, #3d2b1f, #1a0d00) !important;
+  box-shadow: none !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-head h1 {
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 14px !important;
+  font-weight: bold !important;
+  letter-spacing: 0.05em !important;
+  background: none !important;
+  -webkit-background-clip: unset !important;
+  background-clip: unset !important;
+  color: #f0e0c0 !important;
+  text-shadow: none !important;
+  margin: 0 0 4px !important;
+  text-transform: uppercase !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-head__sub {
+  color: #e8dcc4 !important;
+  font-size: 11px !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-budget-card {
+  border: 1px solid #6a4028 !important;
+  border-radius: 0 !important;
+  background: #312114 !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  padding: 10px 12px !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-budget-card.is-empty {
+  border-color: #c62828 !important;
+  background: rgba(120, 30, 30, 0.25) !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-budget-card__label {
+  font-family: Verdana, Geneva, sans-serif !important;
+  color: #f0d9a0 !important;
+  font-weight: bold !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-budget-card__values {
+  color: #ffcc00 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-budget-card__values.is-empty {
+  color: #ff9999 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-budget-bar {
+  background: #3d2814 !important;
+  border: 1px solid #2b1509 !important;
+  border-radius: 0 !important;
+  height: 10px !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-budget-bar__fill {
+  background: linear-gradient(180deg, #c9a96a 0%, #8b6914 100%) !important;
+  border-radius: 0 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-uses-week-hint {
+  color: #c8b090 !important;
+  font-size: 10px !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-uses-week-hint a {
+  color: #ffcc00 !important;
+}
+
+/* Panels */
+body.soeldner-preview-page .merc-classic-theme .merc-panel {
+  background: #312114 !important;
+  border: 1px solid #6a4028 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  color: #e8dcc4 !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-panel__title,
+body.soeldner-preview-page .merc-classic-theme .merc-panel h2 {
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 11px !important;
+  font-weight: bold !important;
+  letter-spacing: 0.05em !important;
+  color: #f0d9a0 !important;
+  text-transform: uppercase !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-panel__title::after,
+body.soeldner-preview-page .merc-classic-theme .merc-panel h2:not(.merc-collapse-head h2)::after {
+  background: #8b6914 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-contract-meta,
+body.soeldner-preview-page .merc-classic-theme .merc-empty-state,
+body.soeldner-preview-page .merc-classic-theme .merc-gladiator-hint,
+body.soeldner-preview-page .merc-classic-theme .merc-arena-hint,
+body.soeldner-preview-page .merc-classic-theme .merc-duration-hint,
+body.soeldner-preview-page .merc-classic-theme .merc-sp-toggle-hint {
+  color: #e8dcc4 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-contract-meta strong {
+  color: #ffcc00 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-flash {
+  border-radius: 0 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-flash--ok {
+  background: rgba(40, 100, 50, 0.25) !important;
+  border: 1px solid #2d6b3a !important;
+  color: #9fdf9f !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-flash--err {
+  background: rgba(120, 30, 30, 0.25) !important;
+  border: 1px solid #c62828 !important;
+  color: #ff9999 !important;
+}
+
+/* Hero / 3D */
+body.soeldner-preview-page .merc-classic-theme .merc-hero-stage,
+body.soeldner-preview-page .merc-classic-theme .merc-active-stage {
+  border: 2px solid #2b1509 !important;
+  border-radius: 0 !important;
+  background: #1a1008 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-hero-meta {
+  background: linear-gradient(180deg, rgba(26, 16, 8, 0.15), rgba(26, 16, 8, 0.82)) !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-hero-name {
+  color: #f0e6c8 !important;
+  font-family: 'Times New Roman', Times, serif !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-hero-lvl {
+  color: #dcc89b !important;
+}
+
+/* Char-Karten — Classic: kompakte Spielgrafik, Holzrahmen */
+body.soeldner-preview-page .merc-classic-theme .merc-char-grid {
+  grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)) !important;
+  gap: 10px !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-char-card,
+body.soeldner-preview-page .merc-classic-theme .merc-gladiator-option {
+  background: linear-gradient(180deg, #2a1c12 0%, #140c08 100%) !important;
+  border: 2px solid #5e4b35 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  color: #dcc89b !important;
+  transform: none !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-char-card:hover:not(:disabled):not(.is-selected),
+body.soeldner-preview-page .merc-classic-theme .merc-gladiator-option:hover:not(:disabled):not(.is-selected) {
+  border-color: #c9a96a !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-char-card.is-selected,
+body.soeldner-preview-page .merc-classic-theme .merc-gladiator-option.is-selected {
+  border-color: #c9a96a !important;
+  box-shadow: inset 0 0 0 1px #8b6914 !important;
+  transform: none !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-char-thumb {
+  aspect-ratio: auto !important;
+  height: 96px !important;
+  min-height: 0 !important;
+  background-color: #120e0c !important;
+  background-size: cover !important;
+  background-position: center top !important;
+  transform: none !important;
+  filter: none !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-char-card:hover:not(:disabled) .merc-char-thumb {
+  transform: none !important;
+  filter: none !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-gladiator-select {
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)) !important;
+  gap: 8px !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-gladiator-option-thumb {
+  aspect-ratio: auto !important;
+  height: 62px !important;
+  min-height: 0 !important;
+  background-color: #1a1a1a !important;
+  background-size: cover !important;
+  background-position: center top !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-char-label,
+body.soeldner-preview-page .merc-classic-theme .merc-gladiator-option-meta strong {
+  color: #f0e6c8 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-char-label small,
+body.soeldner-preview-page .merc-classic-theme .merc-gladiator-option-meta span {
+  color: #c9b896 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-char-badge {
+  background: #8b0000 !important;
+  color: #f0e6c8 !important;
+  border-radius: 0 !important;
+}
+
+/* Formular */
+body.soeldner-preview-page .merc-classic-theme .merc-field label {
+  color: #f0d9a0 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-weight: bold !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-field select,
+body.soeldner-preview-page .merc-classic-theme .merc-field input.merc-input-number {
+  background: #c4a574 !important;
+  border: 1px solid #000 !important;
+  border-radius: 0 !important;
+  color: #1a1008 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-field select:focus,
+body.soeldner-preview-page .merc-classic-theme .merc-field input.merc-input-number:focus {
+  outline: 1px solid #8b6914 !important;
+  box-shadow: none !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-type-btn,
+body.soeldner-preview-page .merc-classic-theme .merc-loot-btn,
+body.soeldner-preview-page .merc-classic-theme .merc-sp-focus-option {
+  background: url("../assets/classic-reference/button-normal.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #d4b888 0%, #a08058 100%) !important;
+  border: 1px solid #6a5030 !important;
+  border-radius: 0 !important;
+  color: #1a1208 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-type-btn.is-active,
+body.soeldner-preview-page .merc-classic-theme .merc-loot-btn.is-active,
+body.soeldner-preview-page .merc-classic-theme .merc-sp-focus-option.is-selected {
+  background: rgba(70, 40, 18, 0.22) !important;
+  color: #ffcc00 !important;
+  border-color: #8a5030 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-sp-toggle {
+  color: #e8dcc4 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-preview-box {
+  background: rgba(0, 0, 0, 0.22) !important;
+  border: 1px solid #6a4028 !important;
+  border-radius: 0 !important;
+  color: #e8dcc4 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-crafting-drops {
+  background: rgba(0, 0, 0, 0.18) !important;
+  border: 1px solid #6a4028 !important;
+  border-radius: 0 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-crafting-drops-label,
+body.soeldner-preview-page .merc-classic-theme .merc-crafting-drop-name {
+  color: #f0d9a0 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-crafting-drop {
+  background: #312114 !important;
+  border: 1px solid #6a4028 !important;
+  border-radius: 0 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-train-stats,
+body.soeldner-preview-page .merc-classic-theme .merc-train-costs {
+  color: #e8dcc4 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-train-stat__label,
+body.soeldner-preview-page .merc-classic-theme .merc-train-costs__title {
+  color: #f0d9a0 !important;
+}
+
+/* Buttons */
+body.soeldner-preview-page .merc-classic-theme .merc-btn {
+  border-radius: 0 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 10px !important;
+  font-weight: bold !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.04em !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-btn--primary,
+body.soeldner-preview-page .merc-classic-theme .merc-btn--train {
+  background: url("../assets/classic-reference/button-normal.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #d4b888 0%, #a08058 100%) !important;
+  border: 1px solid #6a5030 !important;
+  color: #1a1208 !important;
+  box-shadow: none !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-btn--primary::after {
+  display: none !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-btn--primary:hover,
+body.soeldner-preview-page .merc-classic-theme .merc-btn--train:hover {
+  filter: brightness(1.1) !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-btn--danger {
+  background: linear-gradient(180deg, #6b2010 0%, #3d1008 100%) !important;
+  border: 2px solid #2b1509 !important;
+  color: #f0e6d4 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-btn--ghost {
+  background: url("../assets/classic-reference/button-normal.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #d4b888 0%, #a08058 100%) !important;
+  border: 1px solid #6a5030 !important;
+  color: #1a1208 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-cancel-confirm,
+body.soeldner-preview-page .merc-classic-theme .merc-train-confirm {
+  background: #312114 !important;
+  border: 1px solid #6a4028 !important;
+  border-radius: 0 !important;
+  color: #e8dcc4 !important;
+}
+
+/* Aktiv / Verlauf */
+body.soeldner-preview-page .merc-classic-theme .merc-progress-bar {
+  background: #3d2814 !important;
+  border: 1px solid #2b1509 !important;
+  border-radius: 0 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-progress-fill {
+  background: linear-gradient(180deg, #c9a96a 0%, #8b6914 100%) !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-stat span,
+body.soeldner-preview-page .merc-classic-theme .merc-timer-label,
+body.soeldner-preview-page .merc-classic-theme .merc-progress-meta {
+  color: #c8b090 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-stat strong,
+body.soeldner-preview-page .merc-classic-theme .merc-timer {
+  color: #ffcc00 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-fx-log {
+  background: rgba(26, 16, 8, 0.72) !important;
+  border: 1px solid #5e4b35 !important;
+  border-radius: 0 !important;
+  color: #f0e6c8 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-collapse-head {
+  background: linear-gradient(180deg, #6b4a2a 0%, #4a3018 100%) !important;
+  border: 2px solid #2b1509 !important;
+  border-radius: 0 !important;
+  color: #f0e6c8 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-hist-wrap {
+  border: 1px solid #6a4028 !important;
+  background: #312114 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-hist th,
+body.soeldner-preview-page .merc-classic-theme .merc-hist td {
+  border-color: #6a4028 !important;
+  color: #e8dcc4 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-hist th {
+  background: linear-gradient(180deg, #6b4a2a 0%, #4a3018 100%) !important;
+  color: #f0e6c8 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-hist tbody tr:hover {
+  background: rgba(201, 169, 106, 0.28) !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-status--active {
+  color: #ffcc00 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-status--ready {
+  color: #9fdf9f !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-status--claimed {
+  color: #c8b090 !important;
+}
+
+body.soeldner-preview-page .merc-classic-theme .merc-status--cancelled {
+  color: #ff9999 !important;
+}

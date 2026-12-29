@@ -1,0 +1,394 @@
+/* Auktionshaus — gleicher Chrome wie Lager / Markt Classic */
+
+body.page-lager.lager-has-layout.auktionshaus-preview-page .lager-content-stage > #game-wrapper.lager-classic-screen {
+  min-height: 100vh !important;
+}
+
+body.page-lager.lager-has-layout.auktionshaus-preview-page #main-frame.ah-main-frame {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0 0 4px 0 !important;
+  overflow: visible !important;
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  background: #312114 !important;
+  background-image: none !important;
+}
+
+body.page-lager.lager-has-layout.auktionshaus-preview-page #lager-chrome-below {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 8px 0 !important;
+}
+
+body.auktionshaus-preview-page .ah-page.ah-classic-theme {
+  --ah-bg: #312114;
+  --ah-panel: linear-gradient(180deg, rgba(42, 28, 16, 0.94) 0%, rgba(26, 16, 8, 0.98) 100%);
+  --ah-moon: #e8dcc4;
+  --ah-bright: #f0d9a0;
+  --ah-cyan: #e8dcc4;
+  --ah-warm: #ffcc00;
+  --ah-text: #e8dcc4;
+  --ah-muted: #c8b090;
+  --ah-border: #6a4028;
+  --ah-radius: 0;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 6px 8px 14px !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 11px !important;
+  color: #e8dcc4 !important;
+  background: #312114 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-top {
+  border-bottom: 1px solid #5e4b35 !important;
+  margin-bottom: 10px !important;
+  padding-bottom: 10px !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-top h1 {
+  font-family: 'Times New Roman', Times, serif !important;
+  font-size: 18px !important;
+  font-weight: bold !important;
+  color: #cc2222 !important;
+  letter-spacing: 0.02em !important;
+  text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.65) !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-lead {
+  color: #c8b090 !important;
+  font-size: 11px !important;
+  max-width: none !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-warn {
+  color: #ff8888 !important;
+  font-size: 10px !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-btn {
+  border: 1px solid #6a5030 !important;
+  border-radius: 0 !important;
+  padding: 7px 12px !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.04em !important;
+  text-transform: uppercase !important;
+  background: url("/assets/classic-reference/button-normal.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #d4b888 0%, #a08058 100%) !important;
+  color: #1a1208 !important;
+  box-shadow: none !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-btn:hover {
+  filter: brightness(1.08);
+  transform: none !important;
+  color: #1a1208 !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-btn--ghost {
+  background: linear-gradient(180deg, #c8c8c8 0%, #a0a0a0 55%, #888 100%) !important;
+  border-color: #666 !important;
+  color: #111 !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-btn--active {
+  background: linear-gradient(180deg, #f0e6c8 0%, #dcc89b 55%, #c9a96a 100%) !important;
+  border-color: #8b6914 !important;
+  color: #1a1008 !important;
+  box-shadow: none !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-chip {
+  background: rgba(0, 0, 0, 0.28) !important;
+  border: 1px solid #5e4b35 !important;
+  border-radius: 0 !important;
+  color: #c8b090 !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-chip strong {
+  color: #ffcc00 !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-leads {
+  color: #c8b090 !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-leads span.chip {
+  background: rgba(0, 0, 0, 0.22) !important;
+  border: 1px solid #5e4b35 !important;
+  color: #f0d9a0 !important;
+  border-radius: 0 !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-section-title {
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 11px !important;
+  font-weight: bold !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  color: #f0d9a0 !important;
+  text-align: center;
+  background: linear-gradient(180deg, #5a2010 0%, #3a1208 100%);
+  border: 1px solid #2a1008;
+  padding: 4px 8px;
+  margin: 0 0 8px !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-grid {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 5px !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-card {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: stretch !important;
+  text-align: left !important;
+  background: linear-gradient(180deg, rgba(42, 28, 16, 0.94) 0%, rgba(26, 16, 8, 0.98) 100%) !important;
+  border: 1px solid #a08050 !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.55) !important;
+  min-height: 88px;
+  overflow: hidden;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-card--gold {
+  border-color: #c9a96a !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-card .auc-img {
+  flex: 0 0 78px;
+  width: 78px;
+  height: auto;
+  min-height: 88px;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  border: none !important;
+  border-right: 1px solid #5e4b35 !important;
+  background: rgba(0, 0, 0, 0.45) !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-card .auc-img img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-card .auc-body {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 6px 8px 5px;
+  border-right: 1px solid #5e4b35;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-card .auc-name {
+  font-family: 'Times New Roman', Times, serif !important;
+  font-size: 14px !important;
+  font-weight: bold !important;
+  color: #f0e6d4 !important;
+  text-transform: none !important;
+  margin-bottom: 2px !important;
+  text-align: left;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-card .auc-amount,
+body.auktionshaus-preview-page .ah-classic-theme .ah-card .auc-seller,
+body.auktionshaus-preview-page .ah-classic-theme .ah-card .auc-start-price,
+body.auktionshaus-preview-page .ah-classic-theme .ah-card .auc-player-tag {
+  font-size: 10px !important;
+  color: #c9b896 !important;
+  margin-bottom: 2px !important;
+  text-align: left;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-card .auc-player-tag {
+  color: #ffcc00 !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-card .auc-bid-info {
+  width: auto !important;
+  margin: 4px 0 0 !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  font-size: 10px !important;
+  color: #c8b090 !important;
+  text-align: left;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-card .auc-bidder-you {
+  color: #ffcc00 !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-card .auc-bidder-name {
+  color: #9fdf9f !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-card .auc-outbid-line {
+  margin-top: 2px !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-card .auc-outbid-name {
+  color: #e24b4b !important;
+  overflow-wrap: anywhere;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-card .auc-time {
+  margin-top: 2px !important;
+  color: #ff8888 !important;
+  font-size: 10px !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-card .auc-side {
+  flex: 0 0 168px;
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  background: rgba(0, 0, 0, 0.28);
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-card form {
+  width: 100%;
+  margin: 0;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-card .auc-input {
+  background: #c4a574 !important;
+  border: 1px solid #000 !important;
+  border-radius: 0 !important;
+  color: #1a1008 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 11px !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-card .auc-btn {
+  border: 1px solid #6a5030 !important;
+  border-radius: 0 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  background: url("/assets/classic-reference/button-normal.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #d4b888 0%, #a08058 100%) !important;
+  color: #1a1208 !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-card .auc-btn:hover {
+  filter: brightness(1.08);
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-empty {
+  color: #c8b090 !important;
+  font-style: italic;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-history {
+  background: rgba(0, 0, 0, 0.22) !important;
+  border: 1px solid #6a4028 !important;
+  border-radius: 0 !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-history-note {
+  color: #c8b090 !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-history-table th {
+  color: #f0d9a0 !important;
+  background: #3a2010 !important;
+  border-bottom: 1px solid #5e4b35 !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-history-table td {
+  color: #e8dcc4 !important;
+  border-bottom: 1px solid rgba(94, 75, 53, 0.45) !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-history-table .who {
+  color: #ffcc00 !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-history-table .what {
+  color: #f0d9a0 !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .ah-modal {
+  background: rgba(8, 4, 2, 0.78) !important;
+  backdrop-filter: none !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme-modal,
+body.auktionshaus-preview-page .ah-modal-box {
+  background: #312114 !important;
+  border: 2px solid #5a3a22 !important;
+  border-radius: 0 !important;
+  color: #e8dcc4 !important;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.75), inset 0 0 0 1px #2a180c !important;
+}
+
+body.auktionshaus-preview-page .ah-modal-box h2 {
+  font-family: 'Times New Roman', Times, serif !important;
+  color: #cc2222 !important;
+}
+
+body.auktionshaus-preview-page .ah-modal-box p,
+body.auktionshaus-preview-page .ah-modal-box label {
+  color: #c8b090 !important;
+}
+
+body.auktionshaus-preview-page .ah-modal-box select,
+body.auktionshaus-preview-page .ah-modal-box input[type="number"] {
+  background: #c4a574 !important;
+  border: 1px solid #000 !important;
+  border-radius: 0 !important;
+  color: #1a1008 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .msg {
+  border-radius: 0 !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .msg.success {
+  background: rgba(40, 90, 40, 0.28) !important;
+  border: 1px solid #3d6a3d !important;
+  color: #9fdf9f !important;
+}
+
+body.auktionshaus-preview-page .ah-classic-theme .msg.error {
+  background: rgba(90, 30, 20, 0.28) !important;
+  border: 1px solid #8a4030 !important;
+  color: #ffb8b8 !important;
+}
+
+@media (max-width: 720px) {
+  body.auktionshaus-preview-page .ah-classic-theme .ah-card {
+    flex-wrap: wrap !important;
+  }
+
+  body.auktionshaus-preview-page .ah-classic-theme .ah-card .auc-body {
+    border-right: none;
+    flex: 1 1 calc(100% - 78px);
+  }
+
+  body.auktionshaus-preview-page .ah-classic-theme .ah-card .auc-side {
+    flex: 1 1 100%;
+    border-top: 1px solid #5e4b35;
+  }
+}

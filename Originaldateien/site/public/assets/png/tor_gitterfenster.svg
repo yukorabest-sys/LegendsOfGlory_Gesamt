@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 288" width="256" height="288">
+  <title>Tor Gitterfenster (Rundbogen)</title>
+  <defs>
+    <!-- Arch outer path: straight sides + semicircle top -->
+    <path id="archOuter" d="M 48,268 L 48,128 A 80,80 0 0 1 208,128 L 208,268 Z"/>
+    <path id="archInner" d="M 68,252 L 68,128 A 60,60 0 0 1 188,128 L 188,252 Z"/>
+    <clipPath id="archClip">
+      <use href="#archInner"/>
+    </clipPath>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c8b89a"/>
+      <stop offset="45%" stop-color="#9a8a70"/>
+      <stop offset="100%" stop-color="#5a4e3c"/>
+    </linearGradient>
+    <linearGradient id="stoneSide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6a5a48"/>
+      <stop offset="50%" stop-color="#b0a088"/>
+      <stop offset="100%" stop-color="#4a3e30"/>
+    </linearGradient>
+    <linearGradient id="ironV" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1a1612"/>
+      <stop offset="40%" stop-color="#5a5248"/>
+      <stop offset="100%" stop-color="#12100c"/>
+    </linearGradient>
+    <linearGradient id="ironH" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6a6054"/>
+      <stop offset="50%" stop-color="#2e2820"/>
+      <stop offset="100%" stop-color="#0e0c0a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft contact shadow on ground -->
+  <ellipse cx="128" cy="274" rx="92" ry="10" fill="#000" opacity="0.35"/>
+
+  <!-- Stone arch frame (outer - inner = rim) -->
+  <use href="#archOuter" fill="url(#stone)" stroke="#3a3228" stroke-width="2"/>
+  <!-- Carve inner hole -->
+  <use href="#archInner" fill="#0a0806"/>
+
+  <!-- Voussoir / brick segments on arch crown -->
+  <g fill="none" stroke="#4a4034" stroke-width="1.4" opacity="0.85">
+    <!-- radial joints on semicircle -->
+    <path d="M128,48 L128,68"/>
+    <path d="M78,70 L88,88"/>
+    <path d="M178,70 L168,88"/>
+    <path d="M58,100 L76,110"/>
+    <path d="M198,100 L180,110"/>
+    <path d="M48,140 L68,140"/>
+    <path d="M208,140 L188,140"/>
+  </g>
+  <!-- Side stone courses -->
+  <g stroke="#5a4e40" stroke-width="1.2" opacity="0.7">
+    <line x1="48" y1="160" x2="68" y2="160"/>
+    <line x1="48" y1="190" x2="68" y2="190"/>
+    <line x1="48" y1="220" x2="68" y2="220"/>
+    <line x1="48" y1="250" x2="68" y2="250"/>
+    <line x1="188" y1="160" x2="208" y2="160"/>
+    <line x1="188" y1="190" x2="208" y2="190"/>
+    <line x1="188" y1="220" x2="208" y2="220"/>
+    <line x1="188" y1="250" x2="208" y2="250"/>
+  </g>
+  <!-- Frame edge highlight -->
+  <use href="#archInner" fill="none" stroke="#d4c4a8" stroke-width="2" opacity="0.45"/>
+  <use href="#archOuter" fill="none" stroke="#2a2218" stroke-width="2.5" opacity="0.8"/>
+
+  <!-- Dark recess + lattice -->
+  <g clip-path="url(#archClip)">
+    <rect x="60" y="48" width="136" height="210" fill="#080604"/>
+    <!-- Vertical bars -->
+    <rect x="82" y="50" width="7" height="210" rx="1.5" fill="url(#ironV)"/>
+    <rect x="104" y="50" width="8" height="210" rx="1.5" fill="url(#ironV)"/>
+    <rect x="124" y="50" width="8" height="210" rx="1.5" fill="url(#ironV)"/>
+    <rect x="144" y="50" width="8" height="210" rx="1.5" fill="url(#ironV)"/>
+    <rect x="166" y="50" width="7" height="210" rx="1.5" fill="url(#ironV)"/>
+    <!-- Horizontal bars -->
+    <rect x="60" y="92" width="136" height="6" rx="1" fill="url(#ironH)"/>
+    <rect x="60" y="124" width="136" height="6" rx="1" fill="url(#ironH)"/>
+    <rect x="60" y="156" width="136" height="6" rx="1" fill="url(#ironH)"/>
+    <rect x="60" y="188" width="136" height="6" rx="1" fill="url(#ironH)"/>
+    <rect x="60" y="220" width="136" height="6" rx="1" fill="url(#ironH)"/>
+    <!-- Rivets -->
+    <g fill="#7a7060">
+      <circle cx="107.5" cy="127" r="2.4"/><circle cx="128" cy="127" r="2.4"/><circle cx="148" cy="127" r="2.4"/>
+      <circle cx="107.5" cy="159" r="2.4"/><circle cx="128" cy="159" r="2.4"/><circle cx="148" cy="159" r="2.4"/>
+      <circle cx="107.5" cy="191" r="2.4"/><circle cx="128" cy="191" r="2.4"/><circle cx="148" cy="191" r="2.4"/>
+    </g>
+  </g>
+
+  <!-- Bottom sill stone -->
+  <rect x="44" y="262" width="168" height="14" rx="2" fill="url(#stoneSide)" stroke="#3a3228" stroke-width="1.5"/>
+  <line x1="86" y1="262" x2="86" y2="276" stroke="#5a4e40" stroke-width="1" opacity="0.6"/>
+  <line x1="128" y1="262" x2="128" y2="276" stroke="#5a4e40" stroke-width="1" opacity="0.6"/>
+  <line x1="170" y1="262" x2="170" y2="276" stroke="#5a4e40" stroke-width="1" opacity="0.6"/>
+</svg>

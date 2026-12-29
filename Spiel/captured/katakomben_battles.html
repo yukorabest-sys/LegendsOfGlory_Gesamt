@@ -1,0 +1,2387 @@
+<!DOCTYPE html>
+
+<html class="glory-skin-gold" data-glory-skin="gold" lang="de"><head><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>Katakomben – Legends of Glory</title>
+<script>
+(function () {
+    try {
+        document.documentElement.setAttribute('data-glory-skin', "gold");
+        document.documentElement.classList.add("glory-skin-gold");
+        if (document.body) {
+            document.body.classList.add("glory-skin-gold");
+        } else {
+            document.addEventListener('DOMContentLoaded', function () {
+                if (document.body) document.body.classList.add("glory-skin-gold");
+            });
+        }
+    } catch (e) {}
+})();
+</script>
+<link href="/assets/images/logo.webp" rel="icon" type="image/png"/>
+
+
+<link as="style" href="/captured/assets/c402b1811e9c1bae30c48d5e.css" onload="this.onload=null;this.rel='stylesheet'" rel="stylesheet"/>
+<noscript></noscript>
+<link href="/captured/assets/8dbce3908ab7bd79e6652bc6.css" rel="stylesheet"/>
+<link href="/captured/assets/7af308d7e86572949797ed9e.css" rel="stylesheet"/>
+<link href="/captured/assets/1afbb67a3aa48eee7f49a500.css" rel="stylesheet"/>
+<link href="/captured/assets/0b7aa073a0220cc5cbf0feac.css" rel="stylesheet"/>
+<link href="/captured/assets/ebe097d39e141edaf38233d7.css" rel="stylesheet"/>
+<script defer="" src="/captured/assets/6606255843edc834f3da5fd9.js"></script>
+<link href="/captured/assets/0423ae0467daa95f333f69c3.css" rel="stylesheet"/>
+<link href="/captured/assets/6a4c4480917f57592a7f72f9.css" rel="stylesheet"/>
+<style>
+                :root {--lager-bg-inset-top: 0vh;--lager-bg-inset-right: 0vw;--lager-bg-inset-bottom: 0vh;--lager-bg-inset-left: 0vw;--lager-bg-x: 0px;--lager-bg-y: 0px;--lager-bg-scale-w: 1;--lager-bg-scale-h: 1;--lager-content-x: 0px;--lager-content-y: 0px;--lager-content-scale: 1;--lager-bg-z: 0;--lager-content-z: 4;--lager-right-col-x: 0px;--lager-right-col-y: 0px;--lager-right-col-scale: 1;--lager-top-header-x: 0px;--lager-top-header-y: 0px;--lager-top-header-scale: 1;}        body.page-lager .lager-bg-lager-image {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+            z-index: var(--lager-bg-z, 9999);
+            background-image: url('/public/assets/images/bg_lager2.webp');
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-size: 100% 100%;
+            transform: translate(var(--lager-bg-x, 0px), var(--lager-bg-y, 0px)) scale(var(--lager-bg-scale-w, 1), var(--lager-bg-scale-h, 1));
+            transform-origin: center center;
+        }
+        body.page-lager .lager-content-stage {
+            position: relative;
+            z-index: var(--lager-content-z, 2);
+            box-sizing: border-box;
+            min-height: 100vh;
+            padding-top: var(--lager-bg-inset-top, 0);
+            padding-right: var(--lager-bg-inset-right, 0);
+            padding-bottom: var(--lager-bg-inset-bottom, 0);
+            padding-left: var(--lager-bg-inset-left, 0);
+        }
+        body.page-lager .lager-content-stage > .lager-redesign-root,
+        body.page-lager .lager-content-stage > #game-wrapper.lager-redesign-root {
+            transform: translate(var(--lager-content-x, 0px), var(--lager-content-y, 0px)) scale(var(--lager-content-scale, 1));
+            transform-origin: top center;
+        }
+        body.page-lager #right-col {
+            transform: translate(var(--lager-right-col-x, 0px), var(--lager-right-col-y, 0px)) scale(var(--lager-right-col-scale, 1));
+            transform-origin: top left;
+        }
+        body.page-lager #top-header {
+            transform: translate(var(--lager-top-header-x, 0px), var(--lager-top-header-y, 0px)) scale(var(--lager-top-header-scale, 1));
+            transform-origin: top left;
+        }
+        #lager-right-col-front,
+        #lager-top-header-front {
+            position: fixed;
+            pointer-events: none;
+        }
+        #lager-right-col-front {
+            z-index: 10001;
+        }
+        #lager-top-header-front {
+            z-index: 10002;
+        }
+        #lager-right-col-front #right-col,
+        #lager-top-header-front #top-header {
+            pointer-events: auto;
+        }
+        #lager-right-col-spacer,
+        #lager-top-header-spacer {
+            visibility: hidden;
+            pointer-events: none;
+            flex-shrink: 0;
+        }
+                /* Roter Vorhang + Holzrahmen — Pfade relativ zu /public/ */
+        body.page-lager {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            font-family: 'Cinzel', serif;
+            font-size: 11px;
+            color: #e8d5a0;
+            --lager-frame-bg-image: url('/public/lager_redesign/assets/bg_jail.webp');
+            background-color: #0b0202;
+            background-image:
+                radial-gradient(circle at 50% 30%, rgba(139, 10, 10, 0.4) 0%, rgba(0, 0, 0, 0.8) 85%),
+                linear-gradient(to right,
+                    #000000 0%, #150202 4%, #350404 12%, #550707 20%,
+                    #350404 28%, #150202 36%, #000000 40%, #150202 44%,
+                    #350404 52%, #550707 60%, #350404 68%, #150202 76%, #000000 80%);
+            background-size: 320px 100%;
+            background-attachment: fixed;
+            overflow-x: hidden;
+        }
+        body.page-lager #main-frame {
+            background-color: #1c0f08;
+            background-image:
+                linear-gradient(180deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.15) 40%, rgba(0,0,0,0.6) 100%),
+                var(--lager-frame-bg-image);
+            background-size: cover;
+            background-position: center, -677px 6px;
+            border: 6px solid #2b1509;
+            border-image: linear-gradient(135deg, #4d260f 0%, #2b1509 100%) 6;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.9), inset 0 0 20px rgba(0,0,0,0.9);
+        }
+        body.page-lager #main-frame::before {
+            content: '';
+            position: absolute;
+            inset: -2px;
+            border: 2px solid #7a5e1a;
+            pointer-events: none;
+        }
+        /* Ganzes Lager-Bild skaliert mit dem Fenster, Layout bleibt. Handy/Tablet und Desktop-Client aus. */
+        html.lager-ui-fit {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+        html.lager-ui-fit body.page-lager {
+            width: var(--lager-ui-ref-w, 100%);
+            height: var(--lager-ui-ref-h, 100%);
+            min-height: 0 !important;
+            margin: 0;
+            overflow: hidden !important;
+            transform-origin: 0 0;
+            transform: scale(var(--lager-ui-sx, 1), var(--lager-ui-sy, 1));
+        }
+        .lager-msg-modal {
+            position: fixed;
+            inset: 0;
+            z-index: 10050;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            background: rgba(8, 4, 2, 0.72);
+        }
+        body.lager-msg-modal-open .lager-msg-modal { display: flex; }
+        body.lager-msg-modal-open { overflow: hidden; }
+        .lager-msg-modal-box {
+            width: min(96vw, 1020px);
+            height: min(88vh, 720px);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            background: #312114;
+            border: 2px solid #5a3a22;
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.75), inset 0 0 0 1px #2a180c;
+        }
+        .lager-msg-modal-head {
+            flex: 0 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 6px 10px;
+            background: url('assets/classic-reference/panel-header.webp') center / 100% 100% no-repeat,
+                linear-gradient(180deg, #7a3a20 0%, #4a2010 100%);
+            border-bottom: 1px solid #8a5030;
+            color: #f0e0c0;
+            font-family: 'Cinzel', serif;
+            font-size: 12px;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+        .lager-msg-modal-close {
+            cursor: pointer;
+            padding: 3px 10px;
+            font-family: Verdana, Geneva, sans-serif;
+            font-size: 11px;
+            font-weight: 700;
+            color: #1a1208;
+            background: url('assets/classic-reference/button-normal.webp') center / 100% 100% no-repeat,
+                linear-gradient(180deg, #d8bc88 0%, #a07a48 100%);
+            border: 1px solid #6a5030;
+        }
+        .lager-msg-modal-close:hover {
+            background: url('assets/classic-reference/button-hover.webp') center / 100% 100% no-repeat,
+                linear-gradient(180deg, #ead4a8 0%, #c4a070 100%);
+        }
+        .lager-msg-modal-frame {
+            flex: 1 1 auto;
+            min-height: 0;
+            width: 100%;
+            border: 0;
+            background: #312114;
+        }
+        body.page-lager .lager-redesign-root,
+        body.page-lager #game-wrapper {
+            max-width: 1040px;
+            margin: 0 auto;
+            padding: 10px;
+            position: relative;
+            z-index: 1;
+        }
+    </style>
+<link href="/captured/assets/b5a9b29c26b9e94eb01d9f2a.css" rel="stylesheet"/>
+<link href="/captured/assets/e398dfde44d66471cc2919a9.css" rel="stylesheet"/>
+<link href="/captured/assets/b92842edf42a460571b1e7ad.css" rel="stylesheet"/>
+<style id="lager-ui-dialog-css">.lager-ui-dialog-overlay{position:fixed;inset:0;z-index:10100;display:none;align-items:center;justify-content:center;background:rgba(8,4,2,.72);padding:16px;box-sizing:border-box;}.lager-ui-dialog-overlay.is-open{display:flex;}.lager-ui-dialog-box{width:min(92vw,420px);background:#312114;border:2px solid #5a3a22;box-shadow:0 12px 40px rgba(0,0,0,.75),inset 0 0 0 1px #2a180c;color:#f0e4c8;font-family:Verdana,Geneva,sans-serif;}.lager-ui-dialog-head{padding:6px 10px;background:url("assets/classic-reference/panel-header.webp") center/100% 100% no-repeat,linear-gradient(180deg,#7a3a20 0%,#4a2010 100%);border-bottom:1px solid #8a5030;color:#f0e0c0;font-family:Cinzel,serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase;}.lager-ui-dialog-body{padding:14px 12px;font-size:12px;line-height:1.45;white-space:pre-wrap;word-wrap:break-word;}.lager-ui-dialog-input{display:block;width:100%;box-sizing:border-box;margin-top:10px;padding:6px 8px;background:#1a1008;border:1px solid #6a5030;color:#f0e4c8;font-family:Verdana,Geneva,sans-serif;font-size:12px;}.lager-ui-dialog-actions{display:flex;justify-content:flex-end;gap:8px;padding:0 12px 12px;}.lager-ui-dialog-btn{cursor:pointer;padding:5px 14px;font-family:Verdana,Geneva,sans-serif;font-size:11px;font-weight:700;text-transform:uppercase;color:#1a1208;background:url("assets/classic-reference/button-normal.webp") center/100% 100% no-repeat,linear-gradient(180deg,#d8bc88 0%,#a07a48 100%);border:1px solid #6a5030;}.lager-ui-dialog-btn:hover{background:url("assets/classic-reference/button-hover.webp") center/100% 100% no-repeat,linear-gradient(180deg,#ead4a8 0%,#c4a070 100%);}</style></head>
+<body class="page-lager katakomben-preview-page glory-skin-gold christmas-event lager-has-layout log-page-katakomben">
+<div aria-hidden="true" class="xmas-lager">
+<div class="xmas-snow"></div>
+<div class="xmas-frost"></div>
+<span class="xmas-bulb" style="left:4%;top:6%;width:10px;height:10px;--bulb:#e23b3b;animation-delay:-0.00s;animation-duration:1.15s"></span><span class="xmas-bulb" style="left:15%;top:3%;width:8px;height:8px;--bulb:#2fce62;animation-delay:-0.47s;animation-duration:1.38s"></span><span class="xmas-bulb" style="left:28%;top:11%;width:12px;height:12px;--bulb:#f0c14a;animation-delay:-0.94s;animation-duration:1.61s"></span><span class="xmas-bulb" style="left:41%;top:5%;width:9px;height:9px;--bulb:#3d92f0;animation-delay:-1.41s;animation-duration:1.84s"></span><span class="xmas-bulb" style="left:57%;top:8%;width:11px;height:11px;--bulb:#e23b3b;animation-delay:-1.88s;animation-duration:1.17s"></span><span class="xmas-bulb" style="left:69%;top:2%;width:8px;height:8px;--bulb:#2fce62;animation-delay:-2.35s;animation-duration:1.40s"></span><span class="xmas-bulb" style="left:83%;top:10%;width:13px;height:13px;--bulb:#f0c14a;animation-delay:-0.42s;animation-duration:1.63s"></span><span class="xmas-bulb" style="left:95%;top:5%;width:9px;height:9px;--bulb:#3d92f0;animation-delay:-0.89s;animation-duration:1.86s"></span><span class="xmas-bulb" style="left:2%;top:24%;width:11px;height:11px;--bulb:#e23b3b;animation-delay:-1.36s;animation-duration:1.19s"></span><span class="xmas-bulb" style="left:7%;top:41%;width:8px;height:8px;--bulb:#2fce62;animation-delay:-1.83s;animation-duration:1.42s"></span><span class="xmas-bulb" style="left:3%;top:63%;width:12px;height:12px;--bulb:#f0c14a;animation-delay:-2.30s;animation-duration:1.65s"></span><span class="xmas-bulb" style="left:9%;top:81%;width:9px;height:9px;--bulb:#3d92f0;animation-delay:-0.37s;animation-duration:1.88s"></span><span class="xmas-bulb" style="left:1%;top:93%;width:10px;height:10px;--bulb:#e23b3b;animation-delay:-0.84s;animation-duration:1.21s"></span><span class="xmas-bulb" style="left:98%;top:19%;width:9px;height:9px;--bulb:#2fce62;animation-delay:-1.31s;animation-duration:1.44s"></span><span class="xmas-bulb" style="left:93%;top:37%;width:12px;height:12px;--bulb:#f0c14a;animation-delay:-1.78s;animation-duration:1.67s"></span><span class="xmas-bulb" style="left:97%;top:56%;width:8px;height:8px;--bulb:#3d92f0;animation-delay:-2.25s;animation-duration:1.90s"></span><span class="xmas-bulb" style="left:91%;top:74%;width:11px;height:11px;--bulb:#e23b3b;animation-delay:-0.32s;animation-duration:1.23s"></span><span class="xmas-bulb" style="left:96%;top:91%;width:10px;height:10px;--bulb:#2fce62;animation-delay:-0.79s;animation-duration:1.46s"></span><span class="xmas-bulb" style="left:18%;top:27%;width:8px;height:8px;--bulb:#f0c14a;animation-delay:-1.26s;animation-duration:1.69s"></span><span class="xmas-bulb" style="left:34%;top:19%;width:11px;height:11px;--bulb:#3d92f0;animation-delay:-1.73s;animation-duration:1.92s"></span><span class="xmas-bulb" style="left:49%;top:14%;width:9px;height:9px;--bulb:#e23b3b;animation-delay:-2.20s;animation-duration:1.25s"></span><span class="xmas-bulb" style="left:64%;top:23%;width:12px;height:12px;--bulb:#2fce62;animation-delay:-0.27s;animation-duration:1.48s"></span><span class="xmas-bulb" style="left:76%;top:16%;width:8px;height:8px;--bulb:#f0c14a;animation-delay:-0.74s;animation-duration:1.71s"></span><span class="xmas-bulb" style="left:22%;top:48%;width:10px;height:10px;--bulb:#3d92f0;animation-delay:-1.21s;animation-duration:1.94s"></span><span class="xmas-bulb" style="left:38%;top:61%;width:8px;height:8px;--bulb:#e23b3b;animation-delay:-1.68s;animation-duration:1.27s"></span><span class="xmas-bulb" style="left:54%;top:44%;width:11px;height:11px;--bulb:#2fce62;animation-delay:-2.15s;animation-duration:1.50s"></span><span class="xmas-bulb" style="left:71%;top:52%;width:9px;height:9px;--bulb:#f0c14a;animation-delay:-0.22s;animation-duration:1.73s"></span><span class="xmas-bulb" style="left:84%;top:46%;width:12px;height:12px;--bulb:#3d92f0;animation-delay:-0.69s;animation-duration:1.96s"></span><span class="xmas-bulb" style="left:16%;top:72%;width:9px;height:9px;--bulb:#e23b3b;animation-delay:-1.16s;animation-duration:1.29s"></span><span class="xmas-bulb" style="left:31%;top:86%;width:11px;height:11px;--bulb:#2fce62;animation-delay:-1.63s;animation-duration:1.52s"></span><span class="xmas-bulb" style="left:47%;top:93%;width:8px;height:8px;--bulb:#f0c14a;animation-delay:-2.10s;animation-duration:1.75s"></span><span class="xmas-bulb" style="left:62%;top:78%;width:12px;height:12px;--bulb:#3d92f0;animation-delay:-0.17s;animation-duration:1.98s"></span><span class="xmas-bulb" style="left:78%;top:88%;width:9px;height:9px;--bulb:#e23b3b;animation-delay:-0.64s;animation-duration:1.31s"></span><span class="xmas-bulb" style="left:88%;top:67%;width:10px;height:10px;--bulb:#2fce62;animation-delay:-1.11s;animation-duration:1.54s"></span> <span class="xmas-flake" style="left:4%;animation-delay:-0.00s;animation-duration:9s;font-size:11px">❄</span>
+<span class="xmas-flake" style="left:11%;animation-delay:-0.65s;animation-duration:10s;font-size:14px">❄</span>
+<span class="xmas-flake" style="left:18%;animation-delay:-1.30s;animation-duration:11s;font-size:17px">❄</span>
+<span class="xmas-flake" style="left:25%;animation-delay:-1.95s;animation-duration:12s;font-size:20px">❄</span>
+<span class="xmas-flake" style="left:32%;animation-delay:-2.60s;animation-duration:13s;font-size:11px">❄</span>
+<span class="xmas-flake" style="left:39%;animation-delay:-3.25s;animation-duration:14s;font-size:14px">❄</span>
+<span class="xmas-flake" style="left:46%;animation-delay:-3.90s;animation-duration:9s;font-size:17px">❄</span>
+<span class="xmas-flake" style="left:53%;animation-delay:-4.55s;animation-duration:10s;font-size:20px">❄</span>
+<span class="xmas-flake" style="left:60%;animation-delay:-5.20s;animation-duration:11s;font-size:11px">❄</span>
+<span class="xmas-flake" style="left:67%;animation-delay:-5.85s;animation-duration:12s;font-size:14px">❄</span>
+<span class="xmas-flake" style="left:74%;animation-delay:-6.50s;animation-duration:13s;font-size:17px">❄</span>
+<span class="xmas-flake" style="left:81%;animation-delay:-7.15s;animation-duration:14s;font-size:20px">❄</span>
+<span class="xmas-flake" style="left:88%;animation-delay:-7.80s;animation-duration:9s;font-size:11px">❄</span>
+<span class="xmas-flake" style="left:95%;animation-delay:-8.45s;animation-duration:10s;font-size:14px">❄</span>
+<span class="xmas-flake" style="left:2%;animation-delay:-0.10s;animation-duration:11s;font-size:17px">❄</span>
+<span class="xmas-flake" style="left:9%;animation-delay:-0.75s;animation-duration:12s;font-size:20px">❄</span>
+</div>
+<audio id="lager-bgm-audio" loop="" muted="" playsinline="" preload="none" src="assets/audio/xmas.mp3?v=1795599196"></audio>
+<button aria-pressed="true" class="xmas-music-btn" id="xmas-music-btn" type="button">Musik an</button>
+<script>
+(function () {
+    var audio = document.getElementById('lager-bgm-audio');
+    var btn = document.getElementById('xmas-music-btn');
+    if (!audio || !btn) return;
+    audio.volume = 0.28;
+    function muted() {
+        try { return localStorage.getItem('lager_bgm_muted') === '1'; } catch (e) { return false; }
+    }
+    function sync() {
+        var off = muted();
+        btn.textContent = off ? 'Musik an' : 'Musik aus';
+        btn.setAttribute('aria-pressed', off ? 'true' : 'false');
+    }
+    function tryPlay() {
+        if (muted()) return;
+        var p = audio.play();
+        if (p && p.catch) p.catch(function () {});
+    }
+    sync();
+    tryPlay();
+    function unlock() {
+        document.removeEventListener('pointerdown', unlock, true);
+        tryPlay();
+    }
+    document.addEventListener('pointerdown', unlock, true);
+    btn.addEventListener('click', function () {
+        if (muted()) {
+            try { localStorage.removeItem('lager_bgm_muted'); } catch (e) {}
+            tryPlay();
+        } else {
+            try { localStorage.setItem('lager_bgm_muted', '1'); } catch (e) {}
+            try { audio.pause(); } catch (e) {}
+        }
+        sync();
+    });
+})();
+</script>
+<div aria-hidden="true" class="lager-bg-lager-image"></div>
+<div aria-hidden="false" id="lager-top-header-front"></div>
+<div aria-hidden="false" id="lager-right-col-front"></div>
+<div class="lager-content-stage">
+<!-- legends-katakomben-perf:1 -->
+<style>
+    /* Katakomben — Basis (Frame + Klassik in katakomben_classic.css) */
+    @keyframes kata-merc-busy-blink {
+        0%, 100% { color: #ff2a2a; text-shadow: 0 0 6px rgba(255, 40, 40, 0.95); opacity: 1; }
+        50% { color: #8b1212; text-shadow: none; opacity: 0.35; }
+    }
+    .kata-merc-busy-thumb {
+        position: relative;
+        display: inline-block;
+        cursor: not-allowed;
+    }
+    .kata-merc-busy-icon {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+        animation: kata-merc-busy-blink 1s ease-in-out infinite;
+        pointer-events: none;
+    }
+
+    .modal-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.65);
+        z-index: 9999;
+        display: none;
+        justify-content: center;
+        align-items: center;
+    }
+    .modal-box {
+        width: min(96vw, 450px);
+        padding: 18px 20px;
+        text-align: center;
+    }
+    .modal-title {
+        font-size: 1rem;
+        font-weight: bold;
+        padding-bottom: 10px;
+        margin-bottom: 12px;
+        text-transform: uppercase;
+    }
+    .modal-content { text-align: left; line-height: 1.55; }
+    .modal-close-btn {
+        margin-top: 14px;
+        padding: 8px 16px;
+        cursor: pointer;
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+    #clan-rejoin-lock-modal .modal-content { text-align: center; }
+    body.katakomben-preview-page.glory-skin-gold #clan-rejoin-lock-modal .modal-box,
+    html.glory-skin-gold body.katakomben-preview-page #clan-rejoin-lock-modal .modal-box,
+    body.nachtlager-site.glory-skin-gold #clan-rejoin-lock-modal .modal-box {
+        background: linear-gradient(180deg, #e8d5a8 0%, #c9a96a 100%) !important;
+        border: 2px solid #3d2814 !important;
+        color: #2a1a0a !important;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5) !important;
+        border-radius: 0 !important;
+    }
+    body.katakomben-preview-page.glory-skin-gold #clan-rejoin-lock-modal .modal-title,
+    html.glory-skin-gold body.katakomben-preview-page #clan-rejoin-lock-modal .modal-title,
+    body.nachtlager-site.glory-skin-gold #clan-rejoin-lock-modal .modal-title {
+        color: #8b0000 !important;
+        border-bottom: 1px solid #5e4b35 !important;
+        font-family: 'Times New Roman', Times, serif !important;
+    }
+    body.katakomben-preview-page.glory-skin-gold #clan-rejoin-lock-modal .modal-content,
+    html.glory-skin-gold body.katakomben-preview-page #clan-rejoin-lock-modal .modal-content,
+    body.nachtlager-site.glory-skin-gold #clan-rejoin-lock-modal .modal-content {
+        color: #2a1a0a !important;
+    }
+    body.katakomben-preview-page.glory-skin-gold #clan-rejoin-lock-modal .modal-close-btn,
+    html.glory-skin-gold body.katakomben-preview-page #clan-rejoin-lock-modal .modal-close-btn,
+    body.nachtlager-site.glory-skin-gold #clan-rejoin-lock-modal .modal-close-btn {
+        background: linear-gradient(180deg, #f0e2c0 0%, #c9a96a 100%) !important;
+        border: 1px solid #3d2814 !important;
+        color: #2a1a0a !important;
+    }
+    html.glory-skin-dark body.katakomben-preview-page #clan-rejoin-lock-modal .modal-box,
+    body.nachtlager-site.glory-skin-dark #clan-rejoin-lock-modal .modal-box,
+    body.katakomben-preview-page.glory-skin-dark #clan-rejoin-lock-modal .modal-box {
+        background: linear-gradient(180deg, #1a2230 0%, #121820 55%, #0c1018 100%) !important;
+        border: 2px solid #6a7a90 !important;
+        color: #d8dee8 !important;
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.85), inset 0 0 0 1px #0a1018 !important;
+        border-radius: 0 !important;
+    }
+    html.glory-skin-dark body.katakomben-preview-page #clan-rejoin-lock-modal .modal-title,
+    body.nachtlager-site.glory-skin-dark #clan-rejoin-lock-modal .modal-title,
+    body.katakomben-preview-page.glory-skin-dark #clan-rejoin-lock-modal .modal-title {
+        color: #e8eef6 !important;
+        border-bottom: 1px solid #3a4860 !important;
+    }
+    html.glory-skin-dark body.katakomben-preview-page #clan-rejoin-lock-modal .modal-content,
+    body.nachtlager-site.glory-skin-dark #clan-rejoin-lock-modal .modal-content,
+    body.katakomben-preview-page.glory-skin-dark #clan-rejoin-lock-modal .modal-content {
+        color: #d8dee8 !important;
+    }
+    html.glory-skin-dark body.katakomben-preview-page #clan-rejoin-lock-modal .modal-close-btn,
+    body.nachtlager-site.glory-skin-dark #clan-rejoin-lock-modal .modal-close-btn,
+    body.katakomben-preview-page.glory-skin-dark #clan-rejoin-lock-modal .modal-close-btn {
+        background: linear-gradient(180deg, #4a5568 0%, #2a3040 100%) !important;
+        border: 1px solid #1a2230 !important;
+        color: #f0f4fa !important;
+    }
+    .modal-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 8px;
+        border-bottom: 1px solid rgba(94, 75, 53, 0.35);
+        padding-bottom: 5px;
+        margin-bottom: 7px;
+        font-size: 11px;
+    }
+    .member-table { width: 100%; border-collapse: collapse; font-size: 11px; }
+    .member-table th { text-align: left; border-bottom: 1px solid #5e4b35; padding: 5px 4px; font-weight: bold; }
+    .member-table td { padding: 5px 4px; border-bottom: 1px solid rgba(94, 75, 53, 0.2); vertical-align: middle; }
+    .kick-btn { background: #8b3030; border: 1px solid #5e2020; color: #fff; font-size: 10px; cursor: pointer; padding: 3px 7px; }
+    .accept-btn { background: #2d6b3a; border: 1px solid #1a4a22; color: #fff; font-size: 10px; padding: 3px 7px; margin-right: 5px; cursor: pointer; }
+    .reject-btn { background: #8b3030; border: 1px solid #5e2020; color: #fff; font-size: 10px; padding: 3px 7px; cursor: pointer; }
+
+    .modal-box.intro-box { width: min(96vw, 600px) !important; }
+    #intro-modal .intro-text { text-align: left; padding: 6px 2px; font-size: 12px; line-height: 1.55; }
+    #intro-modal .intro-text ul { margin-left: 18px; margin-top: 8px; }
+    #intro-modal .intro-text li { margin-bottom: 5px; }
+    .modal-btn-group { display: flex; flex-direction: column; align-items: center; margin-top: 14px; gap: 8px; }
+    .modal-btn {
+        padding: 8px 16px;
+        cursor: pointer;
+        font-weight: bold;
+        text-transform: uppercase;
+        min-width: 88px;
+        font-size: 10px;
+    }
+    .checkbox-container { margin-top: 10px; font-size: 11px; }
+    .kata-classic-theme .img-example {
+        text-align: center;
+        margin: 10px 0;
+        border: 1px solid #5e4b35;
+        padding: 8px;
+        background: rgba(255, 248, 220, 0.5);
+    }
+    .kata-classic-theme .img-example img { max-width: 100%; height: auto; }
+    #intro-modal .intro-img-caption { font-size: 10px; margin: 5px 0 0 0; }
+    #intro-modal .intro-footer-text { margin-top: 10px; font-size: 12px; text-align: center; }
+
+    .kata-classic-theme .clan-member-history h4 {
+        color: #c22929;
+        font-size: 11px;
+        margin: 10px 0 6px;
+        text-transform: uppercase;
+    }
+    .kata-classic-theme .clan-silver-ops {
+        margin: 0 0 8px;
+        padding-bottom: 8px;
+        border-bottom: 1px solid #5e4b35;
+        text-align: left;
+    }
+    .kata-classic-theme .clan-silver-ops h4 {
+        color: #c22929;
+        font-size: 11px;
+        margin: 8px 0 4px;
+        text-transform: uppercase;
+    }
+    .kata-classic-theme .clan-silver-ops form {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        align-items: center;
+    }
+    .kata-classic-theme .clan-silver-ops input,
+    .kata-classic-theme .clan-silver-ops select {
+        background: #dcc89b;
+        border: 1px solid #000;
+        color: #1a1008;
+        font-size: 11px;
+        padding: 3px 4px;
+    }
+    .kata-classic-theme .clan-silver-ops input { width: 90px; }
+    .kata-classic-theme .clan-silver-ops select { max-width: 140px; }
+    .kata-classic-theme .clan-silver-ops .btn-small { width: auto; }
+    .kata-classic-theme .clan-silver-ops .clan-silver-hint { color: #888; font-size: 9px; margin-top: 3px; }
+    .kata-classic-theme .clan-member-history-when { color: #888; font-size: 9px; }
+    .kata-classic-theme .clan-member-history-user { color: #c9a962; font-weight: bold; }
+    .kata-classic-theme .clan-member-history-amt { color: #dcc89b; }
+    .kata-classic-theme .clan-member-history-list {
+        overflow-y: auto;
+        font-size: 10px;
+        line-height: 1.45;
+        scrollbar-width: thin;
+    }
+    .kata-classic-theme .clan-info-wall {
+        margin-top: 10px;
+        padding-top: 8px;
+        border-top: 1px solid #5e4b35;
+        text-align: left;
+    }
+    .kata-classic-theme .clan-info-wall h4 {
+        color: #c22929;
+        font-size: 11px;
+        margin: 0 0 6px;
+        text-transform: uppercase;
+    }
+    .kata-classic-theme .clan-info-wall-list {
+        max-height: 155px;
+        overflow-y: auto;
+        font-size: 10px;
+        line-height: 1.4;
+        margin-bottom: 8px;
+    }
+    .kata-classic-theme .clan-info-wall-empty { color: #888; font-style: italic; }
+    .kata-classic-theme .clan-info-wall-row {
+        padding: 4px 0;
+        border-bottom: 1px solid rgba(94, 75, 53, 0.35);
+    }
+    .kata-classic-theme .clan-info-wall-meta {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 6px;
+    }
+    .kata-classic-theme .clan-info-wall-text {
+        color: #2a1a0a;
+        margin-top: 2px;
+        word-break: break-word;
+    }
+    .kata-classic-theme .clan-info-wall-del { display: inline; margin: 0; }
+    .kata-classic-theme .clan-info-wall-del-btn {
+        background: linear-gradient(180deg, #f0f0f0 0%, #c8c8c8 45%, #a8a8a8 100%);
+        border: 1px solid #666;
+        color: #111;
+        font-size: 8px;
+        padding: 1px 6px;
+        cursor: pointer;
+        text-transform: uppercase;
+    }
+    .kata-classic-theme .clan-info-wall-form { margin-top: 6px; }
+    .kata-classic-theme .clan-info-wall-input {
+        width: 100%;
+        box-sizing: border-box;
+        background: #c4a574;
+        border: 1px solid #2b1509;
+        color: #2b1b10;
+        font-family: Verdana, Geneva, sans-serif;
+        font-size: 11px;
+        padding: 4px 6px;
+        resize: vertical;
+        min-height: 54px;
+    }
+    .kata-classic-theme .clan-info-wall-form-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 4px;
+        gap: 8px;
+    }
+    .kata-classic-theme .clan-info-wall-count { color: #5a4a38; font-size: 9px; }
+    .kata-classic-theme .clan-info-wall-send { width: auto !important; }
+    .kata-classic-theme .clan-info-wall-apps { margin-bottom: 8px; }
+    .kata-classic-theme .clan-info-wall-app {
+        background: rgba(90, 40, 10, 0.12);
+        padding: 6px 4px;
+    }
+    .kata-classic-theme .clan-info-wall-app-actions { display: inline-flex; gap: 4px; margin: 0; }
+    .kata-classic-theme .clan-info-wall-app-btn {
+        background: linear-gradient(180deg, #f0f0f0 0%, #c8c8c8 45%, #a8a8a8 100%);
+        border: 1px solid #666;
+        color: #111;
+        font-size: 8px;
+        padding: 1px 6px;
+        cursor: pointer;
+        text-transform: uppercase;
+    }
+</style>
+<script>
+    const clanData = [{"id":55,"name":"--G\u00d6KT\u00dcRK--","tag":"-TR-","website":"","description":"To all my Turkish and foreign friends who miss the good old days, I look forward to seeing you.","owner_id":428,"created_at":"2026-06-16 10:38:36","silver":"53015.00","gold":"0.00","last_payout_at":"2026-06-18 14:42:29","last_gold_payout_at":null,"level":1,"clan_tax_percent":"7.00","clan_tax_updated_at":"2026-06-16 12:39:14","owner_name":"ALG4N","member_count":5},{"id":64,"name":"1 Loyal Brother","tag":"CK","website":"","description":"","owner_id":1411,"created_at":"2026-07-23 10:31:50","silver":"215110.00","gold":"0.00","last_payout_at":"2026-08-02 08:02:14","last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.00","clan_tax_updated_at":null,"owner_name":"L\u00f6wenrudel","member_count":4},{"id":49,"name":"666","tag":"666","website":"","description":"666","owner_id":426,"created_at":"2026-06-02 21:03:49","silver":"2241.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"1.00","clan_tax_updated_at":"2026-06-02 21:05:38","owner_name":"Xatan","member_count":1},{"id":25,"name":"ABC","tag":"ABC","website":"","description":"","owner_id":251,"created_at":"2026-03-30 20:18:57","silver":"0.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.00","clan_tax_updated_at":null,"owner_name":"Fixie2026","member_count":1},{"id":82,"name":"Agence Tout Risque","tag":"ATR","website":"","description":"Clan chill .","owner_id":1763,"created_at":"2026-11-10 13:47:37","silver":"6.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.00","clan_tax_updated_at":"2026-11-10 13:47:57","owner_name":"ANAKINE","member_count":1},{"id":86,"name":"AKINCILAR","tag":"AK","website":"","description":"","owner_id":1753,"created_at":"2026-12-05 13:23:13","silver":"0.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.00","clan_tax_updated_at":null,"owner_name":"AkInCi","member_count":1},{"id":10,"name":"ALBANIA","tag":"AL","website":"","description":"","owner_id":98,"created_at":"2026-03-09 14:43:56","silver":"892762.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"7.00","clan_tax_updated_at":"2026-03-29 22:08:09","owner_name":"tomasino","member_count":2},{"id":24,"name":"AlbanianHeadhunters","tag":"Test","website":"","description":"","owner_id":248,"created_at":"2026-03-30 20:16:34","silver":"0.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.00","clan_tax_updated_at":null,"owner_name":"TestingLookos","member_count":1},{"id":87,"name":"APEX","tag":"APX","website":"","description":"","owner_id":1891,"created_at":"2026-12-11 15:51:05","silver":"1.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.00","clan_tax_updated_at":null,"owner_name":"L\u00f6we","member_count":1},{"id":36,"name":"Arenas of Glory","tag":"AoG","website":"","description":"","owner_id":329,"created_at":"2026-04-25 21:52:31","silver":"0.00","gold":"0.00","last_payout_at":"2026-09-10 11:43:25","last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.00","clan_tax_updated_at":null,"owner_name":"Rompehuesos_69","member_count":1},{"id":57,"name":"Army Loyalty \u2122","tag":"\u2122","website":"","description":"","owner_id":541,"created_at":"2026-06-25 10:03:00","silver":"6020000.00","gold":"0.00","last_payout_at":"2026-06-30 09:44:05","last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.00","clan_tax_updated_at":null,"owner_name":null,"member_count":0},{"id":52,"name":"Bastardi dentro","tag":"BTD","website":"","description":"senza regole, un po come vi pare","owner_id":232,"created_at":"2026-06-05 15:15:21","silver":"772201.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"2.20","clan_tax_updated_at":"2026-12-06 10:49:33","owner_name":"Thoorz","member_count":3},{"id":63,"name":"Butt Lovers","tag":"butt","website":"","description":"only me","owner_id":438,"created_at":"2026-07-22 15:08:23","silver":"0.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.00","clan_tax_updated_at":null,"owner_name":"ButtyCrack","member_count":1},{"id":35,"name":"Caedite Aeos","tag":"\u0152\u00c6","website":"","description":"","owner_id":284,"created_at":"2026-04-24 21:26:54","silver":"0.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.00","clan_tax_updated_at":null,"owner_name":"denlon","member_count":1},{"id":54,"name":"Chatmod","tag":"CM","website":"","description":"","owner_id":377,"created_at":"2026-06-06 12:49:12","silver":"13.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.00","clan_tax_updated_at":null,"owner_name":"Magnus","member_count":1},{"id":41,"name":"Die Gummib\u00e4ren Bande","tag":"[DGB]","website":"","description":"German Fun Clan!\r\n\r\nKick some Asses and have Fun! \u2665","owner_id":271,"created_at":"2026-05-13 20:52:09","silver":"500000.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.00","clan_tax_updated_at":null,"owner_name":"Slappy","member_count":1},{"id":67,"name":"ESPA\u00d1A","tag":"ESP","website":"","description":"","owner_id":1571,"created_at":"2026-08-30 00:01:10","silver":"13784854.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"1.00","clan_tax_updated_at":"2026-08-30 00:47:15","owner_name":"Morlackor","member_count":2},{"id":8,"name":"Germany","tag":"GER","website":"","description":"1. Deutscher Clan.","owner_id":64,"created_at":"2026-03-05 21:41:30","silver":"635850.00","gold":"0.00","last_payout_at":"2026-06-13 15:57:27","last_gold_payout_at":null,"level":1,"clan_tax_percent":"7.00","clan_tax_updated_at":"2026-06-08 20:38:20","owner_name":"Loewe2011","member_count":3},{"id":70,"name":"GOLDEN MEDAL CLAN","tag":"GMC","website":"","description":"","owner_id":98,"created_at":"2026-09-08 21:16:03","silver":"0.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.00","clan_tax_updated_at":null,"owner_name":"tomasino","member_count":1},{"id":18,"name":"HolyPalije","tag":"HP","website":"","description":"","owner_id":187,"created_at":"2026-03-20 23:39:32","silver":"108116.00","gold":"0.00","last_payout_at":"2026-03-21 21:41:17","last_gold_payout_at":null,"level":1,"clan_tax_percent":"7.00","clan_tax_updated_at":"2026-03-25 01:19:06","owner_name":"C4","member_count":1},{"id":85,"name":"IMPERIUM","tag":"PRO","website":"","description":"French Clan And More \/\/ Active Players Only \/\/ Fight For Glory !","owner_id":246,"created_at":"2026-12-02 16:31:14","silver":"200.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":6,"clan_tax_percent":"0.00","clan_tax_updated_at":null,"owner_name":"\u4e97OHZAY\u4e97","member_count":16},{"id":13,"name":"JustRed\u00aeFlag","tag":"\u00ae\u0192","website":"","description":"Veteranen eines fr\u00fcheren Top-Clans.\r\nErfahrung schl\u00e4gt Level.\r\nJoin if you can keep up.","owner_id":82,"created_at":"2026-03-15 03:14:15","silver":"1842010189.00","gold":"0.00","last_payout_at":"2026-10-04 20:54:31","last_gold_payout_at":null,"level":15,"clan_tax_percent":"0.00","clan_tax_updated_at":"2026-12-11 12:51:33","owner_name":"CHAMPION_RF","member_count":34},{"id":48,"name":"JustRed\u00aeFlag","tag":"\u00ae\u0192\u00b2","website":"","description":"2.Clan","owner_id":185,"created_at":"2026-06-01 10:21:22","silver":"10059521.00","gold":"0.00","last_payout_at":"2026-09-19 11:31:00","last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.00","clan_tax_updated_at":"2026-09-16 20:50:33","owner_name":"PATRON","member_count":14},{"id":42,"name":"Kirche","tag":"187","website":"","description":"","owner_id":371,"created_at":"2026-05-17 21:39:15","silver":"0.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.00","clan_tax_updated_at":null,"owner_name":"NaturBehindert","member_count":1},{"id":83,"name":"KurdishEmpire","tag":"KRD","website":"","description":"Kurdish Empire","owner_id":1832,"created_at":"2026-11-11 01:12:34","silver":"393.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"7.00","clan_tax_updated_at":"2026-11-11 01:14:04","owner_name":"Xx1xX","member_count":1},{"id":43,"name":"Legio Invicta","tag":"ES\u2122","website":"","description":"Clan de habla hispana","owner_id":370,"created_at":"2026-05-24 08:52:17","silver":"500077.00","gold":"0.00","last_payout_at":"2026-05-27 10:49:21","last_gold_payout_at":null,"level":1,"clan_tax_percent":"2.00","clan_tax_updated_at":"2026-05-26 20:16:49","owner_name":"kasusedio","member_count":2},{"id":46,"name":"LOS RUDOS","tag":"RU2","website":"","description":"Este clan nace como un tributo a un amigo que siempre me ayudo en arenas of gory.","owner_id":299,"created_at":"2026-05-30 05:41:23","silver":"249649.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"7.00","clan_tax_updated_at":"2026-10-16 15:24:52","owner_name":"-SauReX-","member_count":1},{"id":61,"name":"L\u00f6wenrudel","tag":"(\u00f7)","website":"","description":"","owner_id":1461,"created_at":"2026-07-20 10:23:14","silver":"0.00","gold":"0.00","last_payout_at":"2026-08-02 08:06:52","last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.00","clan_tax_updated_at":null,"owner_name":"\u00ae\u0192_\ud835\udd75\ud835\udd94\ud835\udd8d\ud835\udd93","member_count":3},{"id":72,"name":"OldSchoolGuys","tag":"OGS","website":"","description":"Alle Willkommen, seid Nett zueinander!","owner_id":1706,"created_at":"2026-09-11 15:27:00","silver":"8700442.00","gold":"0.00","last_payout_at":"2026-09-13 09:17:50","last_gold_payout_at":null,"level":1,"clan_tax_percent":"5.00","clan_tax_updated_at":"2026-09-14 17:05:30","owner_name":"tofri1996","member_count":2},{"id":73,"name":"One Man Army","tag":"OMA","website":"https:\/\/steamcommunity.com\/profiles\/76561198142573628\/","description":"-everyone should be a  one Man Army  --- if u are to weak u will not survive \n\nGER Clan only open on request\n\nwhats the profit of beein in my Clan? -- i will not Kill u\n\n\n\nfeinde: \nAce of Spades","owner_id":1502,"created_at":"2026-09-13 22:26:55","silver":"1000000.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.00","clan_tax_updated_at":null,"owner_name":"49maxBiceps","member_count":1},{"id":79,"name":"Only for Guys","tag":"0MG","website":"","description":"","owner_id":367,"created_at":"2026-10-05 01:26:54","silver":"0.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.00","clan_tax_updated_at":null,"owner_name":"Jony","member_count":1},{"id":51,"name":"ONLY WAR","tag":"300","website":"","description":"","owner_id":209,"created_at":"2026-06-05 11:57:56","silver":"333532004.00","gold":"0.00","last_payout_at":"2026-10-04 05:22:44","last_gold_payout_at":null,"level":14,"clan_tax_percent":"0.00","clan_tax_updated_at":"2026-12-01 16:12:00","owner_name":"STELIOS","member_count":13},{"id":76,"name":"ONLY WAR 2","tag":"300","website":"","description":"","owner_id":358,"created_at":"2026-09-26 08:44:26","silver":"30000000.00","gold":"0.00","last_payout_at":"2026-10-01 22:31:16","last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.00","clan_tax_updated_at":null,"owner_name":"-VIKINGO-","member_count":9},{"id":65,"name":"PeoplePPwhentheyCme","tag":"AV","website":"","description":"","owner_id":1479,"created_at":"2026-07-26 18:31:56","silver":"5374351.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"7.00","clan_tax_updated_at":"2026-07-27 20:03:35","owner_name":"Aronius","member_count":2},{"id":62,"name":"PLAYER VS NPC","tag":"PVE","website":"","description":"ONLY PVE !!!","owner_id":369,"created_at":"2026-07-20 21:31:49","silver":"0.00","gold":"0.00","last_payout_at":"2026-08-05 18:16:54","last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.00","clan_tax_updated_at":null,"owner_name":"RipVanWinkle","member_count":1},{"id":44,"name":"Player vs. Environment","tag":"PvE","website":"","description":"","owner_id":400,"created_at":"2026-05-29 14:50:48","silver":"701087.00","gold":"0.00","last_payout_at":"2026-06-13 08:22:09","last_gold_payout_at":null,"level":1,"clan_tax_percent":"7.00","clan_tax_updated_at":"2026-05-31 09:40:47","owner_name":"YYYDonYYY","member_count":0},{"id":26,"name":"Portugal Team","tag":"PT\u2122","website":"","description":"","owner_id":249,"created_at":"2026-04-01 18:05:09","silver":"0.00","gold":"0.00","last_payout_at":"2026-04-01 18:06:45","last_gold_payout_at":null,"level":1,"clan_tax_percent":"7.00","clan_tax_updated_at":"2026-04-01 18:13:42","owner_name":"stalonePTtest","member_count":1},{"id":45,"name":"RomanianFighters","tag":"ROf","website":"","description":"Hello old friend from Gladius2, come join us for more fun!:D","owner_id":396,"created_at":"2026-05-29 19:31:55","silver":"203397.00","gold":"0.00","last_payout_at":"2026-06-24 18:56:27","last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.50","clan_tax_updated_at":"2026-06-25 13:02:27","owner_name":"Cici","member_count":3},{"id":68,"name":"Schattenfront","tag":"S-F","website":"","description":"","owner_id":1588,"created_at":"2026-08-31 07:57:44","silver":"423886.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.50","clan_tax_updated_at":"2026-08-31 10:27:46","owner_name":"GNOMPrinz89","member_count":1},{"id":71,"name":"Schwarzkopf","tag":"SK","website":"","description":"JEDER ist herzlich wilkommen","owner_id":1697,"created_at":"2026-09-09 22:28:55","silver":"0.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.00","clan_tax_updated_at":null,"owner_name":"Kars3636","member_count":1},{"id":53,"name":"WIkiclan","tag":"Wik","website":"https:\/\/legendsofglory.de","description":"Clan nur f\u00fcr Wiki Mods.","owner_id":350,"created_at":"2026-06-05 16:33:38","silver":"0.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.00","clan_tax_updated_at":null,"owner_name":"Raincoon46","member_count":1},{"id":21,"name":"\u039eFS\u039bN\u039e \u0130Z BIR\u039bK\u039bNL\u039bR","tag":"\u039e\u0130B","website":"","description":"Biz sadece oynam\u0131yoruz\u2026 iz b\u0131rak\u0131yoruz.\r\nSessiz gelir, f\u0131rt\u0131na gibi ge\u00e7eriz.\r\nKaybetsek bile hat\u0131rlan\u0131r\u0131z, kazand\u0131\u011f\u0131m\u0131zda unutulmay\u0131z.\r\n\u00c7\u00fcnk\u00fc biz s\u0131radan de\u011filiz\u2026\r\nBiz, efsanenin kendisiyiz...","owner_id":1856,"created_at":"2026-03-22 17:57:10","silver":"175346.00","gold":"0.00","last_payout_at":"2026-05-08 18:32:50","last_gold_payout_at":null,"level":1,"clan_tax_percent":"2.00","clan_tax_updated_at":"2026-11-28 01:53:37","owner_name":"Xmen","member_count":7},{"id":84,"name":"\u0f3a\u2694 Poland Hussars \u2694\u0f3b","tag":"\u0f3aPLH\u0f3b","website":"","description":"PL:\r\n                                         \u0f3a\u2694 Poland Hussars \u2694\u0f3b\r\nSzar\u017cujemy po zwyci\u0119stwo! Rekrutacja OTWARTA dla weteran\u00f3w i \u015bwie\u017cak\u00f3w. Zero spiny, dobra zabawa, wsp\u00f3lne granie i wzajemna pomoc. Wbijaj do szeregu! \u265b\r\n\r\nEN:\r\n                                            \u0f3a\u2694 Poland Hussars \u2694\u0f3b\r\nCharging for victory! Recruitment OPEN for both veterans and rookies. No stress, just good fun, team play, and helping each other out. Join the ranks! \u265b\r\n\r\nDE:\r\n                                       \u0f3a\u2694 Poland Hussars \u2694\u0f3b\r\nWir st\u00fcrmen zum Sieg! Rekrutierung OFFEN f\u00fcr Veteranen und Neulinge. Kein Stress, nur guter Spa\u00df, gemeinsames Zocken und gegenseitige Hilfe. Reih dich ein! \u265b","owner_id":323,"created_at":"2026-12-01 21:01:42","silver":"100000.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.00","clan_tax_updated_at":null,"owner_name":"Maximus Decimus Meridius","member_count":2},{"id":88,"name":"\u2605 HEROES \u2605","tag":"\u2605HR\u2605","website":"","description":"\u2605 HEROES \u2605","owner_id":1936,"created_at":"2026-12-27 20:29:20","silver":"231.00","gold":"0.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"1.00","clan_tax_updated_at":"2026-12-28 23:01:19","owner_name":"_ReZzZ_","member_count":1},{"id":80,"name":"\u5f61[S\u029c\u1d00\u1d05\u1d0f\u1d21 L\u1d07\u0262\u026a\u1d0f\u0274]\u5f61","tag":"S\u029c\u1d05\u1d21","website":"","description":"\u2694\ufe0f \ud835\udd7e\ud835\udd8d\ud835\udd86\ud835\udd89\ud835\udd94\ud835\udd9c \ud835\udd77\ud835\udd8a\ud835\udd8c\ud835\udd8e\ud835\udd94\ud835\udd93 \u2694\ufe0f\n\n\u201cWe fight in the light of the arena \u2013 but we rule in the shadows.\u201d\n\nThe arena knows many warriors, but only one legend. The Shadow Legion is the elite brotherhood of Rome's most ruthless gladiators. We strive for absolute dominance, glory, and undisputed victory.\n\n\ud83e\ude78 What awaits you:\n\ud83d\udde1\ufe0f An active, supportive & battle-tested community\n\n\ud83d\udde1\ufe0f Joint arena battles & rank progression\n\n\ud83d\udde1\ufe0f Mutual support with gear & resources\n\n\ud83c\udfdb\ufe0f What we expect from you:\n\ud83e\ude78 In-game activity & honor in the arena\n\n\ud83e\ude78 Respectful conduct within the Legion\n\n\ud83e\ude78 The drive to rise to the top together\n\nStep out of the shadows and join the Legion. Applications are open!","owner_id":141,"created_at":"2026-10-13 22:50:18","silver":"7200000.00","gold":"10.00","last_payout_at":null,"last_gold_payout_at":null,"level":1,"clan_tax_percent":"0.00","clan_tax_updated_at":null,"owner_name":"xExPloiiT","member_count":7}];
+    const membersData = {"8":[{"user_id":174,"username":"Dontcry65","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":64,"username":"Loewe2011","char_name":"Priscus","is_owner":1,"is_co_leader":0},{"user_id":447,"username":"Somalion","char_name":"Versus","is_owner":0,"is_co_leader":0}],"10":[{"user_id":124,"username":"liam","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":125,"username":"petrika","char_name":"Priscus","is_owner":0,"is_co_leader":0}],"13":[{"user_id":179,"username":"*\u015eahin*","char_name":"Valerias","is_owner":0,"is_co_leader":0},{"user_id":1387,"username":"-HeLsLoRD","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":1584,"username":"2Str0nk","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":1726,"username":"ATA","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":293,"username":"CaOs_93","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":82,"username":"CHAMPION_RF","char_name":"Priscus","is_owner":1,"is_co_leader":0},{"user_id":1754,"username":"Evrenesoglu","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":167,"username":"eXecuTe","char_name":"Magnus","is_owner":0,"is_co_leader":0},{"user_id":153,"username":"FixieHartmann","char_name":"Versus","is_owner":0,"is_co_leader":1},{"user_id":1878,"username":"Fubicek","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":424,"username":"Karanl\u0131ktansafaga","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":1860,"username":"KERREM","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":1752,"username":"King","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":133,"username":"MaciupaJMU","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":1757,"username":"MakinoFF","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":1909,"username":"Mr.White","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":1775,"username":"Muc\u00a4","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":1798,"username":"OttOman.VR6","char_name":"Magnus","is_owner":0,"is_co_leader":0},{"user_id":59,"username":"PanzerKnacker13","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":270,"username":"Pox1994","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":1863,"username":"Ragnar","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":69,"username":"Reset","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":221,"username":"RockStar","char_name":"Magnus","is_owner":0,"is_co_leader":0},{"user_id":213,"username":"Sayko#","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":430,"username":"Sp@rrowjr.","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":1759,"username":"tu\u00a4k","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":149,"username":"Warmachine","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":191,"username":"WildSau3.1","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":295,"username":"xKR","char_name":"Priscus","is_owner":0,"is_co_leader":1},{"user_id":1831,"username":"xKURDO","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":57,"username":"xLuckmasterx","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":1767,"username":"YARAXO69","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":1813,"username":"\u00a7*JANKES*\u00a7\u2122","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":157,"username":"\ud835\udd14\ud835\udd32\ud835\udd22\ud835\udd22\ud835\udd2b\ud835\udd26\ud835\udd2a\ud835\udd2d\ud835\udd22\ud835\udd2f\ud835\udd1e\ud835\udd31\ud835\udd2c\ud835\udd2f","char_name":"Versus","is_owner":0,"is_co_leader":0}],"18":[{"user_id":187,"username":"C4","char_name":"Priscus","is_owner":1,"is_co_leader":0}],"21":[{"user_id":288,"username":"AlfonzoGaming","char_name":"Priscus","is_owner":0,"is_co_leader":1},{"user_id":160,"username":"B\u00d6R\u00dc","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":239,"username":"ByMeGa58","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":62,"username":"GeNeRaL","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":261,"username":"Gwada","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":1715,"username":"Savurucu","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":1856,"username":"Xmen","char_name":"Versus","is_owner":1,"is_co_leader":0}],"24":[{"user_id":248,"username":"TestingLookos","char_name":"Magnus","is_owner":1,"is_co_leader":0}],"25":[{"user_id":251,"username":"Fixie2026","char_name":"Priscus","is_owner":1,"is_co_leader":0}],"26":[{"user_id":249,"username":"stalonePTtest","char_name":"Versus","is_owner":1,"is_co_leader":0}],"35":[{"user_id":284,"username":"denlon","char_name":"Versus","is_owner":1,"is_co_leader":0}],"36":[{"user_id":329,"username":"Rompehuesos_69","char_name":"Valerias","is_owner":1,"is_co_leader":0}],"41":[{"user_id":271,"username":"Slappy","char_name":"Versus","is_owner":1,"is_co_leader":0}],"42":[{"user_id":371,"username":"NaturBehindert","char_name":"Versus","is_owner":1,"is_co_leader":0}],"43":[{"user_id":450,"username":"Kratos\u2122","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":385,"username":"\u0f64\u1d74\u1d7b\u1d85\u1d93\u1d87\u1d7c\u0f65","char_name":"Magnus","is_owner":0,"is_co_leader":1}],"45":[{"user_id":514,"username":"Aprada","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":277,"username":"Fighter102","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":409,"username":"Hanna","char_name":"Versus","is_owner":0,"is_co_leader":0}],"46":[{"user_id":299,"username":"-SauReX-","char_name":"Priscus","is_owner":1,"is_co_leader":0}],"48":[{"user_id":1898,"username":"...","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":1817,"username":"ADIYAMAN","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":260,"username":"Boom!!!!","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":1847,"username":"canavarsiken","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":1768,"username":"GotcuHidir","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":1877,"username":"Krat0s_GOW","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":226,"username":"LaxiTheGreat","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":185,"username":"PATRON","char_name":"Priscus","is_owner":1,"is_co_leader":0},{"user_id":1882,"username":"RoBiN*HooD","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":1791,"username":"Shanks69","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":77,"username":"ShiZuPLN","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":243,"username":"Sivasl\u013158","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":1764,"username":"snaken56","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":305,"username":"Spartacus","char_name":"Priscus","is_owner":0,"is_co_leader":0}],"49":[{"user_id":426,"username":"Xatan","char_name":"Versus","is_owner":1,"is_co_leader":0}],"51":[{"user_id":395,"username":"badadu","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":218,"username":"Braagam","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":140,"username":"Cheri98","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":296,"username":"Ganstermen","char_name":"Magnus","is_owner":0,"is_co_leader":0},{"user_id":444,"username":"Jon","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":1786,"username":"kaaskop","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":180,"username":"Miguelin_1801","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":315,"username":"Nasbuel","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":302,"username":"ODISEO","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":1777,"username":"Radames","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":352,"username":"SANGREHOOT","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":209,"username":"STELIOS","char_name":"Priscus","is_owner":1,"is_co_leader":0},{"user_id":1809,"username":"xBoOm","char_name":"Versus","is_owner":0,"is_co_leader":0}],"52":[{"user_id":441,"username":"MAGGIC","char_name":"Magnus","is_owner":0,"is_co_leader":0},{"user_id":236,"username":"Priscolo","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":232,"username":"Thoorz","char_name":"Versus","is_owner":1,"is_co_leader":0}],"53":[{"user_id":350,"username":"Raincoon46","char_name":"Versus","is_owner":1,"is_co_leader":0}],"54":[{"user_id":377,"username":"Magnus","char_name":"Magnus","is_owner":1,"is_co_leader":0}],"55":[{"user_id":451,"username":"ALGAN3","char_name":"Magnus","is_owner":0,"is_co_leader":0},{"user_id":460,"username":"PoKeR","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":462,"username":"POKER38","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":472,"username":"poker4","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":478,"username":"poker88","char_name":"Unbekannt","is_owner":0,"is_co_leader":0}],"61":[{"user_id":274,"username":"yoshi","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":89,"username":"\u00a4ZO\u00a4","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":1461,"username":"\u00ae\u0192_\ud835\udd75\ud835\udd94\ud835\udd8d\ud835\udd93","char_name":"Versus","is_owner":1,"is_co_leader":0}],"62":[{"user_id":369,"username":"RipVanWinkle","char_name":"Priscus","is_owner":1,"is_co_leader":0}],"63":[{"user_id":438,"username":"ButtyCrack","char_name":"Priscus","is_owner":1,"is_co_leader":0}],"64":[{"user_id":1411,"username":"L\u00f6wenrudel","char_name":"Versus","is_owner":1,"is_co_leader":0},{"user_id":1556,"username":"Player 0001","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":1558,"username":"Player 010","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":1554,"username":"Player 101","char_name":"Versus","is_owner":0,"is_co_leader":0}],"65":[{"user_id":1479,"username":"Aronius","char_name":"Priscus","is_owner":1,"is_co_leader":0},{"user_id":1480,"username":"Sidolin","char_name":"Priscus","is_owner":0,"is_co_leader":1}],"67":[{"user_id":1571,"username":"Morlackor","char_name":"Priscus","is_owner":1,"is_co_leader":0},{"user_id":1575,"username":"SwimmerManu","char_name":"Priscus","is_owner":0,"is_co_leader":0}],"68":[{"user_id":1588,"username":"GNOMPrinz89","char_name":"Versus","is_owner":1,"is_co_leader":0}],"70":[{"user_id":98,"username":"tomasino","char_name":"Magnus","is_owner":1,"is_co_leader":0}],"71":[{"user_id":1697,"username":"Kars3636","char_name":"Priscus","is_owner":1,"is_co_leader":0}],"72":[{"user_id":1708,"username":"FiboXD","char_name":"Magnus","is_owner":0,"is_co_leader":1},{"user_id":1706,"username":"tofri1996","char_name":"Priscus","is_owner":1,"is_co_leader":0}],"73":[{"user_id":1502,"username":"49maxBiceps","char_name":"Versus","is_owner":1,"is_co_leader":0}],"76":[{"user_id":358,"username":"-VIKINGO-","char_name":"Priscus","is_owner":1,"is_co_leader":0},{"user_id":1736,"username":"CONDOR","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":658,"username":"h\u00fcnkar","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":272,"username":"IRON~MAN","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":200,"username":"Kanai","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":1741,"username":"Legeips","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":1743,"username":"Saktty","char_name":"Magnus","is_owner":0,"is_co_leader":0},{"user_id":411,"username":"TIFON","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":1771,"username":"Tomaco2","char_name":"Versus","is_owner":0,"is_co_leader":0}],"79":[{"user_id":367,"username":"Jony","char_name":"Versus","is_owner":1,"is_co_leader":0}],"80":[{"user_id":1740,"username":"alexandro10","char_name":"Magnus","is_owner":0,"is_co_leader":0},{"user_id":1760,"username":"Be_Salty","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":1742,"username":"Gurkenking","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":1739,"username":"Lasthope","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":1761,"username":"o0ExiTus0o","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":1592,"username":"TheKing19993","char_name":"Magnus","is_owner":0,"is_co_leader":0},{"user_id":141,"username":"xExPloiiT","char_name":"Priscus","is_owner":1,"is_co_leader":0}],"82":[{"user_id":1763,"username":"ANAKINE","char_name":"Versus","is_owner":1,"is_co_leader":0}],"83":[{"user_id":1832,"username":"Xx1xX","char_name":"Versus","is_owner":1,"is_co_leader":0}],"84":[{"user_id":127,"username":"-RedBull-","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":323,"username":"Maximus Decimus Meridius","char_name":"Versus","is_owner":1,"is_co_leader":0}],"85":[{"user_id":1899,"username":"Agonie","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":76,"username":"Aron_Legion","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":257,"username":"AtomIZ","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":396,"username":"Cici","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":388,"username":"Drew","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":227,"username":"Julia","char_name":"Magnus","is_owner":0,"is_co_leader":0},{"user_id":1894,"username":"MaximusPL","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":199,"username":"Nitro!","char_name":"Magnus","is_owner":0,"is_co_leader":0},{"user_id":1747,"username":"Tomaco","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":206,"username":"XxBigtogs59xX","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":286,"username":"Xx_Djaah_xX","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":176,"username":"yILDIZ","char_name":"Priscus","is_owner":0,"is_co_leader":0},{"user_id":1852,"username":"Zaycko","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":246,"username":"\u4e97OHZAY\u4e97","char_name":"Versus","is_owner":1,"is_co_leader":0},{"user_id":1765,"username":"\ua9c1OTC\u4e97Roman\u4e97Reign\ua9c2","char_name":"Versus","is_owner":0,"is_co_leader":0},{"user_id":1737,"username":"\ua9c1Zo0GaTaGa\ua9c2","char_name":"Versus","is_owner":0,"is_co_leader":0}],"86":[{"user_id":1753,"username":"AkInCi","char_name":"Priscus","is_owner":1,"is_co_leader":0}],"87":[{"user_id":1891,"username":"L\u00f6we","char_name":"Versus","is_owner":1,"is_co_leader":0}],"88":[{"user_id":1936,"username":"_ReZzZ_","char_name":"Priscus","is_owner":1,"is_co_leader":0}]};
+    const userInClan = false;
+    const myClanId = 0;
+    const isOwner = false;
+    const isCoLeader = false;
+    const canManageMembers = false;
+    const canKickMembers = false;
+    const coLeaderRightsMap = [];
+    const myUserId = 1941;
+    const clanRejoinLockSec = 0;
+    let currentSelectedClanId = null;
+
+    function openClanRejoinLockModal() {
+        const el = document.getElementById('clan-rejoin-lock-modal');
+        if (el) el.style.display = 'flex';
+    }
+
+    function kataGuardClanCreateClick(ev) {
+        if (clanRejoinLockSec > 0) {
+            if (ev && ev.preventDefault) ev.preventDefault();
+            openClanRejoinLockModal();
+            return false;
+        }
+        return true;
+    }
+
+    function getTargetClanId() {
+        if (currentSelectedClanId) return currentSelectedClanId;
+        if (myClanId > 0) return myClanId;
+        return null;
+    }
+
+    function updateClanInfo(clanId) {
+        const infoBox = document.getElementById('clan-info-text');
+        const btnDetails = document.getElementById('btn-clan-details');
+        const btnApply = document.getElementById('btn-clan-apply');
+        if (!infoBox || !btnDetails || !btnApply) return;
+        currentSelectedClanId = clanId;
+        
+        if (!clanId) {
+            infoBox.innerHTML = "W\u00e4hle oben einen Clan, um Dir Informationen zum Clan anzeigen zu lassen und um Dich zu bewerben.";
+            if (userInClan) setBtnGold(btnDetails); else setBtnGray(btnDetails);
+            setBtnGray(btnApply);
+            return;
+        }
+        const selectedClan = clanData.find(c => c.id == clanId);
+        if (selectedClan) {
+            let clLv = parseInt(selectedClan.level, 10) || 1;
+            if (clLv < 1) clLv = 1;
+            if (clLv > 20) clLv = 20;
+            let html = "<div style='color:#f0d878; margin-bottom:6px;'><strong>[" + selectedClan.tag + "] " + selectedClan.name + " (Lv." + clLv + ")</strong></div>";
+            let desc = selectedClan.description ? selectedClan.description.replace(/\n/g, '<br>') : "Keine Beschreibung.";
+            html += "<div style='color:#c4b8a8;'>" + desc + "</div>";
+            infoBox.innerHTML = html;
+            setBtnGold(btnDetails);
+            if (!userInClan) setBtnGold(btnApply); else setBtnGray(btnApply);
+        }
+    }
+
+    function setBtnGray(btn) {
+        btn.style.background = "rgba(0, 0, 0, 0.35)";
+        btn.style.color = "#9a8878";
+        btn.style.borderColor = "rgba(201, 169, 98, 0.22)";
+        btn.style.cursor = "default";
+    }
+    function setBtnGold(btn) {
+        btn.style.background = "linear-gradient(135deg, rgba(201, 169, 98, 0.35), rgba(140, 110, 50, 0.45))";
+        btn.style.color = "#fff8e8";
+        btn.style.borderColor = "rgba(201, 169, 98, 0.45)";
+        btn.style.cursor = "pointer";
+    }
+
+    function openClanDetails(mode) {
+        let targetId = null;
+        if (mode === 'own') {
+            targetId = myClanId > 0 ? myClanId : null;
+        } else if (mode === 'selected') {
+            targetId = currentSelectedClanId ? currentSelectedClanId : null;
+        } else {
+            targetId = getTargetClanId();
+        }
+        if (!targetId) {
+            alert("Bitte erst einen Clan w\u00e4hlen!");
+            return;
+        }
+        const clan = clanData.find(c => c.id == targetId);
+        if (!clan) return;
+        document.getElementById('modal-clan-name').innerText = "[" + clan.tag + "] " + clan.name + " (Lv." + Math.max(1, Math.min(20, parseInt(clan.level, 10) || 1)) + ")";
+        document.getElementById('modal-clan-founder').innerText = clan.owner_name ? clan.owner_name : "Unbekannt";
+        document.getElementById('modal-clan-members').innerText = clan.member_count;
+        document.getElementById('modal-clan-web').innerText = clan.website ? clan.website : '-';
+        document.getElementById('modal-clan-desc').innerHTML = clan.description ? clan.description.replace(/\n/g, '<br>') : "Keine Beschreibung.";
+        document.getElementById('clan-detail-modal').style.display = 'flex';
+    }
+
+    function openApplyModal() {
+        if (clanRejoinLockSec > 0) {
+            openClanRejoinLockModal();
+            return;
+        }
+        if (userInClan || !currentSelectedClanId) return;
+        const clan = clanData.find(c => c.id == currentSelectedClanId);
+        document.getElementById('apply-clan-name').innerText = clan.name;
+        document.getElementById('apply-clan-id').value = clan.id;
+        document.getElementById('clan-apply-modal').style.display = 'flex';
+    }
+
+    function openMembersModal() {
+        // Wenn man bereits in einem Clan ist (inkl. Gründer), nur eigene Mitglieder anzeigen.
+        let targetId = (myClanId > 0) ? myClanId : getTargetClanId();
+        if (!targetId) { alert("Bitte erst einen Clan w\u00e4hlen!"); return; }
+        const clan = clanData.find(c => c.id == targetId);
+        const members = clanMembersFor(targetId);
+        document.getElementById('modal-members-title').innerText = "MITGLIEDER: " + clan.name;
+        let showKick = (canKickMembers && targetId == myClanId);
+        let html = "<table class='member-table'><tr><th>Username</th><th>Gladiator</th>" + (showKick ? "<th>Aktion</th>" : "") + "</tr>";
+        if (members.length > 0) {
+            members.forEach(m => {
+                let roleTag = "";
+                if (parseInt(m.is_owner, 10) === 1) roleTag = " <span style='color:#888;'>(Chef)</span>";
+                else if (parseInt(m.is_co_leader, 10) === 1) roleTag = " <span style='color:#888;'>(Anführer)</span>";
+                else roleTag = " <span style='color:#666;'>(Mitglied)</span>";
+                html += "<tr><td>" + m.username + roleTag + "</td><td>" + m.char_name + "</td>";
+                if (showKick) {
+                    if (parseInt(m.is_owner, 10) === 1) {
+                        html += "<td><span style='color:#888;'>Chef</span></td>";
+                    } else if (m.user_id == myUserId) {
+                        html += "<td><span style='color:#666;'>Mitglied</span></td>";
+                    } else {
+                        html += "<td>";
+                        html += "<form method='POST' style='margin:0 0 4px 0;' onsubmit='return confirm(" + "Wirklich rauswerfen?" + ");'><input type='hidden' name='action' value='kick_member'><input type='hidden' name='kick_user_id' value='"+m.user_id+"'><button class='kick-btn'>RAUSWURF</button></form>";
+                        html += "</td>";
+                    }
+                }
+                html += "</tr>";
+            });
+        } else { html += "<tr><td colspan='" + (showKick ? "3" : "2") + "'>Keine Mitglieder.</td></tr>"; }
+        html += "</table>";
+        document.getElementById('modal-members-content').innerHTML = html;
+        document.getElementById('clan-members-modal').style.display = 'flex';
+    }
+
+    function clanMembersFor(clanId) {
+        if (!membersData || typeof membersData !== 'object') return [];
+        const list = membersData[clanId] || membersData[String(clanId)] || membersData[parseInt(clanId, 10)] || [];
+        if (!Array.isArray(list)) return [];
+        const seen = {};
+        const out = [];
+        for (let i = 0; i < list.length; i++) {
+            const m = list[i];
+            const uid = String(m && m.user_id != null ? m.user_id : '');
+            if (!uid || seen[uid]) continue;
+            seen[uid] = 1;
+            out.push(m);
+        }
+        return out;
+    }
+
+    function openMemberRights() {
+        if (!userInClan || !isOwner) return;
+        const sel = document.getElementById('co-leader-rights-target');
+        if (!sel) return;
+        const myMembers = clanMembersFor(myClanId);
+        sel.innerHTML = "<option value=''>Bitte Mitglied wählen ...</option>";
+        myMembers.forEach(m => {
+            if (String(m.user_id) === String(myUserId)) return;
+            const opt = document.createElement('option');
+            opt.value = m.user_id;
+            opt.text = m.username;
+            sel.add(opt);
+        });
+        if (sel.options.length > 1) {
+            sel.selectedIndex = 1;
+        }
+        fillCoLeaderRightsForm();
+        document.getElementById('clan-member-rights-modal').style.display = 'flex';
+    }
+
+    function fillCoLeaderRightsForm() {
+        const sel = document.getElementById('co-leader-rights-target');
+        if (!sel) return;
+        const uid = String(sel.value || '');
+        const rights = uid ? (coLeaderRightsMap[uid] || coLeaderRightsMap[parseInt(uid, 10)] || {}) : {};
+        const byId = (id) => document.getElementById(id);
+        if (byId('perm-manage-payouts')) byId('perm-manage-payouts').checked = !!rights.can_manage_payouts;
+        if (byId('perm-manage-relations')) byId('perm-manage-relations').checked = !!rights.can_manage_relations;
+        if (byId('perm-accept-members')) byId('perm-accept-members').checked = !!rights.can_accept_members;
+        if (byId('perm-kick-members')) byId('perm-kick-members').checked = !!rights.can_kick_members;
+        if (byId('perm-set-tax')) byId('perm-set-tax').checked = !!rights.can_set_tax;
+        if (byId('perm-post-info')) byId('perm-post-info').checked = !!rights.can_post_info;
+    }
+
+    function openPinboard() {
+        if (!userInClan) { alert("Nur f\u00fcr Clanmitglieder!"); return; }
+        document.getElementById('clan-pinboard-modal').style.display = 'flex';
+    }
+
+    function updateRelationTargetClan(clanId) {
+        var id = clanId || '0';
+        var ids = [
+            'war-target-clan-id',
+            'war-target-clan-id-end',
+            'alliance-target-clan-id',
+            'alliance-target-clan-id-end',
+            'peace-target-clan-id',
+            'peace-target-clan-id-end',
+            'neutral-target-clan-id',
+            'neutral-target-clan-id-end'
+        ];
+        ids.forEach(function(elId) {
+            var el = document.getElementById(elId);
+            if (el) el.value = id;
+        });
+    }
+
+    function openClanReinforce() {
+        window.open('index.php?page=clan_verstaerken&popup=1', 'clan_verstaerken', 'width=1100,height=860,scrollbars=yes,resizable=yes');
+    }
+
+    function kataClanLevelStatus(msg, isErr) {
+        var el = document.getElementById('kata-clan-level-status');
+        if (!el) return;
+        el.textContent = msg || '';
+        el.style.color = isErr ? '#e88' : '#7ecf8a';
+        el.style.display = msg ? 'block' : 'none';
+    }
+
+    function kataDonateClanLevelSp() {
+        var inp = document.getElementById('kata-clan-level-sp');
+        var sp = parseInt(inp && inp.value, 10) || 0;
+        if (sp <= 0) {
+            kataClanLevelStatus('Bitte SP > 0 eingeben.', true);
+            return;
+        }
+        kataClanLevelStatus('…', false);
+        var apiUrl = (typeof window.API_PATH === 'string' && window.API_PATH)
+            ? (window.API_PATH.replace(/\/?$/, '/') + 'clan_level.php')
+            : 'api/clan_level.php';
+        fetch(apiUrl, {
+            method: 'POST',
+            credentials: 'same-origin',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ action: 'donate', sp: sp })
+        })
+        .then(function(r) { return r.json(); })
+        .then(function(d) {
+            if (!d || !d.ok) {
+                kataClanLevelStatus((d && d.message) ? d.message : 'Fehler', true);
+                return;
+            }
+            kataClanLevelStatus(d.message || 'Gespendet.', false);
+            setTimeout(function() { window.location.reload(); }, 700);
+        })
+        .catch(function() { kataClanLevelStatus('Fehler', true); });
+    }
+
+    function openManagement() {
+        if (!userInClan) { alert("Nur f\u00fcr Clanmitglieder!"); return; }
+        const payoutSelect = document.getElementById('payout-target');
+        const payoutGoldSelect = document.getElementById('payout-gold-target');
+        const myMembers = clanMembersFor(myClanId);
+        [payoutSelect, payoutGoldSelect].forEach(function(sel) {
+            if (!sel) return;
+            sel.innerHTML = "";
+            myMembers.forEach(m => {
+                let opt = document.createElement('option');
+                opt.value = m.user_id; opt.text = m.username; sel.add(opt);
+            });
+        });
+
+        // Standard-Ziel für Clan-Beziehungen auf ersten Eintrag setzen
+        var relSelect = document.getElementById('relation-target-clan');
+        if (relSelect && relSelect.options.length > 0) {
+            // Falls noch kein konkreter Clan gewählt wurde, ersten gültigen Eintrag setzen
+            if (!relSelect.value || relSelect.value === '0') {
+                for (var i = 0; i < relSelect.options.length; i++) {
+                    if (relSelect.options[i].value !== '0') {
+                        relSelect.selectedIndex = i;
+                        break;
+                    }
+                }
+            }
+            updateRelationTargetClan(relSelect.value);
+        }
+        document.getElementById('clan-management-modal').style.display = 'flex';
+    }
+
+    function closeModal(id) { document.getElementById(id).style.display = 'none'; }
+
+    var kataBattleReportI18n = {"from":"Kampfbericht vom:","enemy_killed":"Gegner getötet.","name_enemy":"Name des Gegners:","points_received":"Erhaltene Punkte:","you_killed":"Du wurdest getötet.","total_deaths":"Tode gesamt:","weapon":"Waffe:","damage":"Schaden:","dust":"Staub:","item":"Genutzte Items:","protection":"Schutz Gegner:","duration":"Kampfdauer:","sec":"Sek.","damage_total":"Schaden gesamt:","session_title":"Arena-Session","session_end":"Ende:","session_fights_total":"Kämpfe gesamt:","session_kills_total":"Kills gesamt:","session_sp_total":"SP gesamt:","session_silver":"Silber gesamt (inkl. +%s%% Bonus):","session_silver_bonus":"davon +%s%% Bonus:","session_gold":"Gold gesammelt:","kills_none":"Noch keine Kill-Einträge vorhanden."};
+    var kataProfileCombat = {"deaths":1};
+
+    function brEsc(val) {
+        return String(val == null ? '' : val)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;');
+    }
+    function brHas(val) {
+        return val !== undefined && val !== null && String(val).trim() !== '' && String(val).trim() !== '-';
+    }
+    function openSessionDetailModal(rowEl) {
+        try {
+            if (!rowEl) return;
+            var raw = rowEl.getAttribute('data-session-detail') || '';
+            if (!raw) return;
+            var d = JSON.parse(raw);
+            var i18n = kataBattleReportI18n || {};
+            var html = '';
+            html += '<div class="br-line br-gold">' + brEsc(i18n.session_kills_total || '') + ' ' + brEsc(d.kills_total != null ? d.kills_total : 0) + '</div>';
+            html += '<div class="br-spacer"></div>';
+            var fights = (d.fights && Array.isArray(d.fights)) ? d.fights : [];
+            fights.forEach(function(f, idx) {
+                if (idx > 0) html += '<div class="br-spacer"></div>';
+                if (f.log_type === 'death') {
+                    html += '<div class="br-line br-tan">' + brEsc(i18n.you_killed || '') + '</div>';
+                    if (brHas(f.target)) {
+                        html += '<div class="br-line br-gold">' + brEsc(i18n.name_enemy || '') + ' ' + brEsc(f.target) + '</div>';
+                    }
+                } else {
+                    html += '<div class="br-line br-tan">' + brEsc(i18n.enemy_killed || '') + '</div>';
+                    if (brHas(f.target)) {
+                        html += '<div class="br-line br-gold">' + brEsc(i18n.name_enemy || '') + ' ' + brEsc(f.target) + '</div>';
+                    }
+                    if (brHas(f.sp)) {
+                        html += '<div class="br-line br-gold">' + brEsc(i18n.points_received || '') + ' ' + brEsc(f.sp) + '</div>';
+                    }
+                }
+                if (brHas(f.weapon)) {
+                    html += '<div class="br-line br-gold">' + brEsc(i18n.weapon || '') + ' ' + brEsc(f.weapon) + '</div>';
+                }
+                if (brHas(f.damage)) {
+                    html += '<div class="br-line br-gold">' + brEsc(i18n.damage || '') + ' ' + brEsc(f.damage) + '</div>';
+                }
+                if (brHas(f.fight_sec)) {
+                    html += '<div class="br-line br-gold">' + brEsc(i18n.duration || '') + ' ' + brEsc(f.fight_sec) + ' ' + brEsc(i18n.sec || '') + '</div>';
+                }
+            });
+            html += '<div class="br-spacer"></div>';
+            html += '<div class="br-line br-gold">' + brEsc(d.silver_label || i18n.session_silver || '') + ' ' + brEsc(d.silver_total || '0') + '</div>';
+            html += '<div class="br-line br-gold">' + brEsc(d.silver_bonus_label || i18n.session_silver_bonus || '') + ' ' + brEsc(d.silver_bonus || '0') + '</div>';
+            html += '<div class="br-line br-gold">' + brEsc(i18n.session_gold || '') + ' ' + brEsc(d.gold_total || '0') + '</div>';
+            html += '<div class="br-line br-gold">' + brEsc(i18n.session_sp_total || '') + ' ' + brEsc(d.sp_total || '0') + '</div>';
+            var logEl = document.getElementById('fight-detail-log');
+            if (logEl) logEl.innerHTML = html;
+            var m = document.getElementById('fight-detail-modal');
+            if (m) m.style.display = 'flex';
+            document.querySelectorAll('.session-row-click').forEach(function(r) {
+                r.style.background = (r === rowEl) ? '#3a2a18' : '';
+            });
+        } catch (e) {}
+    }
+    function openFightDetailModal(rowEl) {
+        try {
+            if (!rowEl) return;
+            var raw = rowEl.getAttribute('data-fight-detail') || '';
+            if (!raw) return;
+            var d = JSON.parse(raw);
+            var i18n = kataBattleReportI18n || {};
+            var stats = kataProfileCombat || {};
+            var html = '';
+            html += '<div class="br-line br-gold">' + brEsc(i18n.from || '') + ' ' + brEsc(d.time || '-') + '</div>';
+            html += '<div class="br-spacer"></div>';
+            if (d.log_type === 'death') {
+                html += '<div class="br-line br-tan">' + brEsc(i18n.you_killed || '') + '</div>';
+                if (brHas(d.target)) {
+                    html += '<div class="br-line br-gold">' + brEsc(i18n.name_enemy || '') + ' ' + brEsc(d.target) + '</div>';
+                }
+                html += '<div class="br-line br-tan">' + brEsc(i18n.total_deaths || '') + ' ' + brEsc(stats.deaths != null ? stats.deaths : 0) + '</div>';
+            } else {
+                html += '<div class="br-line br-tan">' + brEsc(i18n.enemy_killed || '') + '</div>';
+                if (brHas(d.target)) {
+                    html += '<div class="br-line br-gold">' + brEsc(i18n.name_enemy || '') + ' ' + brEsc(d.target) + '</div>';
+                }
+                if (brHas(d.sp)) {
+                    html += '<div class="br-line br-gold">' + brEsc(i18n.points_received || '') + ' ' + brEsc(d.sp) + '</div>';
+                }
+            }
+            if (brHas(d.weapon)) {
+                html += '<div class="br-line br-gold">' + brEsc(i18n.weapon || '') + ' ' + brEsc(d.weapon) + '</div>';
+            }
+            if (brHas(d.damage)) {
+                html += '<div class="br-line br-gold">' + brEsc(i18n.damage || '') + ' ' + brEsc(d.damage) + '</div>';
+            }
+            if (brHas(d.dust)) {
+                html += '<div class="br-line br-gold">' + brEsc(i18n.dust || '') + ' ' + brEsc(d.dust) + '</div>';
+            }
+            if (brHas(d.item)) {
+                html += '<div class="br-line br-gold">' + brEsc(i18n.item || '') + ' ' + brEsc(d.item) + '</div>';
+            }
+            if (brHas(d.target_protection)) {
+                html += '<div class="br-line br-gold">' + brEsc(i18n.protection || '') + ' ' + brEsc(d.target_protection) + '</div>';
+            }
+            if (brHas(d.fight_sec)) {
+                html += '<div class="br-line br-gold">' + brEsc(i18n.duration || '') + ' ' + brEsc(d.fight_sec) + ' ' + brEsc(i18n.sec || '') + '</div>';
+            }
+            if (brHas(d.damage) && d.log_type !== 'death') {
+                html += '<div class="br-spacer"></div>';
+                html += '<div class="br-line br-gold">' + brEsc(i18n.damage_total || '') + ' ' + brEsc(d.damage) + '</div>';
+            }
+            var logEl = document.getElementById('fight-detail-log');
+            if (logEl) logEl.innerHTML = html;
+            var m = document.getElementById('fight-detail-modal');
+            if (m) m.style.display = 'flex';
+        } catch (e) {}
+    }
+    function openTitleChangeModal() {
+        var m = document.getElementById('title-change-modal');
+        if (!m) return;
+        m.style.zIndex = '10002';
+        m.style.display = 'flex';
+    }
+    function openUsernameChangeModal() {
+        var m = document.getElementById('username-change-modal');
+        if (!m) return;
+        m.style.zIndex = '10002';
+        var inp = document.getElementById('username-change-input');
+        if (inp && !inp.disabled) {
+            // Leer lassen = neuen Namen eingeben (nicht den alten vorausfüllen)
+            inp.value = '';
+            try { inp.focus(); } catch (e) {}
+        }
+        m.style.display = 'flex';
+    }
+    function closeSearchResults() { window.location.href = '?page=katakomben'; }
+
+    document.addEventListener('DOMContentLoaded', function() {
+        var sel = document.querySelector('.clan-nav-bar .clan-select');
+        if (sel) updateClanInfo(sel.value || '');
+        var wallIn = document.querySelector('.clan-info-wall-input');
+        var wallCnt = document.querySelector('.clan-info-wall-count');
+        if (wallIn && wallCnt) {
+            var updWallCnt = function() {
+                var n = (wallIn.value || '').length;
+                if (n > 300) n = 300;
+                wallCnt.textContent = n + ' / 300';
+            };
+            wallIn.addEventListener('input', updWallCnt);
+            updWallCnt();
+        }
+        function limitVisibleClanRows(list, rowSel, maxN) {
+            if (!list) return;
+            var rows = list.querySelectorAll(rowSel);
+            if (!rows.length) return;
+            if (rows.length <= maxN) {
+                list.style.maxHeight = '';
+                list.style.overflowY = rows.length ? 'auto' : '';
+                return;
+            }
+            var top = rows[0].getBoundingClientRect().top;
+            var bottom = rows[maxN - 1].getBoundingClientRect().bottom;
+            var h = Math.ceil(bottom - top);
+            if (h > 0) {
+                list.style.maxHeight = h + 'px';
+                list.style.overflowY = 'auto';
+            }
+        }
+        limitVisibleClanRows(document.querySelector('.clan-member-history-list'), '.clan-member-history-row', 5);
+        limitVisibleClanRows(document.querySelector('.clan-info-wall-list'), '.clan-info-wall-row', 5);
+                    });
+</script>
+<canvas id="ember-canvas"></canvas>
+<div class="lager-redesign-root lager-container lager-glory-theme katakomben-preview-root lager-classic-screen" id="game-wrapper">
+<div id="top-header">
+<div class="header-left-side">
+<div class="user-info-box">
+      User: <span id="lbl-username">Gladiator</span>
+       |  Rang: <span class="stat-val" id="lbl-rank">554</span>
+</div>
+<div class="currency-bar">
+<div class="currency-item" title="Silber">
+<img alt="Silber" src="/captured/assets/1a40d52b48e11e1f0bf5cf0f.webp"/>
+<span class="currency-label">Silber</span>
+<span class="currency-val stat-val" id="val-silver">976,20</span>
+</div>
+<div class="currency-item" title="Gold">
+<img alt="Gold" src="/captured/assets/f76b8f48abc13e301da06081.webp"/>
+<span class="currency-label">Gold</span>
+<span class="currency-val stat-val" id="val-gold">4.537</span>
+</div>
+<div class="currency-item" title="Jackpot">
+<img alt="Jackpot" src="/captured/assets/d326e4d746cc9a65940663fc.webp"/>
+<span class="currency-label">Jackpot</span>
+<span class="currency-val stat-val" id="val-jackpot">0,02</span>
+</div>
+</div>
+</div>
+<div class="header-logo-container">
+<video aria-label="Legends of Glory" disablepictureinpicture="" id="header-logo-xmas" loop="" muted="" playsinline="" preload="none" src="assets/images/logo-weihnacht.webm?v=1793452775"></video> <img alt="Legends of Glory" id="header-logo-img" src="/captured/assets/7f6651055d52a24886b6e158.webp"/>
+</div>
+<div class="header-links-box">
+<div class="header-link-row">
+<span class="link-prefix">[N]</span>
+<a class="link-text" href="/index.php?page=nachrichten">Keine Nachrichten</a>
+</div>
+<div class="header-link-row">
+<span class="link-prefix">[S]</span>
+<a class="link-text" href="/index.php?page=nachrichten#msg-compose">Nachrichten schreiben</a>
+</div>
+<div class="header-link-subrow">
+<a class="header-link-btn" href="/index.php?page=hilfe">[Hilfe]</a>
+<a class="header-forum-text" href="https://discord.legendsofglory.de/" rel="noopener noreferrer" target="_blank">[Discord]</a>
+<span class="header-forum-text">ID:1941</span>
+</div>
+<div class="header-link-subrow lager-server-line">
+<span class="header-forum-text">Server: Global Europa</span>
+</div>
+</div>
+</div>
+<nav id="nav-bar">
+<a class="nav-tab" href="/index.php?page=lager">LAGERSTÄTTE</a>
+<a class="nav-tab" href="/index.php?page=markt&amp;cat=items">MARKT</a>
+<a class="nav-tab" href="/index.php?page=liga">KAMPFPLÄTZE</a>
+<a class="nav-tab" href="/index.php?page=bank">BANK</a>
+<a class="nav-tab active" href="/index.php?page=katakomben">KATAKOMBEN</a>
+<a class="nav-tab" href="/index.php?page=rank">RANGLISTE</a>
+<a class="nav-tab" href="/index.php?page=editor">EDITOR</a>
+<a class="nav-tab" href="/index.php?page=logout" style="color:#ff6060">LOGOUT</a>
+</nav>
+<div id="prepare-banner">KATAKOMBEN:<div class="help-icon">?</div></div>
+<div class="katakomben-main-frame" id="main-frame">
+<div class="kata-container kata-glory-theme kata-classic-theme">
+<div class="search-imitate">
+<span style="margin-right:10px;">Profilsuche: A-Z</span>
+<select class="clan-select" onchange="window.location.href='?page=katakomben&amp;search_letter='+this.value" style="margin-right:5px;">
+<option value="">-</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+<option value="E">E</option>
+<option value="F">F</option>
+<option value="G">G</option>
+<option value="H">H</option>
+<option value="I">I</option>
+<option value="J">J</option>
+<option value="K">K</option>
+<option value="L">L</option>
+<option value="M">M</option>
+<option value="N">N</option>
+<option value="O">O</option>
+<option value="P">P</option>
+<option value="Q">Q</option>
+<option value="R">R</option>
+<option value="S">S</option>
+<option value="T">T</option>
+<option value="U">U</option>
+<option value="V">V</option>
+<option value="W">W</option>
+<option value="X">X</option>
+<option value="Y">Y</option>
+<option value="Z">Z</option>
+</select>
+<span style="margin-right:5px;">Suche:</span>
+<form method="GET" style="display:inline;">
+<input name="page" type="hidden" value="katakomben"/>
+<input name="search_name" style="background:#dcc89b; border:1px solid #000; color:#1a1008; width:150px; height:12px;" type="text"/>
+</form>
+</div>
+<div class="section-bar">PROFIL: <span class="kata-username-highlight">Gladiator</span></div>
+<div class="profile-box">
+<div class="profile-left">
+<div class="profile-img-frame"><img alt="Avatar" src="/captured/assets/384348baaeb5212abfc11cc7.png"/></div>
+<a class="btn-small" href="/index.php?page=katakomben&amp;view=settings">DATEN ÄNDERN</a>
+<a class="btn-small" href="/index.php?page=katakomben&amp;view=battles">KÄMPFE</a>
+<a class="btn-small" href="/index.php?page=katakomben&amp;view=avatar">PROFILBILD</a>
+</div>
+<div class="profile-mid"><div style="font-size:10px; color:#6d4a1a; font-weight:bold; margin-bottom:4px;">Kampflogs:</div><div style="height:96px; overflow-y:auto; font-size:10px;"><table style="width:100%; border-collapse:collapse;"><tbody><tr style="background:#332211; color:#6d4a1a;"><th style="text-align:left;">Beginn</th><th style="text-align:left;">Ende</th><th>Kämpfe</th><th>Kills</th><th>SP</th></tr><tr class="session-row-click" data-session-detail='{"session_id":113966,"started":"28.12. 16:44","ended":"28.12. 18:02","ended_raw":"2026-12-28 18:02:49","fights_total":33,"kills_total":33,"sp_total":"25,330","silver_total":"400","silver_bonus":"0","silver_label":"Silber gesamt (inkl. +9% Bonus):","silver_bonus_label":"davon +9% Bonus:","gold_total":"308,00","fights":[{"time":"28.12. 16:45","player":"Gladiator","target":"Praeferox Porcinus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:45","player":"Gladiator","target":"Henricus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:45","player":"Gladiator","target":"Petrusa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:45","player":"Gladiator","target":"Martius","type":"Gegner","log_type":"enemy","sp":"0,688","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:45","player":"Gladiator","target":"Petricus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:45","player":"Gladiator","target":"Achillia","type":"Gegner","log_type":"enemy","sp":"0,688","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:45","player":"Gladiator","target":"Dircus Freso","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:45","player":"Gladiator","target":"Obelixa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:45","player":"Gladiator","target":"Henrikus","type":"Gegner","log_type":"enemy","sp":"0,632","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:45","player":"Gladiator","target":"Luziak","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:46","player":"Gladiator","target":"Petrusa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:56","player":"Gladiator","target":"Henrikus","type":"Gegner","log_type":"enemy","sp":"0,632","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:56","player":"Gladiator","target":"Achillia","type":"Gegner","log_type":"enemy","sp":"0,688","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:56","player":"Gladiator","target":"Martius","type":"Gegner","log_type":"enemy","sp":"0,632","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:56","player":"Gladiator","target":"Obelixa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:56","player":"Gladiator","target":"Petrusa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:56","player":"Gladiator","target":"Spartacus","type":"Gegner","log_type":"enemy","sp":"0,632","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:56","player":"Gladiator","target":"Dircus Freso","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:56","player":"Gladiator","target":"Henricus","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:56","player":"Gladiator","target":"Petricus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:56","player":"Gladiator","target":"Luziak","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:57","player":"Gladiator","target":"Martius","type":"Gegner","log_type":"enemy","sp":"0,632","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:57","player":"Gladiator","target":"Obelixa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:57","player":"Gladiator","target":"Henrikus","type":"Gegner","log_type":"enemy","sp":"0,632","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 18:01","player":"Gladiator","target":"Praeferox Porcinus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 18:01","player":"Gladiator","target":"Obelixa","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 18:02","player":"Gladiator","target":"Spartacus","type":"Gegner","log_type":"enemy","sp":"0,576","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 18:02","player":"Gladiator","target":"Henricus","type":"Gegner","log_type":"enemy","sp":"0,688","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 18:02","player":"Gladiator","target":"Achillia","type":"Gegner","log_type":"enemy","sp":"0,632","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 18:02","player":"Gladiator","target":"Martius","type":"Gegner","log_type":"enemy","sp":"0,576","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 18:02","player":"Gladiator","target":"Luziak","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 18:02","player":"Gladiator","target":"Obelixa","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 18:02","player":"Gladiator","target":"Petricus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""}]}' data-session-id="113966" onclick="openSessionDetailModal(this)" style="border-bottom:1px solid #443322; cursor:pointer; background:#3a2a18;"><td style="color:#6d5e50;">28.12. 16:44</td><td style="color:#6a5a48;">28.12. 18:02</td><td style="color:#7a5a24; text-align:center;">33</td><td style="color:#6a5a48; text-align:center;">33</td><td style="color:#3f6a3f; text-align:center;">25,330</td></tr><tr class="session-row-click" data-session-detail='{"session_id":113912,"started":"28.12. 16:30","ended":"28.12. 16:42","ended_raw":"2026-12-28 16:42:20","fights_total":44,"kills_total":44,"sp_total":"35,680","silver_total":"3.075","silver_bonus":"2.455","silver_label":"Silber gesamt (inkl. +9% Bonus):","silver_bonus_label":"davon +9% Bonus:","gold_total":"192,00","fights":[{"time":"28.12. 16:31","player":"Gladiator","target":"Henrikus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:31","player":"Gladiator","target":"Praeferox Porcinus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:31","player":"Gladiator","target":"Praeferox Porcinus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:31","player":"Gladiator","target":"Praeferox Porcinus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:31","player":"Gladiator","target":"Achillia","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:31","player":"Gladiator","target":"Praeferox Porcinus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:31","player":"Gladiator","target":"Praeferox Porcinus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:31","player":"Gladiator","target":"Praeferox Porcinus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:31","player":"Gladiator","target":"Spartacus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:35","player":"Gladiator","target":"Henrikus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:35","player":"Gladiator","target":"Petrusa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:35","player":"Gladiator","target":"Martius","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:36","player":"Gladiator","target":"Spartacus","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:36","player":"Gladiator","target":"Praeferox Porcinus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:36","player":"Gladiator","target":"Henricus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:36","player":"Gladiator","target":"Henrikus","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:36","player":"Gladiator","target":"Praeferox Porcinus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:36","player":"Gladiator","target":"Petrusa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:36","player":"Gladiator","target":"Luziak","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:37","player":"Gladiator","target":"Martius","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:37","player":"Gladiator","target":"Henrikus","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:37","player":"Gladiator","target":"Spartacus","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:37","player":"Gladiator","target":"Petrusa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:37","player":"Gladiator","target":"Luziak","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:37","player":"Gladiator","target":"Obelixa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:37","player":"Gladiator","target":"Achillia","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:37","player":"Gladiator","target":"Henricus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:38","player":"Gladiator","target":"Petricus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:39","player":"Gladiator","target":"Petrusa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:39","player":"Gladiator","target":"Luziak","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:39","player":"Gladiator","target":"Achillia","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:39","player":"Gladiator","target":"Henrikus","type":"Gegner","log_type":"enemy","sp":"0,688","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:39","player":"Gladiator","target":"Dircus Freso","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:39","player":"Gladiator","target":"Spartacus","type":"Gegner","log_type":"enemy","sp":"0,688","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:39","player":"Gladiator","target":"Obelixa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:39","player":"Gladiator","target":"Petricus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:39","player":"Gladiator","target":"Martius","type":"Gegner","log_type":"enemy","sp":"0,688","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:39","player":"Gladiator","target":"Henricus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:40","player":"Gladiator","target":"Achillia","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:41","player":"Gladiator","target":"Luziak","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:41","player":"Gladiator","target":"Henricus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:41","player":"Gladiator","target":"Petricus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:41","player":"Gladiator","target":"Dircus Freso","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:41","player":"Gladiator","target":"Martius","type":"Gegner","log_type":"enemy","sp":"0,688","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""}]}' data-session-id="113912" onclick="openSessionDetailModal(this)" style="border-bottom:1px solid #443322; cursor:pointer;"><td style="color:#6d5e50;">28.12. 16:30</td><td style="color:#6a5a48;">28.12. 16:42</td><td style="color:#7a5a24; text-align:center;">44</td><td style="color:#6a5a48; text-align:center;">44</td><td style="color:#3f6a3f; text-align:center;">35,680</td></tr><tr class="session-row-click" data-session-detail='{"session_id":113885,"started":"28.12. 16:20","ended":"28.12. 16:25","ended_raw":"2026-12-28 16:25:07","fights_total":9,"kills_total":9,"sp_total":"7,600","silver_total":"181","silver_bonus":"81","silver_label":"Silber gesamt (inkl. +9% Bonus):","silver_bonus_label":"davon +9% Bonus:","gold_total":"100,00","fights":[{"time":"28.12. 16:20","player":"Gladiator","target":"Petrusa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:20","player":"Gladiator","target":"Dircus Freso","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:21","player":"Gladiator","target":"Luziak","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:21","player":"Gladiator","target":"Henrikus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:24","player":"Gladiator","target":"Martius","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:24","player":"Gladiator","target":"Petrusa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:24","player":"Gladiator","target":"Spartacus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:24","player":"Gladiator","target":"Achillia","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:24","player":"Gladiator","target":"Obelixa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""}]}' data-session-id="113885" onclick="openSessionDetailModal(this)" style="border-bottom:1px solid #443322; cursor:pointer;"><td style="color:#6d5e50;">28.12. 16:20</td><td style="color:#6a5a48;">28.12. 16:25</td><td style="color:#7a5a24; text-align:center;">9</td><td style="color:#6a5a48; text-align:center;">9</td><td style="color:#3f6a3f; text-align:center;">7,600</td></tr></tbody></table></div><div style="text-align:center; margin-top:5px;"><a class="btn-small" href="/index.php?page=katakomben" style="display:inline-block; width:auto; padding:2px 10px; text-decoration:none;">ZURÜCK</a></div></div>
+<div class="profile-right">
+            Benutzer-ID: <span class="kata-stat-val">1941</span><br/><br/>
+            aktuelle Platzierung: <span class="kata-stat-val">167</span><br/>
+            geschlagene Duelle: <span class="kata-stat-val">0</span><br/>
+            davon gewonnen: <span class="kata-stat-val">0</span><br/>
+            davon verloren: <span class="kata-stat-val">0</span><br/>
+            Erfolgsrate: <span class="kata-stat-val">0%</span><br/>
+            Feinde besiegt: <span class="kata-stat-val">86</span><br/>
+            in Arena gestorben: <span class="kata-stat-val">1</span><br/>
+            gesammeltes Silber: <span class="kata-stat-val">3.656,20 Silber</span>
+</div>
+</div>
+<style>
+#kata-wardrobe-modal {
+    display: none; position: fixed; inset: 0; z-index: 50020;
+    background: rgba(0,0,0,0.72); align-items: center; justify-content: center;
+}
+#kata-wardrobe-modal.is-on { display: flex; }
+.kata-wardrobe-pop {
+    position: relative; max-width: 460px; width: min(96vw, 460px); max-height: 96vh; overflow: auto;
+    padding: 12px 14px 10px; background: rgba(18,10,6,0.96); border: 1px solid #c9a962;
+}
+.kata-wardrobe-close {
+    position: absolute; top: 6px; right: 8px; z-index: 5;
+    background: transparent; border: 0; color: #e6c56a; font-size: 18px; cursor: pointer;
+}
+.kata-wardrobe { margin: 0 auto; max-width: 420px; text-align: center; color: #f0e0c0; }
+.kata-wardrobe-title { font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #e6c56a; margin: 0 0 6px; }
+.kata-wardrobe-stage { position: relative; width: min(340px, 92vw); margin: 0 auto 8px; aspect-ratio: 3 / 4; cursor: pointer; perspective: 1400px; }
+.kata-wardrobe-frame { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; pointer-events: none; z-index: 1; }
+.kata-wardrobe-door {
+    position: absolute; top: 12.5%; height: 69.5%; width: 37.5%;
+    object-fit: fill; pointer-events: none; z-index: 4;
+    transition: transform 1.05s cubic-bezier(.2,.7,.2,1);
+}
+.kata-wardrobe-door-left { left: 12.5%; transform-origin: left center; transform: rotateY(0deg); }
+.kata-wardrobe-door-right { left: 50%; transform-origin: right center; transform: rotateY(0deg); }
+.kata-wardrobe.is-open .kata-wardrobe-door-left { transform: rotateY(-108deg); }
+.kata-wardrobe.is-open .kata-wardrobe-door-right { transform: rotateY(108deg); }
+.kata-wardrobe-preview {
+    position: absolute; left: 27%; top: 28%; width: 46%; height: 42%;
+    z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    opacity: 0; transform: translateY(8px); transition: opacity 0.45s ease 0.35s, transform 0.45s ease 0.35s;
+}
+.kata-wardrobe.is-open .kata-wardrobe-preview { opacity: 1; transform: none; }
+.kata-wardrobe-preview canvas {
+    width: 168px; height: 150px; display: block; flex: 0 0 auto;
+    filter: drop-shadow(0 8px 8px rgba(0,0,0,0.55));
+}
+.kata-wardrobe-preview-name { margin-top: 4px; font-size: 11px; color: #f3e2b0; text-shadow: 0 1px 2px #000; }
+.kata-wardrobe-glow {
+    position: absolute; left: 30%; top: 34%; width: 40%; height: 28%; z-index: 1; pointer-events: none;
+    background: radial-gradient(circle, rgba(255,196,90,0.28), transparent 70%);
+    opacity: 0; animation: kataWardrobeGlow 2.4s ease-in-out infinite;
+}
+.kata-wardrobe.is-open .kata-wardrobe-glow { opacity: 1; }
+@keyframes kataWardrobeFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+}
+@keyframes kataWardrobeGlow {
+    0%, 100% { opacity: 0.35; }
+    50% { opacity: 0.85; }
+}
+.kata-wardrobe-list { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-top: 8px; }
+.kata-wardrobe-chip, .kata-wardrobe-wear {
+    border: 1px solid #c9a962; background: #2a160c; color: #f0e0c0;
+    font-size: 11px; padding: 4px 8px; cursor: pointer;
+}
+.kata-wardrobe-chip.is-on { outline: 1px solid #e6c56a; }
+.kata-wardrobe-chip:disabled, .kata-wardrobe-wear:disabled { opacity: 0.45; cursor: default; }
+.kata-wardrobe-state { min-height: 16px; font-size: 11px; color: #d7c49a; margin-top: 4px; }
+</style>
+<div aria-hidden="true" id="kata-wardrobe-modal">
+<div class="kata-wardrobe-pop">
+<button aria-label="Schließen" class="kata-wardrobe-close" id="kata-wardrobe-close" type="button">×</button>
+<section aria-label="Kleiderschrank" class="kata-wardrobe" id="kata-wardrobe">
+<h2 class="kata-wardrobe-title">Kleiderschrank</h2>
+<div class="kata-wardrobe-stage" id="kata-wardrobe-stage" title="Schrank öffnen">
+<img alt="Kleiderschrank" class="kata-wardrobe-frame" src="/captured/assets/29822f0a193b98e5f77ae76d.png"/>
+<div aria-hidden="true" class="kata-wardrobe-glow"></div>
+<div class="kata-wardrobe-preview">
+<canvas data-engine="three.js r160" height="160" id="kata-wardrobe-preview-canvas" width="180"></canvas>
+<div class="kata-wardrobe-preview-name" id="kata-wardrobe-preview-name">Kürbishelm</div>
+</div>
+<img alt="" class="kata-wardrobe-door kata-wardrobe-door-left" src="/captured/assets/50f9cfe25e5fc9d3464cc4f1.png"/>
+<img alt="" class="kata-wardrobe-door kata-wardrobe-door-right" src="/captured/assets/6789536a60f883f65df12ecd.png"/>
+</div>
+<div class="kata-wardrobe-list" id="kata-wardrobe-list"><button class="kata-wardrobe-chip is-on" type="button">Kürbishelm</button><button class="kata-wardrobe-chip" type="button">Kürbis-Halbmondaxt</button></div>
+<button class="kata-wardrobe-wear" disabled="" id="kata-wardrobe-wear" type="button">Ausrüsten</button>
+<div class="kata-wardrobe-state" id="kata-wardrobe-state">Skin nicht freigeschaltet</div>
+</section>
+</div>
+</div>
+<script>
+(function () {
+    var root = document.getElementById('kata-wardrobe');
+    var stage = document.getElementById('kata-wardrobe-stage');
+    if (!root || !stage) return;
+    var items = [{"id":"helm","action":"halloween_helm_wear","name":"Kürbishelm","img":"assets\/images\/items\/khelm.png","model":"assets\/models\/khelm.glb","can":false,"worn":false},{"id":"halbmond","action":"halloween_halbmond_wear","name":"Kürbis-Halbmondaxt","img":"assets\/models\/khalbmondaxt.glb","model":"assets\/models\/khalbmondaxt.glb","can":false,"worn":false}];
+    var current = 0;
+    var previewCanvas = document.getElementById('kata-wardrobe-preview-canvas');
+    var nameEl = document.getElementById('kata-wardrobe-preview-name');
+    var wearBtn = document.getElementById('kata-wardrobe-wear');
+    var stateEl = document.getElementById('kata-wardrobe-state');
+    var list = document.getElementById('kata-wardrobe-list');
+    items.forEach(function (it, i) { if (it.worn) current = i; });
+    function paint() {
+        var it = items[current];
+        if (!it) return;
+        window.__kataWardrobePendingModel = it.model || '';
+        if (it.model && window.__kataWardrobeShowModel) window.__kataWardrobeShowModel(it.model);
+        if (nameEl) nameEl.textContent = it.name;
+        if (stateEl) stateEl.textContent = !it.can ? 'Skin nicht freigeschaltet' : (it.worn ? 'Ausgerüstet' : 'Abgelegt');
+        if (wearBtn) {
+            wearBtn.disabled = !it.can;
+            wearBtn.textContent = it.worn ? 'Ablegen' : 'Ausrüsten';
+        }
+        if (list) {
+            Array.prototype.forEach.call(list.children, function (chip, i) {
+                chip.classList.toggle('is-on', i === current);
+            });
+        }
+    }
+    if (list) {
+        items.forEach(function (it, i) {
+            var b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'kata-wardrobe-chip';
+            b.textContent = it.name;
+            b.addEventListener('click', function (ev) {
+                ev.stopPropagation();
+                current = i;
+                root.classList.add('is-open');
+                paint();
+            });
+            list.appendChild(b);
+        });
+    }
+    var modal = document.getElementById('kata-wardrobe-modal');
+    function playOpen() {
+        if (!root) return;
+        root.classList.remove('is-open');
+        requestAnimationFrame(function () {
+            requestAnimationFrame(function () { root.classList.add('is-open'); });
+        });
+    }
+    window.openKataWardrobe = function () {
+        if (!modal) return;
+        modal.classList.add('is-on');
+        modal.setAttribute('aria-hidden', 'false');
+        playOpen();
+    };
+    window.closeKataWardrobe = function () {
+        if (!modal) return;
+        modal.classList.remove('is-on');
+        modal.setAttribute('aria-hidden', 'true');
+        if (root) root.classList.remove('is-open');
+    };
+    var closeBtn = document.getElementById('kata-wardrobe-close');
+    if (closeBtn) closeBtn.addEventListener('click', function () { window.closeKataWardrobe(); });
+    if (modal) {
+        modal.addEventListener('click', function (ev) {
+            if (ev.target === modal) window.closeKataWardrobe();
+        });
+    }
+    stage.addEventListener('click', function () { root.classList.toggle('is-open'); });
+    if (wearBtn) {
+        wearBtn.addEventListener('click', function (ev) {
+            ev.stopPropagation();
+            var it = items[current];
+            if (!it || !it.can) return;
+            wearBtn.disabled = true;
+            var body = new FormData();
+            body.append('action', it.action);
+            body.append('worn', it.worn ? '0' : '1');
+            fetch(window.location.href, { method: 'POST', body: body, credentials: 'same-origin' })
+                .then(function (r) { return r.json(); })
+                .then(function (data) {
+                    wearBtn.disabled = false;
+                    if (!data || !data.ok) {
+                        if (stateEl) stateEl.textContent = (data && data.message) ? data.message : 'Nicht möglich.';
+                        return;
+                    }
+                    it.worn = !!data.worn;
+                    paint();
+                })
+                .catch(function () {
+                    wearBtn.disabled = false;
+                    if (stateEl) stateEl.textContent = 'Nicht möglich.';
+                });
+        });
+    }
+    paint();
+})();
+</script>
+<script type="importmap">
+{"imports":{"three":"./assets/vendor/three/build/three.module.js"}}
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from './assets/vendor/three/examples/jsm/loaders/GLTFLoader.js';
+
+var canvas = document.getElementById('kata-wardrobe-preview-canvas');
+if (canvas) {
+    var renderer = new THREE.WebGLRenderer({ canvas: canvas, alpha: true, antialias: true });
+    renderer.setClearColor(0x000000, 0);
+    if (renderer.outputColorSpace !== undefined) renderer.outputColorSpace = THREE.SRGBColorSpace;
+    var scene = new THREE.Scene();
+    var camera = new THREE.PerspectiveCamera(32, 1, 0.01, 100);
+    scene.add(new THREE.AmbientLight(0xffffff, 0.9));
+    var key = new THREE.DirectionalLight(0xfff2d8, 1.35);
+    key.position.set(2.2, 3.4, 4);
+    scene.add(key);
+    var fill = new THREE.DirectionalLight(0x9bb7ff, 0.35);
+    fill.position.set(-3, 1, -2);
+    scene.add(fill);
+    var loader = new GLTFLoader();
+    var holder = null;
+    var token = 0;
+    function resize() {
+        var w = canvas.clientWidth || 180;
+        var h = canvas.clientHeight || 160;
+        if (canvas.width !== w || canvas.height !== h) {
+            renderer.setSize(w, h, false);
+            camera.aspect = w / h;
+            camera.updateProjectionMatrix();
+        }
+    }
+    function show(url) {
+        if (!url) return;
+        var mine = ++token;
+        loader.load(encodeURI(url), function (gltf) {
+            if (mine !== token) return;
+            if (holder) scene.remove(holder);
+            holder = new THREE.Group();
+            var model = gltf.scene || gltf.scenes[0];
+            if (url.indexOf('khalbmond') >= 0) model.rotation.y = Math.PI / 2;
+            holder.add(model);
+            var box = new THREE.Box3().setFromObject(model);
+            var size = box.getSize(new THREE.Vector3());
+            var center = box.getCenter(new THREE.Vector3());
+            model.position.sub(center);
+            var maxDim = Math.max(size.x, size.y, size.z) || 1;
+            camera.position.set(maxDim * 0.15, maxDim * 0.08, maxDim * 1.85);
+            camera.near = maxDim / 50;
+            camera.far = maxDim * 20;
+            camera.lookAt(0, 0, 0);
+            camera.updateProjectionMatrix();
+            scene.add(holder);
+        });
+    }
+    window.__kataWardrobeShowModel = show;
+    if (window.__kataWardrobePendingModel) show(window.__kataWardrobePendingModel);
+    (function loop() {
+        requestAnimationFrame(loop);
+        resize();
+        if (holder) holder.rotation.y += 0.008;
+        renderer.render(scene, camera);
+    })();
+}
+</script>
+<div class="section-bar">CLAN:</div>
+<div class="clan-nav-bar">
+<div style="display:flex; align-items:center; gap:5px;">
+<span style="font-size:10px; color:#888;">Clan-Auswahl:</span>
+<select class="clan-select" onchange="updateClanInfo(this.value)">
+<option value="">Bitte wählen ...</option>
+<option value="55">[-TR-] --GÖKTÜRK-- (Lv.1)</option>
+<option value="64">[CK] 1 Loyal Brother (Lv.1)</option>
+<option value="49">[666] 666 (Lv.1)</option>
+<option value="25">[ABC] ABC (Lv.1)</option>
+<option value="82">[ATR] Agence Tout Risque (Lv.1)</option>
+<option value="86">[AK] AKINCILAR (Lv.1)</option>
+<option value="10">[AL] ALBANIA (Lv.1)</option>
+<option value="24">[Test] AlbanianHeadhunters (Lv.1)</option>
+<option value="87">[APX] APEX (Lv.1)</option>
+<option value="36">[AoG] Arenas of Glory (Lv.1)</option>
+<option value="57">[™] Army Loyalty ™ (Lv.1)</option>
+<option value="52">[BTD] Bastardi dentro (Lv.1)</option>
+<option value="63">[butt] Butt Lovers (Lv.1)</option>
+<option value="35">[ŒÆ] Caedite Aeos (Lv.1)</option>
+<option value="54">[CM] Chatmod (Lv.1)</option>
+<option value="41">[[DGB]] Die Gummibären Bande (Lv.1)</option>
+<option value="67">[ESP] ESPAÑA (Lv.1)</option>
+<option value="8">[GER] Germany (Lv.1)</option>
+<option value="70">[GMC] GOLDEN MEDAL CLAN (Lv.1)</option>
+<option value="18">[HP] HolyPalije (Lv.1)</option>
+<option value="85">[PRO] IMPERIUM (Lv.6)</option>
+<option value="13">[®ƒ] JustRed®Flag (Lv.15)</option>
+<option value="48">[®ƒ²] JustRed®Flag (Lv.1)</option>
+<option value="42">[187] Kirche (Lv.1)</option>
+<option value="83">[KRD] KurdishEmpire (Lv.1)</option>
+<option value="43">[ES™] Legio Invicta (Lv.1)</option>
+<option value="46">[RU2] LOS RUDOS (Lv.1)</option>
+<option value="61">[(÷)] Löwenrudel (Lv.1)</option>
+<option value="72">[OGS] OldSchoolGuys (Lv.1)</option>
+<option value="73">[OMA] One Man Army (Lv.1)</option>
+<option value="79">[0MG] Only for Guys (Lv.1)</option>
+<option value="51">[300] ONLY WAR (Lv.14)</option>
+<option value="76">[300] ONLY WAR 2 (Lv.1)</option>
+<option value="65">[AV] PeoplePPwhentheyCme (Lv.1)</option>
+<option value="62">[PVE] PLAYER VS NPC (Lv.1)</option>
+<option value="44">[PvE] Player vs. Environment (Lv.1)</option>
+<option value="26">[PT™] Portugal Team (Lv.1)</option>
+<option value="45">[ROf] RomanianFighters (Lv.1)</option>
+<option value="68">[S-F] Schattenfront (Lv.1)</option>
+<option value="71">[SK] Schwarzkopf (Lv.1)</option>
+<option value="53">[Wik] WIkiclan (Lv.1)</option>
+<option value="21">[ΞİB] ΞFSΛNΞ İZ BIRΛKΛNLΛR (Lv.1)</option>
+<option value="84">[༺PLH༻] ༺⚔ Poland Hussars ⚔༻ (Lv.1)</option>
+<option value="88">[★HR★] ★ HEROES ★ (Lv.1)</option>
+<option value="80">[Sʜᴅᴡ] 彡[Sʜᴀᴅᴏᴡ Lᴇɢɪᴏɴ]彡 (Lv.1)</option>
+</select>
+</div>
+<div class="clan-tabs">
+<a class="clan-tab" onclick="openClanDetails('own')">ÜBERSICHT</a>
+<a class="clan-tab" onclick="openMembersModal()">MITGLIEDER</a>
+<a class="clan-tab" onclick="openManagement()" title="">VERWALTUNG</a>
+</div>
+</div>
+<div class="clan-content-wrapper">
+<div class="clan-col-left">
+<div class="clan-header-red">CLAN-INFOS UND BEITRETEN:</div>
+<div class="clan-inner-box">
+<div id="clan-info-text">Wähle oben einen Clan, um Dir Informationen zum Clan anzeigen zu lassen und um Dich zu bewerben.</div>
+</div>
+<div class="btn-bar">
+<button class="btn-gold" id="btn-clan-details" onclick="openClanDetails('selected')" style="background: rgba(0, 0, 0, 0.35); color: rgb(154, 136, 120); border-color: rgba(201, 169, 98, 0.22); cursor: default;" type="button">CLAN DETAILS</button>
+<button class="btn-gold" id="btn-clan-apply" onclick="openApplyModal()" style="background: rgba(0, 0, 0, 0.35); color: rgb(154, 136, 120); border-color: rgba(201, 169, 98, 0.22); cursor: default;" type="button">BEI CLAN BEWERBEN</button>
+</div>
+</div>
+<div class="clan-col-right">
+<div class="clan-header-red">EIGENEN CLAN GRÜNDEN:</div>
+<div class="clan-inner-box">
+<div style="margin-bottom:10px;">Wenn Du keinem bestehenden Clan beitreten möchtest, kannst Du hier Deinen eigenen Clan gründen. Die Gründung eines neuen Clans kostet <span class="kata-stat-val">200.000 Silber!</span></div>
+<form method="POST">
+<input name="action" type="hidden" value="create_clan"/>
+<div class="form-row"><div class="form-label">Clanname:</div><input class="form-input" maxlength="30" name="clan_name" required="" type="text"/><div class="form-label" style="width:60px; text-align:right; padding-right:5px;">Clankürzel:</div><input class="form-input" maxlength="5" name="clan_tag" required="" style="width:50px; flex:none;" type="text"/></div>
+<div class="form-row"><div class="form-label">Webseite:</div><input class="form-input" name="clan_web" type="text"/></div>
+<div class="form-label">Clan-Text:</div><textarea class="form-textarea" name="clan_text"></textarea>
+<button class="btn-gold" onclick="return kataGuardClanCreateClick(event);" style="width:100%;" type="submit">JETZT EINEN CLAN GRÜNDEN</button>
+</form>
+</div>
+</div>
+</div>
+</div>
+<div class="modal-overlay" id="clan-detail-modal"><div class="modal-box"><div class="modal-title" id="modal-clan-name">CLAN DETAILS</div><div class="modal-content"><div class="modal-row"><span>Gründer:</span> <span id="modal-clan-founder" style="color:#5a3b1a;"></span></div><div class="modal-row"><span>Mitglieder:</span> <span id="modal-clan-members" style="color:#fff;"></span></div><div class="modal-row"><span>Webseite:</span> <span id="modal-clan-web" style="color:#888;"></span></div><div style="margin-top:10px; color:#d4a574;">Beschreibung:</div><div id="modal-clan-desc" style="background:#221100; padding:5px; border:1px solid #553311; height:80px; overflow-y:auto; color:#aaa;"></div></div><button class="modal-close-btn" onclick="closeModal('clan-detail-modal')">SCHLIESSEN</button></div></div>
+<div class="modal-overlay" id="fight-detail-modal">
+<div class="battle-report-frame">
+<div class="battle-report-inner">
+<div class="battle-report-title">Kampfbericht</div>
+<div aria-live="polite" class="battle-report-log" id="fight-detail-log"></div>
+<button class="br-confirm-btn" onclick="closeModal('fight-detail-modal')" type="button">BESTÄTIGEN</button>
+</div>
+</div>
+</div>
+<div class="modal-overlay" id="clan-rejoin-lock-modal" style="display:none;"><div class="modal-box"><div class="modal-title">Clan-Sperre</div><div class="modal-content">Du kannst erst in weniger als eine Minute einem neuen Clan beitreten oder selbst einen Clan gründen.</div><button class="modal-close-btn" onclick="closeModal('clan-rejoin-lock-modal')" type="button">SCHLIESSEN</button></div></div>
+<div class="modal-overlay" id="clan-apply-modal"><div class="modal-box"><div class="modal-title">BEWERBUNG SCHREIBEN</div><div class="modal-content"><div style="margin-bottom:10px;">Bewerbung an Clan: <span id="apply-clan-name" style="color:#c9a962; font-weight:bold;"></span></div><form method="POST"><input name="action" type="hidden" value="apply_to_clan"/><input id="apply-clan-id" name="clan_id" type="hidden"/><textarea name="application_text" placeholder="Warum möchtest du beitreten?" style="width:100%; height:100px; background:#dcc89b; border:1px solid #000; color:#1a1008; font-family:'Verdana'; font-size:11px;"></textarea><div style="margin-top:15px; display:flex; justify-content:center; gap:10px;"><button class="modal-close-btn" style="background:linear-gradient(#006400, #003300); border-color:#0f0; color:#fff;" type="submit">SENDEN</button><button class="modal-close-btn" onclick="closeModal('clan-apply-modal')" type="button">ABBRECHEN</button></div></form></div></div></div>
+<div class="modal-overlay" id="clan-members-modal"><div class="modal-box" style="width:500px;"><div class="modal-title" id="modal-members-title">MITGLIEDER</div><div class="modal-content" id="modal-members-content" style="height:250px; overflow-y:auto;"></div><button class="modal-close-btn" onclick="closeModal('clan-members-modal')">SCHLIESSEN</button></div></div>
+<div class="modal-overlay" id="clan-pinboard-modal">
+<div class="modal-box" style="width:500px;">
+<div class="modal-title">CLAN NACHRICHTEN (PINNWAND)</div>
+<div class="modal-content">
+<div style="height:200px; overflow-y:auto; background:#110a05; padding:5px; margin-bottom:10px; border:1px solid #332211;">
+<div style="color:#555; text-align:center;">Keine Nachrichten vorhanden.</div>
+</div>
+<form method="POST" style="display:flex; gap:5px;">
+<input name="action" type="hidden" value="post_pin"/>
+<input maxlength="250" name="pin_text" placeholder="Nachricht an den Clan..." style="flex:1; background:rgba(8,14,22,0.9); border:1px solid rgba(197,212,232,0.28); padding:3px;" type="text"/>
+<button class="btn-small" style="width:auto;" type="submit">SENDEN</button>
+</form>
+</div>
+<button class="modal-close-btn" onclick="closeModal('clan-pinboard-modal')">SCHLIESSEN</button>
+</div>
+</div>
+<div class="modal-overlay kata-clan-mgmt-overlay" id="clan-management-modal">
+<div class="modal-box kata-clan-mgmt-box">
+<div class="modal-title kata-clan-mgmt-title">CLAN VERWALTUNG</div>
+<div class="modal-content kata-clan-mgmt-content">
+<div class="kata-mgmt-footer">
+<form clan="" class="kata-mgmt-footer-form" den="" du="" method="POST" onsubmit="return confirm(" verlassen?");"="" willst="" wirklich="">
+<input name="action" type="hidden" value="leave_clan"/>
+<button class="btn-small kata-mgmt-btn kata-mgmt-btn--leave" type="submit">CLAN VERLASSEN</button>
+</form>
+</div>
+</div>
+<button class="modal-close-btn" onclick="closeModal('clan-management-modal')">SCHLIESSEN</button>
+</div>
+</div>
+<div class="modal-overlay" id="username-change-modal" style="display:none;">
+<div class="modal-box" style="width:450px; max-width:95vw; text-align:center;">
+<div class="modal-title">USERNAME ÄNDERN</div>
+<div class="modal-content">
+<div style="color:#888; font-size:10px; margin-bottom:8px; line-height:1.45;">
+                Nur alle 30 Tage möglich.<br/>
+                Kosten: 350.000 Gold · A–Z, a–z, 0–9, _, 亗, ꧁, ꧂ · 3–20 Zeichen<br/>
+                Dein Gold: 4.537            </div>
+<form action="/index.php?page=katakomben&amp;view=settings" method="POST" style="display:flex; flex-direction:column; gap:10px; align-items:stretch;">
+<input name="page" type="hidden" value="katakomben"/>
+<input name="view" type="hidden" value="settings"/>
+<input name="action" type="hidden" value="change_username"/>
+<input id="username-change-input" maxlength="20" name="new_username" pattern="[A-Za-z0-9_亗꧁꧂]{3,20}" placeholder="Neuer Username" style="background:rgba(8,14,22,0.9); border:1px solid rgba(197,212,232,0.28); padding:8px; text-align:center; font-family:Verdana; color:#d8e2ee;" title="A–Z, a–z, 0–9, Unterstrich sowie 亗 ꧁ ꧂" type="text"/>
+<div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:5px;">
+<button class="modal-btn confirm" style="background:linear-gradient(#d4a574,#8a6e26); border-color:#fff; color:#d8e2ee; min-width:140px;" type="submit">
+                        OK                        (350.000 Gold)
+                    </button>
+<button class="modal-close-btn" onclick="closeModal('username-change-modal')" style="min-width:140px;" type="button">
+                        Abbrechen                    </button>
+</div>
+</form>
+</div>
+</div>
+</div>
+<div class="modal-overlay" id="intro-modal" style="display: none; z-index: 10001;">
+<div class="modal-box intro-box">
+<div class="modal-title">WILLKOMMEN IN DEN KATAKOMBEN</div>
+<div class="intro-text">
+<p>Ein Ort der Gemeinschaft und des Wettbewerbs! Hier findest du:</p>
+<div class="img-example">
+<img alt="" class="kata-intro-preview" decoding="async" loading="lazy" src="/captured/assets/047b23d382ff7f3ae100b972.jpg"/>
+<p class="intro-img-caption">Dein Profil &amp; Clan</p>
+</div>
+<ul>
+<li><strong>Profilverwaltung:</strong>  Ändere deinen Avatar, verfasse einen Profiltext oder passe deine Einstellungen an.</li>
+<li><strong>Clan-Wesen:</strong>  Gründe einen eigenen Clan oder tritt einer bestehenden Gemeinschaft bei.</li>
+<li><strong>Kampfhistorie:</strong>  Behalte deine Siege und Niederlagen im Blick und analysiere deine vergangenen Kämpfe.</li>
+</ul>
+<p class="intro-footer-text">Stärke durch Zusammenhalt!</p>
+</div>
+<div class="modal-btn-group" style="flex-direction:column; align-items:center;">
+<button class="modal-btn confirm" onclick="closeIntro()">VERSTANDEN</button>
+<div class="checkbox-container">
+<input id="dontShowIntroAgain" type="checkbox"/>
+<label for="dontShowIntroAgain">Nicht mehr anzeigen</label>
+</div>
+</div>
+</div>
+</div>
+<script>
+    // INTRO MODAL LOGIC
+    function checkIntro() {
+        if (!localStorage.getItem('hide_katakomben_intro')) {
+            document.getElementById('intro-modal').style.display = 'flex';
+        }
+    }
+
+    function closeIntro() {
+        var checkbox = document.getElementById('dontShowIntroAgain');
+        if (checkbox && checkbox.checked) {
+            localStorage.setItem('hide_katakomben_intro', 'true');
+        }
+        document.getElementById('intro-modal').style.display = 'none';
+    }
+
+    // Start beim Laden
+    document.addEventListener("DOMContentLoaded", function() {
+                checkIntro();
+            });
+</script>
+</div><!-- #main-frame -->
+</div><!-- #game-wrapper -->
+</div>
+<script>
+(function () {
+    function readContentScale() {
+        var v = getComputedStyle(document.documentElement).getPropertyValue('--lager-content-scale');
+        var n = parseFloat(String(v).trim());
+        return (isNaN(n) || n <= 0) ? 1 : n;
+    }
+
+    function makeFrontLayerSync(config) {
+        var orig = {
+            parent: null,
+            next: null,
+            spacer: null,
+            offsetWidth: 0,
+            offsetHeight: 0
+        };
+
+        function captureLayoutSize(panel, slot) {
+            if (orig.offsetWidth > 0 || panel.parentElement === slot) {
+                return;
+            }
+            orig.offsetWidth = Math.max(panel.offsetWidth, 1);
+            orig.offsetHeight = Math.max(panel.offsetHeight, 1);
+        }
+
+        function applyPanelWidth(panel, slot) {
+            if (!config.preservePanelWidth || orig.offsetWidth <= 0) {
+                return;
+            }
+            var cs = readContentScale();
+            var w = Math.max(Math.round(orig.offsetWidth * cs), 1);
+            slot.style.width = w + 'px';
+            panel.style.width = w + 'px';
+            panel.style.maxWidth = w + 'px';
+        }
+
+        return function syncFrontLayer() {
+            var panel = document.getElementById(config.panelId);
+            var slot = document.getElementById(config.slotId);
+            if (!panel || !slot) {
+                return;
+            }
+
+            var onTop = document.body.classList.contains(config.bodyClass);
+
+            if (!onTop) {
+                if (orig.parent && panel.parentElement === slot) {
+                    if (orig.next) {
+                        orig.parent.insertBefore(panel, orig.next);
+                    } else {
+                        orig.parent.appendChild(panel);
+                    }
+                }
+                if (orig.spacer && orig.spacer.parentNode) {
+                    orig.spacer.parentNode.removeChild(orig.spacer);
+                    orig.spacer = null;
+                }
+                slot.style.left = '';
+                slot.style.top = '';
+                slot.style.width = '';
+                panel.style.width = '';
+                panel.style.maxWidth = '';
+                orig.offsetWidth = 0;
+                orig.offsetHeight = 0;
+                return;
+            }
+
+            if (!orig.parent) {
+                orig.parent = panel.parentElement;
+                orig.next = panel.nextElementSibling;
+            }
+
+            captureLayoutSize(panel, slot);
+
+            if (!orig.spacer && orig.parent && orig.offsetWidth > 0) {
+                var cs0 = readContentScale();
+                orig.spacer = document.createElement('div');
+                orig.spacer.id = config.spacerId;
+                orig.spacer.setAttribute('aria-hidden', 'true');
+                if (config.spacerClass) {
+                    orig.spacer.className = config.spacerClass;
+                }
+                orig.spacer.style.width = Math.max(Math.round(orig.offsetWidth * cs0), 1) + 'px';
+                orig.spacer.style.minHeight = orig.offsetHeight + 'px';
+                orig.parent.insertBefore(orig.spacer, panel);
+            }
+
+            if (panel.parentElement !== slot) {
+                slot.appendChild(panel);
+            }
+
+            applyPanelWidth(panel, slot);
+
+            if (orig.spacer) {
+                var anchor = orig.spacer.getBoundingClientRect();
+                var left = anchor.left;
+                var top = anchor.top;
+                if (document.documentElement.classList.contains('lager-ui-fit')) {
+                    var fitBody = document.body.getBoundingClientRect();
+                    var fitCs = getComputedStyle(document.documentElement);
+                    var fitSx = parseFloat(fitCs.getPropertyValue('--lager-ui-sx')) || 1;
+                    var fitSy = parseFloat(fitCs.getPropertyValue('--lager-ui-sy')) || 1;
+                    if (fitSx > 0) left = (anchor.left - fitBody.left) / fitSx;
+                    if (fitSy > 0) top = (anchor.top - fitBody.top) / fitSy;
+                }
+                slot.style.left = left + 'px';
+                slot.style.top = top + 'px';
+            }
+        };
+    }
+
+    window.syncLagerRightColFront = makeFrontLayerSync({
+        panelId: 'right-col',
+        slotId: 'lager-right-col-front',
+        spacerId: 'lager-right-col-spacer',
+        bodyClass: 'lager-right-col-on-top'
+    });
+
+    window.syncLagerTopHeaderFront = makeFrontLayerSync({
+        panelId: 'top-header',
+        slotId: 'lager-top-header-front',
+        spacerId: 'lager-top-header-spacer',
+        bodyClass: 'lager-top-header-on-top',
+        preservePanelWidth: true
+    });
+
+    function syncAllFrontLayers() {
+        window.syncLagerRightColFront();
+        window.syncLagerTopHeaderFront();
+    }
+
+    function bootFrontLayers() {
+        syncAllFrontLayers();
+        window.addEventListener('resize', syncAllFrontLayers);
+        window.addEventListener('load', syncAllFrontLayers);
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', bootFrontLayers);
+    } else {
+        bootFrontLayers();
+    }
+})();
+</script>
+<div aria-labelledby="lager-msg-modal-title" aria-modal="true" class="lager-msg-modal" id="lager-msg-modal" role="dialog">
+<div class="lager-msg-modal-box">
+<div class="lager-msg-modal-head">
+<span id="lager-msg-modal-title">Nachrichten</span>
+<button class="lager-msg-modal-close" id="lager-msg-modal-close" type="button">X</button>
+</div>
+<iframe class="lager-msg-modal-frame" id="lager-msg-modal-frame" src="/captured/assets/97f9b10039b05e1af4a3c9b7.html" title="Nachrichten"></iframe>
+</div>
+</div>
+<script>
+(function () {
+    var modal = document.getElementById('lager-msg-modal');
+    var frame = document.getElementById('lager-msg-modal-frame');
+    var titleEl = document.getElementById('lager-msg-modal-title');
+    var closeBtn = document.getElementById('lager-msg-modal-close');
+    var defaultTitle = "Nachrichten";
+    var helpTitle = "Hilfe";
+    var opened = false;
+    var reloadOnClose = false;
+
+    function isHilfeUrl(url) {
+        return /(?:\?|&)page=hilfe(?:&|#|$)/.test(String(url || ''));
+    }
+
+    function openLagerMsgModal(url, title) {
+        if (!modal || !frame) return;
+        var href = url || '?page=nachrichten';
+        var help = isHilfeUrl(href);
+        if (titleEl) titleEl.textContent = title || (help ? helpTitle : defaultTitle);
+        frame.title = titleEl ? titleEl.textContent : (help ? helpTitle : defaultTitle);
+        frame.src = href;
+        document.body.classList.add('lager-msg-modal-open');
+        opened = true;
+        reloadOnClose = !help;
+    }
+
+    function closeLagerMsgModal() {
+        if (!modal || !frame) return;
+        document.body.classList.remove('lager-msg-modal-open');
+        frame.src = 'about:blank';
+        if (opened && reloadOnClose) {
+            opened = false;
+            location.reload();
+            return;
+        }
+        opened = false;
+        reloadOnClose = false;
+    }
+
+    window.openLagerMsgModal = openLagerMsgModal;
+    window.closeLagerMsgModal = closeLagerMsgModal;
+    window.openPopup = function (url, title) { openLagerMsgModal(url, title); };
+    window.closePopup = closeLagerMsgModal;
+
+    if (closeBtn) closeBtn.addEventListener('click', closeLagerMsgModal);
+    if (modal) {
+        modal.addEventListener('click', function (e) {
+            if (e.target === modal) closeLagerMsgModal();
+        });
+    }
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && document.body.classList.contains('lager-msg-modal-open')) {
+            closeLagerMsgModal();
+        }
+    });
+    document.addEventListener('click', function (e) {
+        var a = e.target.closest('a[href*="page=nachrichten"], a[href*="page=hilfe"]');
+        if (!a || a.target === '_blank') return;
+        e.preventDefault();
+        var href = a.getAttribute('href') || '';
+        openLagerMsgModal(href, isHilfeUrl(href) ? helpTitle : defaultTitle);
+    });
+})();
+</script>
+<div class="alloy-info-overlay" hidden="" id="weapon-info-modal">
+<div aria-labelledby="weapon-info-title" aria-modal="true" class="alloy-info-box" role="dialog">
+<div class="alloy-info-head">
+<span id="weapon-info-title"></span>
+<button class="alloy-info-close" id="weapon-info-close" type="button">×</button>
+</div>
+<div class="alloy-info-split">
+<div class="alloy-info-video-col">
+<img alt="" id="weapon-info-img"/>
+</div>
+<div class="alloy-info-desc-col" id="weapon-info-desc"></div>
+</div>
+</div>
+</div>
+<script>
+(function () {
+    var overlay = document.getElementById('weapon-info-modal');
+    var titleEl = document.getElementById('weapon-info-title');
+    var descEl = document.getElementById('weapon-info-desc');
+    var imgEl = document.getElementById('weapon-info-img');
+    var closeBtn = document.getElementById('weapon-info-close');
+    if (!overlay) return;
+
+    function closeWeaponInfo() {
+        overlay.hidden = true;
+        overlay.classList.remove('is-open');
+        if (imgEl) {
+            imgEl.removeAttribute('src');
+            imgEl.alt = '';
+        }
+    }
+
+    function openWeaponInfo(btn) {
+        if (!btn) return;
+        if (titleEl) titleEl.textContent = btn.getAttribute('data-weapon-title') || '';
+        if (descEl) descEl.textContent = btn.getAttribute('data-weapon-desc') || '';
+        var src = btn.getAttribute('data-weapon-img') || '';
+        if (imgEl) {
+            imgEl.style.display = src ? '' : 'none';
+            if (src) {
+                imgEl.src = src;
+                imgEl.alt = btn.getAttribute('data-weapon-title') || '';
+            }
+        }
+        overlay.hidden = false;
+        overlay.classList.add('is-open');
+    }
+
+    document.addEventListener('click', function (ev) {
+        var btn = ev.target.closest('.weapon-info-open');
+        if (!btn) return;
+        ev.preventDefault();
+        ev.stopPropagation();
+        openWeaponInfo(btn);
+    });
+    if (closeBtn) closeBtn.addEventListener('click', closeWeaponInfo);
+    overlay.addEventListener('click', function (ev) {
+        if (ev.target === overlay) closeWeaponInfo();
+    });
+    document.addEventListener('keydown', function (ev) {
+        if (ev.key === 'Escape' && overlay.classList.contains('is-open')) closeWeaponInfo();
+    });
+})();
+</script>
+<div class="lager-ui-dialog-overlay" id="lager-ui-dialog"><div aria-modal="true" class="lager-ui-dialog-box" role="dialog"><div class="lager-ui-dialog-head" id="lager-ui-dialog-title"></div><div class="lager-ui-dialog-body" id="lager-ui-dialog-msg"></div><input class="lager-ui-dialog-input" id="lager-ui-dialog-input" style="display:none" type="text"/><div class="lager-ui-dialog-actions"><button class="lager-ui-dialog-btn" id="lager-ui-dialog-cancel" type="button"></button><button class="lager-ui-dialog-btn" id="lager-ui-dialog-ok" type="button"></button></div></div></div></body><div id="detach-button-host" style="top: -17px; left: 1236px;"><template shadowrootmode="open"><style type="text/css">
+        :host {
+          --opera-video-toolbar-button-color: #0199FF;
+          --opera-video-toolbar-custom-button-background:
+            linear-gradient(rgba(103,105,105,0.5), rgba(68,70,71,0.5));
+          --opera-video-toolbar-custom-button-background-hovered:
+            linear-gradient(rgba(103,105,105,0.75), rgba(68,70,71,0.75));
+          
+      --opera-video-toolbar-button-color: #5021FF;
+      --opera-video-toolbar-dialog-shadow-color: rgba(80, 33, 255, 0.48);
+      --opera-video-toolbar-dialog-bg-color-dark: rgba(80, 33, 255, 0.12);
+      --opera-video-toolbar-dialog-bg-color-light: #5021FF;
+      --opera-video-toolbar-dialog-text-color-dark: #5021FF;
+      --opera-video-toolbar-dialog-text-color-light: rgba(80, 33, 255, 0.12);
+      --opera-video-toolbar-dialog-icon-color: rgba(80, 33, 255, 0.12);
+      --opera-video-toolbar-dialog-cover-color: rgba(80, 33, 255, 0.12);
+      --opera-video-toolbar-dialog-border-color: #5021FF;
+      --opera-video-toolbar-rgx-button-overlay-background-color: rgba(103, 103, 103, 0.8);
+      --opera-video-toolbar-custom-button-active-border: none;
+      --opera-video-toolbar-custom-button-background: radial-gradient(#3B3C3D, #3B3C3D);
+      --opera-video-toolbar-custom-button-background-hovered: radial-gradient(closest-side, #666667, #3B3C3D);
+      --opera-video-toolbar-custom-button-active-background: radial-gradient(closest-side, #5021FF, #5021FF);
+      --opera-video-toolbar-custom-button-active-background-hovered: radial-gradient(closest-side, #7651FF, #5021FF);
+    ;
+          font-family: system-ui;
+          min-height: 44px;
+          overflow: visible;
+          pointer-events: none;
+          position: fixed;
+          top: 0;
+          width: 68px;
+          z-index: 1;
+        }
+
+        .container {
+          clip: rect(0px, 10000px, 10043px, 0px);
+          position: absolute;
+          height: 44px;
+        }
+
+        .container:has(.rgx-button-wrapper) {
+          clip: rect(0px, 10000px, 10043px, -120px);
+        }
+
+        .button-container {
+          box-sizing: border-box;
+          display: flex;
+          justify-content: space-around;
+          height: 32px;
+          pointer-events: none;
+          position: absolute;
+          text-align: center;
+          top: -32px;
+          transition: top .3s;
+          font-family: system-ui;
+      }
+
+      .custom-button-wrapper {
+        box-sizing: border-box;
+        overflow: visible;
+        pointer-events: none;
+        position: relative;
+      }
+
+      .custom-button {
+        background: var(--opera-video-toolbar-custom-button-background);
+        border-radius: var(--opera-video-toolbar-custom-button-border-radius,
+          16px);
+        font-size: 0px;
+        line-height: 32px;
+        pointer-events: initial;
+        white-space: nowrap;
+        margin: 0 2px;
+        height: 32px;
+      }
+
+      .custom-button:hover {
+        background: var(--opera-video-toolbar-custom-button-background-hovered);
+      }
+
+      .custom-button[active] {
+        background: var(--opera-video-toolbar-custom-button-active-background);
+      }
+
+      .custom-button[active]:hover {
+        background:
+          var(--opera-video-toolbar-custom-button-active-background-hovered);
+      }
+
+      .custom-button-contents {
+        align-items: center;
+        display: inline-flex;
+        height: 32px;
+        justify-content: center;
+        pointer-events: none;
+        vertical-align: middle;
+      }
+
+      .custom-button-image {
+        width: 32px;
+      }
+
+      .custom-button-image .image {
+        background-repeat: no-repeat;
+        background-position: center left;
+        height: 16px;
+        width: 20px;
+      }
+
+      .custom-button-text {
+        color: white;
+        display: inline-block;
+        font-size: 11px;
+        font-weight: 400;
+        line-height: 30px;
+        max-width: 0px;
+        opacity: 0;
+        overflow: hidden;
+        padding: 0;
+        text-align: start;
+        transition: all .2s;
+        user-select: none;
+      }
+
+      .custom-button-popout {
+        padding: 10px;
+        background: white;
+        height: fit-content;
+        width: fit-content;
+      }
+
+      .custom-button-text[enabled] {
+        max-width: 999px;
+        opacity: 1;
+        padding: 0 10px 0 0;
+        transition: all .2s;
+      }
+
+      .custom-button[active][hovered] .custom-button-image .image:not(.animating) {
+        background-image: -webkit-image-set(
+            url(chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/icon_close_1x.png) 1x,
+            url(chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/icon_close_2x.png) 2x
+        ) !important;
+        background-position: center;
+      }
+
+      .custom-button[inactive] {
+        background: linear-gradient(rgba(103,105,105,0.25),
+                                    rgba(68,70,71,0.25)) !important;
+      }
+
+      .custom-button[inactive] .custom-button-contents {
+        opacity: 0.25;
+      }
+
+      .custom-button[disabled] {
+        display: none;
+      }
+
+      .button-container.visible,
+      .underwave .button-container {
+        top: 12px;
+      }
+
+      .hidden {
+        display: none;
+      }
+
+      .button-container.hide {
+        visibility: hidden;
+      }
+
+      .underwave .button-container {
+        opacity: 0;
+        transition: opacity 150ms cubic-bezier(0.82, 0.005, 1, 0.06);
+      }
+
+      .underwave .button-container.visible {
+        opacity: 1;
+        pointer-events: initial;
+      }
+    </style><style type="text/css">
+      .hint {
+          background-color: #f7f9fa;
+          border: solid 1px #c8cbcc;
+          border-radius: 4px;
+          box-shadow: 0 2px 24px 0 rgba(0, 0, 0, .16);
+          padding: 12px 40px 12px 16px;
+          pointer-events: initial;
+          position: absolute;
+          width: 290px;
+          z-index: 2;
+        }
+
+        .hint::after {
+          border-color: #c8cbcc;
+          border-style: solid;
+          border-width: 1px 0 0 1px;;
+          background-color: #f7f9fa;
+          background-clip: content-box;
+          height: 9px;
+          content: '';
+          display: block;
+          width: 9px;
+          position: absolute;
+          transform: rotate(-45deg);
+          z-index: -1;
+        }
+
+        .hint::after {
+          left: -6px;
+          top: 14px;
+        }
+
+        .hint.to-bottom::after {
+          bottom: 14px;
+          top: auto;
+        }
+
+        .hint .hint-title {
+          font-size: 14px;
+          font-weight: 500;
+        }
+
+        .hint .font-label {
+          margin-bottom: 0;
+          font-size: 13px;
+        }
+
+        .hint .font-label + .button {
+          margin-top: 13px;
+        }
+
+        .hint + .tooltip {
+          display: none;
+        }
+
+        .hint-close {
+          background: url(chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/close.svg) no-repeat center;
+          height: 24px;
+          position: absolute;
+          top: 5px;
+          right: 5px;
+          width: 24px;
+        }
+
+        .hint-close:hover {
+          background-image: url(chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/close_hover_round.svg);
+        }
+    </style><style type="text/css">
+        #video-detach-button .custom-button-image .image {
+          background-image: url(
+            chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/icon_popout.svg
+          );
+          height: 16px;
+          width: 16px;
+        }
+      </style><style type="text/css">
+      #send-by-qrcode-button .custom-button-image .image {
+        background-image: -webkit-image-set(
+            url(chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/video_to_phone.svg) 1x,
+            url(chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/video_to_phone.svg) 2x
+        );
+      }
+    </style><style type="text/css">
+      .rgx-button-wrapper {
+        height: 32px;
+        padding: 0 4px;
+        pointer-events: initial;
+        position: relative;
+        white-space: nowrap;
+        width: 32px;
+      }
+
+      .rgx-button-wrapper[disabled] {
+        display: none;
+      }
+
+      .rgx-button-overlay {
+        align-items: center;
+        background: transparent;
+        border-radius: 20px;
+        display: flex;
+        gap: 4px;
+        left: 0;
+        padding: 4px;
+        position: absolute;
+        overflow: hidden;
+        top: -4px;
+        width: 32px;
+        z-index: 1;
+      }
+
+      @keyframes rgx-long-hover {
+        to {
+         background: var(--opera-video-toolbar-rgx-button-overlay-background-color);
+         width: fit-content;
+         backdrop-filter: blur(25px);
+        }
+      }
+
+      .rgx-button-wrapper:has(.enabled-button[active]):hover .rgx-button-overlay {
+        animation: rgx-long-hover 0.2s ease-in-out 0.5s forwards;
+      }
+
+      .rgx-button-overlay:has(.enabled-button[exploding]) {
+        background: var(--opera-video-toolbar-rgx-button-overlay-background-color);
+        overflow: visible;
+        width: fit-content;
+        backdrop-filter: blur(25px);
+       }
+
+      .rgx-button-overlay:has(.rgx-button-text[disabled]):has(.compare-button[disabled]) {
+        background: none;
+      }
+
+      .rgx-button-text {
+        color: #fff;
+        font-family: system-ui;
+        font-size: 11px;
+        font-weight: 400;
+        opacity: 0;
+        padding: 0 6px 0 3px;
+        transition: opacity 0.3s ease-in-out 0.6s;
+        user-select: none;
+      }
+
+      .rgx-button-wrapper:hover .rgx-button-text {
+        opacity: 1;
+      }
+
+      .rgx-button-text[disabled] {
+        display: none;
+      }
+
+      .rgx-button {
+        border-radius: 50%;
+        height: 32px;
+        pointer-events: initial;
+        position: relative;
+        user-select: none;
+        width: 32px;
+      }
+
+      .rgx-button:focus {
+        outline: 0;
+      }
+
+      .rgx-button-text:not([disabled]) + .rgx-button.compare-button {
+         margin-left: -4px;
+      }
+
+      .rgx-button[disabled] {
+        display: none;
+        pointer-events: none;
+      }
+
+      .rgx-button .image {
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: auto;
+        border-radius: 50%;
+        box-sizing: border-box;
+        height: 32px;
+        width: 32px;
+      }
+
+      .rgx-button[active] .image::after {
+        content: '';
+        background-position: center, left;
+        background-repeat: no-repeat;
+        background-size: auto;
+        border-radius: 50%;
+        position: absolute;
+        top: 1px;
+        left: 0;
+        height: 30px;
+        width: 32px;
+      }
+
+
+      .rgx-button.enabled-button .image {
+        background-image: url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/lucid.svg"),
+          var(--opera-video-toolbar-custom-button-background);
+      }
+
+      .rgx-button.enabled-button:hover .image {
+        background-image: url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/lucid.svg"),
+          var(--opera-video-toolbar-custom-button-background-hovered);
+      }
+
+      .rgx-button.enabled-button[active] .image {
+        background-image: url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/lucid.svg"),
+          var(--opera-video-toolbar-custom-button-active-background);
+      }
+
+      .rgx-button.enabled-button[active]:hover .image {
+        background-image: url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/lucid.svg"),
+          var(--opera-video-toolbar-custom-button-active-background-hovered);
+      }
+
+      
+
+      .rgx-button.compare-button {
+        opacity: 0;
+        transition: opacity 0.3s ease-in-out 0.6s;
+      }
+
+      .rgx-button-wrapper:hover .rgx-button.compare-button {
+        opacity: 1;
+      }
+
+      .rgx-button.compare-button .image {
+        background-image: url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/lucid_compare.svg"),
+          var(--opera-video-toolbar-custom-button-background);
+      }
+
+      .rgx-button.compare-button:hover .image {
+        background-image: url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/lucid_compare.svg"),
+          var(--opera-video-toolbar-custom-button-background-hovered);
+      }
+
+      .rgx-button.compare-button[active] .image {
+        background-image: url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/lucid_compare.svg"),
+          var(--opera-video-toolbar-custom-button-active-background);
+      }
+
+      .rgx-button.compare-button[active]:hover .image {
+        background-image: url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/lucid_compare.svg"),
+          var(--opera-video-toolbar-custom-button-active-background-hovered);
+      }
+
+      /* Click animation: Explosion effect */
+      .rgx-button.enabled-button::before,
+      .rgx-button.enabled-button::after {
+        background-repeat: no-repeat;
+        content: "";
+        display: none;
+        left: -20%;
+        width: 140%;
+        height: 100%;
+        position: absolute;
+        z-index: -1000;
+        transition: all ease-in-out 0.5s;
+      }
+
+      .rgx-button.enabled-button::before {
+        top: -75%;
+        background-image: url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg");
+        background-size: 7px, 9px, 6px, 11px, 10px, 7px, 9px, 7px, 10px;
+      }
+
+      .rgx-button.enabled-button::after {
+        bottom: -75%;
+        background-image: url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg"),url("chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/star.svg");
+        background-size: 9px, 11px, 10px, 11px, 9px, 7px, 11px;
+      }
+
+      .rgx-button.enabled-button[exploding]::before {
+        display: block;
+        animation: topExplosion ease-out 0.75s forwards;
+      }
+
+      .rgx-button.enabled-button[exploding]::after {
+        display: block;
+        animation: bottomExplosion ease-out 0.75s forwards;
+      }
+
+      @keyframes topExplosion {
+        0% {
+          background-position: 20% 110%, 24% 110%, 39% 110%, 45% 110%, 50% 110%,
+                               58% 110%, 62% 110%, 70% 110%, 80% 110%;
+        }
+        50% {
+          background-position: 10% 80%, 14% 40%, 20% 50%, 40% 40%, 60% 45%,
+                               70% 55%, 80% 45%, 84% 50%, 90% 40%;
+        }
+        100% {
+          background-position: 0% 70%, 4% 10%, 1% 30%, 35% -10%, 70% 20%,
+                               82% 40%, 104% 40%, 110% 10%, 130% 20%;
+          background-size: 0, 0, 0, 0, 0, 0;
+        }
+      }
+
+      @keyframes bottomExplosion {
+        0% {
+          background-position: 20% -30%, 30% -10%, 55% -30%, 60% -30%, 65% -30%,
+                               70% -30%, 73% -20%;
+        }
+        50% {
+          background-position: 10% 80%, 20% 80%, 45% 60%, 60% 100%, 75% 70%,
+                               85% 60%, 95% 0%;
+        }
+        100% {
+          background-position: 0% 90%, 20% 90%, 45% 70%, 60% 110%, 75% 80%,
+                               95% 70%, 110% 10%;
+          background-size: 0, 0, 0, 0;
+        }
+      }
+    </style><style type="text/css">
+        #skip-button .custom-button-image .image {
+          background-image: url(
+            chrome-extension://hhckidpbkbmoeejbddojbdgidalionif/images/skip_button.svg
+          );
+          height: 16px;
+          width: 16px;
+        }
+      </style><div class="container"><div class="button-container"><div class="custom-button-wrapper"><div aria-label="Detach button" class="custom-button" disabled="" id="video-detach-button"><div class="custom-button-contents custom-button-image"><div class="image"></div></div><div class="custom-button-contents custom-button-text"></div></div></div><div class="custom-button-wrapper"><div aria-label="Send video to phone" class="custom-button" disabled="" id="send-by-qrcode-button"><div class="custom-button-contents custom-button-image"><div class="image"></div></div><div class="custom-button-contents custom-button-text"></div></div></div><div aria-label="Lucid Mode Button" class="rgx-button-wrapper" disabled=""><div class="rgx-button-overlay"><div active="" class="rgx-button enabled-button" id="lucid-mode-button"><div class="image"></div></div><div class="rgx-button-text" disabled="">Videooptimierung ein</div><div class="rgx-button compare-button"><div class="image"></div></div></div></div><div class="custom-button-wrapper"><div aria-label="Skip button" class="custom-button" id="skip-button"><div class="custom-button-contents custom-button-image"><div class="image"></div></div><div class="custom-button-contents custom-button-text"></div></div></div></div></div></template></div></html>

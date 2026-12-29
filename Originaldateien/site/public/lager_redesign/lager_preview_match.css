@@ -1,0 +1,658 @@
+body.page-lager #top-header {
+  overflow: visible !important;
+  min-height: 52px !important;
+}
+body.page-lager .header-logo-container {
+  height: auto !important;
+  overflow: visible !important;
+  top: 4px !important;
+  transform: translate(-50%, 0) !important;
+  pointer-events: none !important;
+}
+body.page-lager #header-logo-img {
+  width: 386px !important;
+  height: 162px !important;
+  max-width: none !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  filter: drop-shadow(0 0 10px rgba(201,162,39,0.75));
+}
+
+body.page-lager {
+  font-family: 'Cinzel', serif !important;
+  font-size: 11px !important;
+  color: var(--text-light) !important;
+  background-color: #0b0202 !important;
+  background-image:
+    radial-gradient(circle at 50% 30%, rgba(139, 10, 10, 0.4) 0%, rgba(0, 0, 0, 0.8) 85%),
+    linear-gradient(to right,
+      #000000 0%, #150202 4%, #350404 12%, #550707 20%,
+      #350404 28%, #150202 36%, #000000 40%, #150202 44%,
+      #350404 52%, #550707 60%, #350404 68%, #150202 76%, #000000 80%) !important;
+  background-size: 320px 100% !important;
+  background-attachment: fixed !important;
+  display: block !important;
+  align-items: stretch !important;
+  padding: 0 !important;
+}
+body.page-lager::before {
+  display: none !important;
+}
+
+body.page-lager .main-container {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  max-width: none !important;
+}
+body.page-lager .main-container > .status-bar,
+body.page-lager .main-container > .logo-area,
+body.page-lager .main-container > .nav-bar,
+body.page-lager .main-container > .footer,
+body.page-lager .beispiel-frame-corner {
+  display: none !important;
+}
+body.page-lager .content-area-lager {
+  padding: 0 !important;
+  background: transparent !important;
+  width: 100% !important;
+  max-width: 1040px !important;
+  margin: 0 auto !important;
+}
+
+body.page-lager #game-wrapper,
+body.page-lager .lager-redesign-root {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 10px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Holzrahmen — preview.php #main-frame (Position via layout_config unten) */
+body.page-lager #main-frame {
+  background-color: #1c0f08 !important;
+  background-image:
+    linear-gradient(180deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.15) 40%, rgba(0,0,0,0.6) 100%),
+    var(--lager-frame-bg-image) !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+  border: 6px solid #2b1509 !important;
+  border-image: linear-gradient(135deg, #4d260f 0%, #2b1509 100%) 6 !important;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.9), inset 0 0 20px rgba(0,0,0,0.9) !important;
+  padding: 10px !important;
+  border-radius: 0 !important;
+  overflow: visible !important;
+}
+body.page-lager #main-frame::before {
+  content: '' !important;
+  position: absolute !important;
+  inset: -2px !important;
+  border: 2px solid var(--gold-dim) !important;
+  pointer-events: none !important;
+  display: block !important;
+}
+
+body.page-lager #slots-row-container {
+  display: block !important;
+  flex-wrap: nowrap !important;
+  gap: 0 !important;
+  width: 100% !important;
+  position: relative !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+}
+/* Spalten-Position: layout_config.json (saved-layout-styles) — nicht Flex-Margins */
+body.page-lager .center-col {
+  display: contents !important;
+}
+body.page-lager #lager-switchable-center-col {
+  display: contents !important;
+}
+body.page-lager #left-col,
+body.page-lager #right-col,
+body.page-lager .left-col,
+body.page-lager .weapons-col.right-col {
+  flex: none !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 6px !important;
+  overflow: visible !important;
+}
+body.page-lager #gladiator-col {
+  display: flex !important;
+  flex-direction: column !important;
+  overflow: visible !important;
+}
+
+body.page-lager #gladiator-col.collapsed {
+  height: auto !important;
+  min-height: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+body.page-lager #gladiator-col.collapsed #gladiator-info-content {
+  max-height: 0 !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.page-lager #gladiator-col.collapsed .wood-header {
+  margin-bottom: 0 !important;
+}
+
+body.page-lager #gladiator-col.collapsed .training-box {
+  display: none !important;
+}
+
+body.page-lager .weapon-hotbar-panel,
+body.page-lager .weapon-hotbar-assign-wrap,
+body.page-lager .weapon-hotbar-badge {
+  display: none !important;
+}
+
+body.page-lager .lager-buy-poison-hidden {
+  display: none !important;
+}
+
+/* lager_live_extras .lager-glory-theme Konflikte neutralisieren */
+body.page-lager .lager-glory-theme .slot-card.item-card {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: stretch !important;
+  gap: 0 !important;
+  padding: 0 !important;
+  margin-bottom: 0 !important;
+  background: linear-gradient(135deg, #1a0d07 0%, #0c0503 100%) !important;
+  border: 1px solid #3a2010 !important;
+  border-left: 3px solid var(--gold-dim) !important;
+  box-shadow: inset 0 0 8px rgba(0,0,0,0.8), 0 2px 6px rgba(0,0,0,0.7) !important;
+  border-radius: 2px !important;
+  min-height: 88px !important;
+  overflow: hidden !important;
+}
+body.page-lager .lager-glory-theme .slot-card.item-card.slot-card--empty {
+  min-height: 88px !important;
+  opacity: 0.35;
+  pointer-events: none;
+}
+body.page-lager .lager-glory-theme .slot-card.item-card.slot-card--empty .slot-title--empty {
+  color: transparent !important;
+}
+body.page-lager .lager-glory-theme .slot-card.item-card.equipped {
+  border-color: var(--gold) !important;
+  border-left-color: var(--gold-bright) !important;
+  box-shadow: inset 0 0 8px rgba(0,0,0,0.8), 0 0 12px rgba(201,162,39,0.35) !important;
+}
+body.page-lager .lager-glory-theme .slot-card .slot-title {
+  color: var(--gold-bright) !important;
+  font-size: 11px !important;
+}
+body.page-lager .lager-glory-theme .slot-card .slot-stats {
+  color: var(--text-muted) !important;
+  font-size: 9px !important;
+}
+body.page-lager .lager-glory-theme .slot-card > .slot-actions {
+  display: flex !important;
+  flex-direction: column !important;
+  flex-shrink: 0 !important;
+  width: 68px !important;
+  border-left: 1px solid rgba(201,162,39,0.12) !important;
+  background: rgba(0,0,0,0.3) !important;
+  gap: 0 !important;
+}
+body.page-lager .lager-glory-theme .slot-card > .slot-actions .slot-action-btn,
+body.page-lager .lager-glory-theme .slot-card > .slot-actions .mini-btn,
+body.page-lager .lager-glory-theme .slot-card > .slot-actions .upgrade-btn {
+  flex: 1 !important;
+  padding: 0 4px !important;
+  font-size: 7.5px !important;
+  font-weight: bold !important;
+  letter-spacing: 0.2px !important;
+  text-transform: uppercase !important;
+  border: none !important;
+  border-bottom: 1px solid rgba(201,162,39,0.1) !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: var(--text-muted) !important;
+  box-shadow: none !important;
+  font-family: 'Cinzel', serif !important;
+  text-shadow: none !important;
+}
+body.page-lager .lager-glory-theme .slot-card > .slot-actions .slot-action-btn:last-child {
+  border-bottom: none !important;
+}
+body.page-lager .lager-glory-theme .slot-card > .slot-actions .slot-action-btn.green,
+body.page-lager .lager-glory-theme .slot-card > .slot-actions .upgrade-btn {
+  color: #70e070 !important;
+  background: rgba(20,60,20,0.3) !important;
+}
+body.page-lager .lager-glory-theme .slot-card > .slot-actions .slot-action-btn:hover,
+body.page-lager .lager-glory-theme .slot-card > .slot-actions .mini-btn:hover {
+  background: rgba(201,162,39,0.15) !important;
+  color: var(--gold-bright) !important;
+  filter: none !important;
+}
+body.page-lager .lager-glory-theme .slot-card > .slot-actions form {
+  display: contents !important;
+}
+
+body.page-lager .slot-card .item-icon-inner,
+body.page-lager .slot-card .item-durability-bar {
+  display: none !important;
+}
+body.page-lager .slot-card .slot-icon-box img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+/* Alloy/Special: Aktionen in slot-details wie preview */
+body.page-lager .slot-details > .slot-actions {
+  flex-direction: row !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  border-left: none !important;
+  border-top: 1px solid rgba(201,162,39,0.12) !important;
+  background: rgba(0,0,0,0.2) !important;
+  margin-top: 4px;
+}
+body.page-lager .alloy-box .slot-details > .slot-actions .slot-action-btn,
+body.page-lager #special-ability-row .slot-details > .slot-actions .slot-action-btn {
+  flex: 1 !important;
+  border-bottom: none !important;
+  border-right: 1px solid rgba(201,162,39,0.1) !important;
+}
+body.page-lager .alloy-box .slot-details > .slot-actions .slot-action-btn:last-child {
+  border-right: none !important;
+}
+body.page-lager #special-ability-row .slot-details > .slot-actions.alloy-buy-actions {
+  border-top: none !important;
+  background: transparent !important;
+  margin-top: 6px;
+  padding-top: 0;
+  justify-content: space-between !important;
+  align-items: center !important;
+  width: 100% !important;
+}
+body.page-lager #special-ability-row .slot-details > .slot-actions .lager-spec-buy-form {
+  display: flex !important;
+  align-items: center !important;
+  gap: 5px !important;
+  width: auto !important;
+  flex: 0 0 auto !important;
+  margin: 0 !important;
+}
+body.page-lager #special-ability-row .lager-spec-key-hint {
+  pointer-events: none;
+  cursor: default;
+}
+
+body.page-lager .lager-equip-form-hidden {
+  display: none !important;
+}
+
+/* Staub-Kauf unten — preview Layout */
+body.page-lager .alloy-buy-form {
+  display: flex !important;
+  align-items: center !important;
+  gap: 5px !important;
+  width: 100% !important;
+  margin: 0 !important;
+}
+body.page-lager .alloy-buy-form .alloy-mini-btn {
+  padding: 5px 12px !important;
+  font-size: 8px !important;
+  font-weight: bold !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+  border: 1px solid var(--gold-dim) !important;
+  background: linear-gradient(180deg, #3d2010 0%, #1d0f07 100%) !important;
+  color: var(--gold-bright) !important;
+  border-radius: 2px !important;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.05) !important;
+  font-family: 'Cinzel', serif !important;
+}
+body.page-lager .alloy-buy-form .alloy-select {
+  padding: 4px 6px !important;
+  font-size: 8px !important;
+  font-family: 'Cinzel', serif !important;
+  background: #0d0705 !important;
+  border: 1px solid var(--gold-dim) !important;
+  color: var(--gold-bright) !important;
+  border-radius: 2px !important;
+}
+
+body.page-lager #gladiator-col {
+  width: 100% !important;
+  background: linear-gradient(180deg, rgba(128, 22, 16, 0.58) 0%, rgba(72, 8, 6, 0.76) 100%) !important;
+  border: 2px solid var(--gold-dim) !important;
+  box-shadow: inset 0 0 10px rgba(0,0,0, 0.9), 0 4px 12px rgba(0,0,0,0.7) !important;
+  padding: 8px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  margin: 0 auto !important;
+  overflow: visible !important;
+}
+
+body.page-lager .dangle-chains-container {
+  position: absolute !important;
+  top: 100% !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  margin-top: 2px !important;
+  z-index: 10 !important;
+  display: flex !important;
+  justify-content: center !important;
+  pointer-events: none !important;
+}
+body.page-lager #lager-switchable-center-col {
+  display: contents;
+}
+
+body.page-lager #lager-craft-slot {
+  display: contents;
+}
+
+body.page-lager #arena-repair-row {
+  display: flex !important;
+  gap: 6px !important;
+  width: 100% !important;
+  align-items: stretch !important;
+  margin-top: 10px !important;
+  overflow: visible !important;
+}
+body.page-lager #arena-repair-row form {
+  display: flex !important;
+  align-items: stretch !important;
+}
+body.page-lager #arena-repair-row .arena-gate-container {
+  height: 100% !important;
+  max-height: 100% !important;
+  min-height: 0 !important;
+}
+body.page-lager #arena-repair-row .horizontal-repair-btn {
+  height: 100% !important;
+  min-height: 0 !important;
+  flex-shrink: 0 !important;
+  overflow: visible !important;
+  padding: 4px 4px !important;
+  gap: 2px !important;
+  justify-content: center !important;
+}
+
+body.page-lager .chain-left,
+body.page-lager .chain-right {
+  position: absolute !important;
+  top: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  z-index: 1 !important;
+}
+body.page-lager .chain-left { left: 12px !important; }
+body.page-lager .chain-right { right: 12px !important; }
+body.page-lager .chain-link {
+  width: 8px !important;
+  height: 14px !important;
+  border: 2px solid #b39243 !important;
+  border-radius: 4px !important;
+  background: linear-gradient(135deg, #443015 0%, #1c140a 100%) !important;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.6), inset 0 1px 1px rgba(255,255,255,0.25) !important;
+  position: relative !important;
+  z-index: 2 !important;
+}
+body.page-lager .chain-link.alt {
+  width: 12px !important;
+  height: 6px !important;
+  border: 1.5px solid #8c7130 !important;
+  border-radius: 2px !important;
+  background: linear-gradient(180deg, #30200c 0%, #150e05 100%) !important;
+  margin-top: -4px !important;
+  margin-bottom: -4px !important;
+  z-index: 1 !important;
+}
+body.page-lager .dangle-btn {
+  pointer-events: auto !important;
+  margin-top: 18px !important;
+  padding: 3px 18px !important;
+  font-size: 8px !important;
+  font-weight: bold !important;
+  letter-spacing: 0.5px !important;
+  text-transform: uppercase !important;
+  color: var(--gold-bright) !important;
+  background: linear-gradient(180deg, #4a2511 0%, #2b1509 100%) !important;
+  border: 1px solid var(--gold-dim) !important;
+  border-radius: 2px !important;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.6) !important;
+  cursor: pointer !important;
+  position: relative !important;
+  z-index: 2 !important;
+  font-family: 'Cinzel', serif !important;
+}
+body.page-lager .char-switcher-row {
+  display: flex !important;
+  gap: 6px !important;
+  margin-top: 8px !important;
+  justify-content: center !important;
+}
+body.page-lager .char-switcher-row .char-thumb {
+  width: 40px !important;
+  height: 40px !important;
+  border: 1px solid var(--gold-dim) !important;
+  border-radius: 50% !important;
+  overflow: hidden !important;
+  opacity: 0.75 !important;
+  background: #000 !important;
+}
+body.page-lager .char-switcher-row .char-thumb.active {
+  border-color: var(--gold-bright) !important;
+  box-shadow: 0 0 8px rgba(255,215,0,0.8) !important;
+  opacity: 1 !important;
+}
+
+body.page-lager .gladiator-profile-container {
+  display: flex !important;
+  gap: 10px !important;
+  margin-bottom: 8px !important;
+  align-items: flex-start !important;
+}
+body.page-lager .gladiator-stats-table {
+  flex: 1 !important;
+  min-width: 0 !important;
+}
+
+body.page-lager .gladiator-portrait .char-bg-img-wrap,
+body.page-lager .gladiator-portrait .char-3d-fx {
+  display: none !important;
+}
+body.page-lager .gladiator-portrait {
+  width: 150px !important;
+  height: 180px !important;
+  flex-shrink: 0 !important;
+  overflow: hidden !important;
+  position: relative !important;
+  border: 2px solid var(--gold-dim) !important;
+  background: #000 !important;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.7) !important;
+}
+body.page-lager .gladiator-portrait .char-3d-viewport,
+body.page-lager .lager-glory-theme .gladiator-portrait .char-3d-viewport {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0 !important;
+  border: none !important;
+}
+body.page-lager .gladiator-portrait #char-3d-container,
+body.page-lager .gladiator-portrait #char-3d-container canvas {
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+}
+
+@media (min-width: 769px) {
+  body.page-lager .lager-glory-theme .char-3d-viewport {
+    width: 100% !important;
+    border: none !important;
+  }
+}
+@media (max-width: 1024px) {
+  body.page-lager .gladiator-portrait .char-3d-viewport {
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0 !important;
+    border: none !important;
+  }
+}
+
+body.page-lager .char-thumb {
+  background-image: none !important;
+  position: relative;
+}
+body.page-lager .char-thumb .lock-overlay,
+body.page-lager .char-thumb .merc-busy-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.55);
+  font-size: 14px;
+  border-radius: 50%;
+}
+
+body.page-lager .currency-item .stat-glb-host {
+  width: 18px;
+  height: 18px;
+  display: inline-block;
+  vertical-align: middle;
+}
+body.page-lager .jackpot-info {
+  background: transparent !important;
+  color: inherit !important;
+  font-size: 10px !important;
+  padding: 0 !important;
+}
+body.page-lager .jackpot-info span,
+body.page-lager .jackpot-info .jackpot-signup-link {
+  color: #ff3333;
+  text-decoration: underline;
+  cursor: pointer;
+}
+body.page-lager .jackpot-info .jackpot-signup-link.is-registered {
+  color: #5cb85c !important;
+}
+body.page-lager .jackpot-info .jackpot-signup-link.is-eliminated {
+  color: #c88 !important;
+}
+body.page-lager .jackpot-info .jackpot-signup-link.is-finished {
+  color: #f0c060 !important;
+}
+
+body.page-lager .lager-bgm-mute-btn {
+  display: none;
+}
+
+body.page-lager .header-link-row {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Layout-Positionen: ausschließlich layout_config.json → #saved-layout-styles (legends_lager_preview.php) */
+
+/* Legacy live_extras neutralisieren — Preview-Layout darf nicht überschrieben werden */
+body.page-lager .char-bg-img-wrap,
+body.page-lager .gladiator-portrait .char-bg-img-wrap {
+  display: none !important;
+  visibility: hidden !important;
+  width: 0 !important;
+  height: 0 !important;
+  overflow: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+body.page-lager .top-section,
+body.page-lager .lager-glory-theme .top-section,
+body.page-lager .stats-panel,
+body.page-lager .inventory-cols {
+  display: none !important;
+}
+body.page-lager .lager-glory-theme .char-3d-viewport,
+body.page-lager .gladiator-portrait .char-3d-viewport {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  max-height: 100% !important;
+  margin: 0 !important;
+  border: none !important;
+}
+body.page-lager #gladiator-col #lager-craft-slot,
+body.page-lager #gladiator-col #event-banner,
+body.page-lager #gladiator-col #craft-banner {
+  display: none !important;
+}
+body.page-lager #main-frame {
+  display: block !important;
+}
+body.page-lager .char-switcher-row .char-thumb {
+  width: 40px !important;
+  height: 40px !important;
+  border-radius: 50% !important;
+  transform: none !important;
+}
+body.page-lager .char-switcher-row .char-thumb.active {
+  transform: none !important;
+  box-shadow: 0 0 8px rgba(255,215,0,0.8) !important;
+}
+body.page-lager .lager-depot-overflow {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  overflow: hidden !important;
+  pointer-events: none !important;
+}
+
+/* Toast über Gladiatoren-Infos (Kauf, Reparatur, Staub) */
+body.page-lager .lager-gladiator-toast {
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0 0 8px 0;
+}
+
+body.page-lager .lager-gladiator-toast .msg {
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center !important;
+  padding: 8px 10px !important;
+  margin: 0 !important;
+  font-size: 11px !important;
+  font-weight: bold !important;
+  line-height: 1.35 !important;
+  border-radius: 4px !important;
+}
+
+body.page-lager .lager-gladiator-toast .msg.success {
+  color: #00dd55 !important;
+  background: rgba(0, 55, 22, 0.96) !important;
+  border: 1px solid #00aa44 !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.45), inset 0 0 0 1px rgba(0, 220, 80, 0.2) !important;
+}
+
+body.page-lager .lager-gladiator-toast .msg.error {
+  color: #ff8888 !important;
+  background: rgba(60, 10, 10, 0.96) !important;
+  border: 1px solid #aa3333 !important;
+  text-align: center !important;
+}

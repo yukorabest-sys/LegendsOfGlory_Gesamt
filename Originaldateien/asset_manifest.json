@@ -1,0 +1,2542 @@
+[
+ {
+  "url": "/public/assets/models/elefant/elefant_combined.glb",
+  "size": 13970596,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/sound/drache.mp3",
+  "size": 157152,
+  "ct": "audio/mpeg"
+ },
+ {
+  "url": "/public/assets/images/effects/secret_arena_portal_gold.png",
+  "size": 1059513,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/alloys/tin.png",
+  "size": 1810336,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/alloys/fire.png",
+  "size": 1251706,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/alloys/gift.png",
+  "size": 1266927,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/alloys/gold.png",
+  "size": 1263623,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/schlaftrank.png",
+  "size": 979795,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/consumables/erfahrungsring.png",
+  "size": 881634,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/arenas/arena2.jpg",
+  "size": 420680,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "/public/assets/ui/icon_baum.png",
+  "size": 85282,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/models/wuthammer.glb",
+  "size": 6392916,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/images/items/halloween_suessigkeit.png",
+  "size": 864091,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/netztrank.png",
+  "size": 1169894,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/potions/staub.png",
+  "size": 488003,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/blendtrank.png",
+  "size": 1164202,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/kleopatra_goldgift.png",
+  "size": 548269,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/halloween_geist.png",
+  "size": 288911,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/textures/weather/rain_puddle.png",
+  "size": 20117,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/textures/weather/rain_ripple.png",
+  "size": 12437,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/textures/weather/rain_droplet.png",
+  "size": 1889,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/png/vogel_sitzen.png",
+  "size": 64088,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/png/vogel_flug.png",
+  "size": 66712,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/sound/fliegen.mp3",
+  "size": 69600,
+  "ct": "audio/mpeg"
+ },
+ {
+  "url": "/public/assets/png/blitz.gif",
+  "size": 14115,
+  "ct": "image/gif"
+ },
+ {
+  "url": "/public/assets/png/animated-fire-image-0009.gif",
+  "size": 21008,
+  "ct": "image/gif"
+ },
+ {
+  "url": "/public/assets/sound/blitz.mp3",
+  "size": 175542,
+  "ct": "audio/mpeg"
+ },
+ {
+  "url": "/public/assets/sound/einschlag.mp3",
+  "size": 202292,
+  "ct": "audio/mpeg"
+ },
+ {
+  "url": "/public/assets/sound/sound.mp3",
+  "size": 3678819,
+  "ct": "audio/mpeg"
+ },
+ {
+  "url": "/public/assets/sound/donner.mp3",
+  "size": 29895784,
+  "ct": "audio/mpeg"
+ },
+ {
+  "url": "/public/assets/textures/steppenhexe.svg",
+  "size": 3970,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "/public/assets/textures/steppenhexe_spur.svg",
+  "size": 1741,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "/public/assets/textures/eidechse.svg",
+  "size": 3780,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "/public/assets/textures/eidechse2.svg",
+  "size": 3470,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "/public/assets/textures/lochoffen.svg",
+  "size": 1565,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "/public/assets/textures/lochoffen.png",
+  "size": 272290,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/textures/lochzu.svg",
+  "size": 3018,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "/public/assets/textures/lochzu.png",
+  "size": 349920,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/models/elefant/idle.glb",
+  "size": 13300180,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/elefant/walk.glb",
+  "size": 13198492,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/elefant/attack.glb",
+  "size": 13207868,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/elefant/idle2.glb",
+  "size": 13192368,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/Magnus_Body1/magnus_body1_idle.glb",
+  "size": 4877680,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/Magnus_Body1/magnus_body1_walk.glb",
+  "size": 4860336,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/Magnus_Body1/magnus_body1_attack.glb",
+  "size": 4852572,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/Magnus_Body1/magnus_body1_dead.glb",
+  "size": 4952416,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/Magnus_Body3/magnus_body3_idle.glb",
+  "size": 5138568,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/Magnus_Body3/magnus_body3_walk.glb",
+  "size": 5120524,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/Magnus_Body3/magnus_body3_attack.glb",
+  "size": 5137216,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/Magnus_Body3/magnus_body3_dead.glb",
+  "size": 5212620,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/Magnus_Body2/magnus_body2_idle.glb",
+  "size": 5375940,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/Magnus_Body2/magnus_body2_walk.glb",
+  "size": 5369200,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/Magnus_Body2/magnus_body2_attack.glb",
+  "size": 5366644,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/Magnus_Body2/magnus_body2_dead.glb",
+  "size": 5451436,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/versus_tier3/versus_idle.glb",
+  "size": 4407348,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/versus_tier3/versus_walk.glb",
+  "size": 4389680,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/versus_tier3/versus_attack.glb",
+  "size": 4406176,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/versus_tier3/versus_dead.glb",
+  "size": 4481852,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/images/icons/gm.png",
+  "size": 243740,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/icons/champion.png",
+  "size": 1278573,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/icons/vizemeister.png",
+  "size": 333736,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/icons/bronzemeister.png",
+  "size": 382000,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/models/kiste.glb",
+  "size": 4195508,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/kiste2.glb",
+  "size": 6188808,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/kuerbis2.glb",
+  "size": 7977016,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/drachenei.glb",
+  "size": 15085864,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/items/silber.glb",
+  "size": 5466128,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/items/gold.glb",
+  "size": 2186068,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/items/jackpot.glb",
+  "size": 5779660,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/fleisch.glb",
+  "size": 105976,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/schild.glb",
+  "size": 4510496,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/silbergladius.glb",
+  "size": 11652684,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/kurzschwert.glb",
+  "size": 811004,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/goldgladius.glb",
+  "size": 9969868,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/todesklaues.glb",
+  "size": 12597204,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/todeskralle.glb",
+  "size": 16924368,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/bastardg.glb",
+  "size": 6900328,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/bastardplatin.glb",
+  "size": 6570324,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/knochenbrecher.glb",
+  "size": 10415876,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/knochenbrecherg.glb",
+  "size": 13246848,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/barbarenschwertsilber.glb",
+  "size": 9607424,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/barbarenschwertgold.glb",
+  "size": 12064060,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/falcataklinge.glb",
+  "size": 11297548,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/falcatagold.glb",
+  "size": 12064060,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/cornu.glb",
+  "size": 12068700,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/cornug.glb",
+  "size": 10875576,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/kampfbeils.glb",
+  "size": 11076080,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/kampfbeilg.glb",
+  "size": 10055468,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/blutkeule.glb",
+  "size": 11392764,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/blutkeuleg.glb",
+  "size": 12833224,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/khammer.glb",
+  "size": 12365032,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/wuthammerg.glb",
+  "size": 8394708,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/wuthammerplatin.glb",
+  "size": 7488056,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/halbmondaxt.glb",
+  "size": 6113752,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/halbmondgold.glb",
+  "size": 10326388,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/halbmondplatin.glb",
+  "size": 9417496,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/flegelplatin.glb",
+  "size": 8819628,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/khalbmondaxt.glb",
+  "size": 11036752,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/lebhalbmondaxt.glb",
+  "size": 4581432,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/lanze.glb",
+  "size": 5837904,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/images/items/weapons/lanze_tex_0.jpg",
+  "size": 20211,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "/public/assets/images/items/weapons/lanze_tex_1.png",
+  "size": 34206,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/models/drachentoeter.glb",
+  "size": 9000752,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/images/items/weapons/halbmondaxt.png",
+  "size": 680071,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/models/1axt.glb",
+  "size": 311280,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/images/items/weapons/knochenbrecherg.png",
+  "size": 1673472,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/weapons/knochenbrechers.png",
+  "size": 1596220,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/weapons/barbarenschwertgold.png",
+  "size": 1018421,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/weapons/barbarenschwertsilber.png",
+  "size": 945844,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/weapons/falcatg.png",
+  "size": 863205,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/weapons/falcatas.png",
+  "size": 860732,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/weapons/cornug.png",
+  "size": 1666841,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/weapons/cornus.png",
+  "size": 1685514,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/weapons/kampfbeilg.png",
+  "size": 1127863,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/weapons/kampfbeils.png",
+  "size": 1155690,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/weapons/blutkeuleg.png",
+  "size": 875430,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/weapons/blutkeules.png",
+  "size": 886400,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/weapons/flegel.png",
+  "size": 408817,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/weapons/hammer.png",
+  "size": 388245,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/weapons/speer.png",
+  "size": 249973,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/config/weapon_attach.json",
+  "size": 820934,
+  "ct": "application/json"
+ },
+ {
+  "url": "/public/assets/images/items/reichweite_6.png",
+  "size": 1082881,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/reichweite_3.png",
+  "size": 987320,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/netz.png",
+  "size": 166020,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/zzz.png",
+  "size": 16310,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/png/tor_gitterfenster.svg",
+  "size": 4680,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "/public/assets/png/mauer.png",
+  "size": 1294143,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/sp_icon.svg",
+  "size": 787,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "/public/assets/images/pet_sp_icon.svg",
+  "size": 895,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "/public/assets/models/geschenk.glb",
+  "size": 9021356,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/images/items/schwacher_schlaftrank.png",
+  "size": 611369,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/weapons/kampfbeil.png",
+  "size": 222545,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/consumables/erfahrungsring_plus.png",
+  "size": 1201352,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/models/schwein.glb",
+  "size": 1239228,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/sound/loewe.mp3",
+  "size": 77280,
+  "ct": "audio/mpeg"
+ },
+ {
+  "url": "/public/assets/models/kuerbis.glb",
+  "size": 9369992,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/images/icons/shield_ability.png",
+  "size": 3666144,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/icons/skill_ewige_macht.png",
+  "size": 3907274,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/icons/speed_ability.png",
+  "size": 54034,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/icons/strength_ability.png",
+  "size": 124272,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/magnus_peitsche_lash.png",
+  "size": 117300,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/sound/attack.mp3",
+  "size": 16800,
+  "ct": "audio/mpeg"
+ },
+ {
+  "url": "/public/assets/models/khelm.glb",
+  "size": 12448336,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/kuerbismantel.glb",
+  "size": 1040620,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/textures/arena_tileset/atlas.json",
+  "size": 4578,
+  "ct": "application/json"
+ },
+ {
+  "url": "/public/assets/spear_body.json",
+  "size": 212519,
+  "ct": "application/json"
+ },
+ {
+  "url": "/public/assets/images/tod.png",
+  "size": 398058,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/tod.webp",
+  "size": 57432,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/images/verlassenimg.png",
+  "size": 563371,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/verlassenimg.webp",
+  "size": 94094,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/terrain/materials/sand_light_albedo.png",
+  "size": 924363,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/sand_light_normal.png",
+  "size": 1554778,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/sand_coarse_albedo.png",
+  "size": 618229,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/sand_coarse_normal.png",
+  "size": 338102,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/sand_desert_albedo.png",
+  "size": 708040,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/sand_desert_normal.png",
+  "size": 867353,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/earth_dry_albedo.png",
+  "size": 757992,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/earth_dry_normal.png",
+  "size": 573839,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/earth_dark_albedo.png",
+  "size": 436154,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/earth_dark_normal.png",
+  "size": 343432,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/mud_albedo.png",
+  "size": 267778,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/mud_normal.png",
+  "size": 141430,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/cracked_albedo.png",
+  "size": 934473,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/cracked_normal.png",
+  "size": 973677,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/grass_albedo.png",
+  "size": 1613188,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/grass_normal.png",
+  "size": 2738183,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/grass_dry_albedo.png",
+  "size": 1300926,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/grass_dry_normal.png",
+  "size": 2158109,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/moss_albedo.png",
+  "size": 436798,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/moss_normal.png",
+  "size": 310543,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/forest_albedo.png",
+  "size": 500355,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/forest_normal.png",
+  "size": 242630,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/gravel_albedo.png",
+  "size": 1068274,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/gravel_normal.png",
+  "size": 1549948,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/pebbles_albedo.png",
+  "size": 871788,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/pebbles_normal.png",
+  "size": 1086019,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/rock_albedo.png",
+  "size": 718709,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/rock_normal.png",
+  "size": 505911,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/cobble_albedo.png",
+  "size": 852292,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/cobble_normal.png",
+  "size": 823068,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/path_albedo.png",
+  "size": 633407,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/materials/path_normal.png",
+  "size": 484448,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/templates/index.json",
+  "size": 4940,
+  "ct": "application/json"
+ },
+ {
+  "url": "/public/assets/../assets/classic-reference/curtain-left.webp",
+  "size": 11682,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/../assets/classic-reference/curtain-right.webp",
+  "size": 11702,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/../assets/classic-reference/curtain-top.webp",
+  "size": 23308,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/../assets/classic-reference/header-bg.webp",
+  "size": 20208,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/../assets/classic-reference/navigation-bg.webp",
+  "size": 9434,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/../assets/classic-reference/lager.webp",
+  "size": 35880,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/../assets/classic-reference/panel-header.webp",
+  "size": 6502,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/../assets/classic-reference/item-slot.webp",
+  "size": 448,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/../assets/classic-reference/button-normal.webp",
+  "size": 956,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/../assets/classic-reference/button-hover.webp",
+  "size": 950,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/../assets/classic-reference/alloy-panel.webp",
+  "size": 36746,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/../assets/classic-reference/market-panel.webp",
+  "size": 17918,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/classic-reference/panel-header.webp",
+  "size": 6502,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/classic-reference/button-normal.webp",
+  "size": 956,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/classic-reference/button-hover.webp",
+  "size": 950,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/../assets/images/loader/controls/brief_inner_bg.svg",
+  "size": 681,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "/public/favicon.png",
+  "size": 70,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/favicon.ico",
+  "size": 70,
+  "ct": "image/x-icon"
+ },
+ {
+  "url": "/public/assets/sound/jubel.mp3",
+  "size": 98797,
+  "ct": "audio/mpeg"
+ },
+ {
+  "url": "/public/assets/sound/feuer.mp3",
+  "size": 486504,
+  "ct": "audio/mpeg"
+ },
+ {
+  "url": "/public/assets/sound/kiste.mp3",
+  "size": 40124,
+  "ct": "audio/mpeg"
+ },
+ {
+  "url": "/public/assets/sound/pfeiffen.mp3",
+  "size": 56842,
+  "ct": "audio/mpeg"
+ },
+ {
+  "url": "/public/assets/images/logo-weihnacht.webm",
+  "size": 740109,
+  "ct": "video/webm"
+ },
+ {
+  "url": "/public/assets/images/events/event-enemy-banner.png",
+  "size": 2882870,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/crafting/platin.png",
+  "size": 75556,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/pets_icon.png",
+  "size": 117293,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/potions/geschwindigkeit_15.png",
+  "size": 486502,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/chars/priscus/stufe1.png",
+  "size": 384487,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets//textures//_thumbs//texture-pack-2-ground_textures_grass_brown.jpg",
+  "size": 1271,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "/public/assets//textures//_thumbs//texture-pack-2-ground_textures_grass_turf_soft.jpg",
+  "size": 1633,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "/public/assets//textures//_thumbs//texture-pack-2-ground_textures_dirt.jpg",
+  "size": 1674,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "/public/assets//textures//_thumbs//texture-pack-2-ground_textures_Sand.jpg",
+  "size": 1870,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "/public/assets//textures//_thumbs//texture-pack-2-ground_textures_Sand2.jpg",
+  "size": 2227,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "/public/assets//textures//_thumbs//texture-pack-2-ground_textures_tiles.jpg",
+  "size": 1506,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "/public/assets//textures//_thumbs//texture-pack-2-ground_textures_cobblestone.jpg",
+  "size": 1528,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "/public/assets//textures//_thumbs//texture-pack-2-ground_textures_snow_flat.jpg",
+  "size": 917,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "/public/assets/images/items/weapons/gladius.png",
+  "size": 981797,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/potions/rot.png",
+  "size": 200839,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/weltkarte6.jpg",
+  "size": 1004599,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "/public/assets/images/quest_info_banner.jpg",
+  "size": 64042,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "/public/assets//images//items//potions//rot.png",
+  "size": 200839,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets//images//items//alloys//tin.png",
+  "size": 1810336,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets//images//items//alloys//gift.png",
+  "size": 1266927,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets//images//items//potions//oel.png",
+  "size": 661084,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/models/kiste.png",
+  "size": 12247,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/map_safezone.png",
+  "size": 1148248,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/arena_vendor_closed.png",
+  "size": 974195,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets//models//silbergladius.glb",
+  "size": 11652684,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets//models//priscus_tier1//priscus_tier1_full.glb",
+  "size": 5125780,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/2kurzschwert.glb",
+  "size": 811004,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/magnus_tier1/magnus_tier1_attack.glb",
+  "size": 7067592,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/magnus_tier1/magnus_tier1_idle.glb",
+  "size": 7068324,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/magnus_tier1/magnus_tier1_walk.glb",
+  "size": 7062164,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/magnus_tier1/magnus_tier1_full.glb",
+  "size": 7348708,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/magnus_tier1/magnus_tier1_dead.glb",
+  "size": 7147384,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/priscus_tier1/priscus_tier1_walk.glb",
+  "size": 4956552,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/priscus_tier1/priscus_tier1_dead.glb",
+  "size": 5004276,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/priscus_tier1/priscus_tier1_idle.glb",
+  "size": 4969016,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/priscus_tier1/priscus_tier1_full.glb",
+  "size": 5125780,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/priscus_tier1/priscus_tier1_attack.glb",
+  "size": 4961344,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/preafox/preafox_attack.glb",
+  "size": 485328,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/preafox/preafox_idle.glb",
+  "size": 480152,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/preafox/preafox_walk.glb",
+  "size": 477744,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/preafox/preafox_dead.glb",
+  "size": 515104,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/preafox/preafox_full.glb",
+  "size": 1905924,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/khelm_low.glb",
+  "size": 1694416,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/xmas/giftbox.glb",
+  "size": 1508,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/xmas/star.glb",
+  "size": 1228,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/xmas/bulb.glb",
+  "size": 7280,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/magnus/magnus_walk.glb",
+  "size": 1211652,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/magnus/magnus_attack.glb",
+  "size": 1219824,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/magnus/magnus_idle.glb",
+  "size": 1208136,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/magnus/magnus_dead.glb",
+  "size": 1283184,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/2halbmond-axt.glb",
+  "size": 311280,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/valerias_tier1/valerias_tier1_idle.glb",
+  "size": 7633100,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/valerias_tier1/valerias_tier1_attack.glb",
+  "size": 7634188,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/valerias_tier1/valerias_tier1_dead.glb",
+  "size": 7677848,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/valerias_tier1/valerias_tier1_full.glb",
+  "size": 7791248,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/valerias_tier1/valerias_tier1_walk.glb",
+  "size": 7629688,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/priscus_tier2/priscus_tier2_full.glb",
+  "size": 5565244,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/priscus_tier2/priscus_tier2_dead.glb",
+  "size": 5451668,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/priscus_tier2/priscus_tier2_idle.glb",
+  "size": 5407508,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/priscus_tier2/priscus_tier2_attack.glb",
+  "size": 5408360,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/priscus_tier2/priscus_tier2_walk.glb",
+  "size": 5404124,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/admin/admin_walk.glb",
+  "size": 10307308,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/admin/admin_attack.glb",
+  "size": 10275536,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/admin/admin_idle.glb",
+  "size": 10293308,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/admin/admin_dead.glb",
+  "size": 10287772,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/schneemannkiste.glb",
+  "size": 4424472,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/lionm/lionm_dead.glb",
+  "size": 1004972,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/lionm/lionm_attack.glb",
+  "size": 959200,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/lionm/lionm_full.glb",
+  "size": 1250224,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/lionm/lionm_idle.glb",
+  "size": 928540,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/lionm/lionm_walk.glb",
+  "size": 954588,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/kpruegel_low.glb",
+  "size": 1219116,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/neu/neu_walk.glb",
+  "size": 1296900,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/neu/neu_full.glb",
+  "size": 1663360,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/neu/neu_idle.glb",
+  "size": 1399364,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/neu/neu_attack.glb",
+  "size": 1289248,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/neu/neu_dead.glb",
+  "size": 1288644,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/kuerbisgeist.glb",
+  "size": 1394040,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/praeferoxei.glb",
+  "size": 15353756,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/bastard.glb",
+  "size": 27303712,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/goldaxt.glb",
+  "size": 8249248,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/versus_tier1/versus_tier1_full.glb",
+  "size": 1484804,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/versus_tier1/versus_tier1_attack.glb",
+  "size": 1200180,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/versus_tier1/versus_tier1_dead.glb",
+  "size": 1290376,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/versus_tier1/versus_tier1_idle.glb",
+  "size": 1212096,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/versus_tier1/versus_tier1_walk.glb",
+  "size": 1210540,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/versus/versus_idle.glb",
+  "size": 1249764,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/versus/versus_dead.glb",
+  "size": 1297456,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/versus/versus_attack.glb",
+  "size": 1257288,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/versus/versus_walk.glb",
+  "size": 1255404,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/bastards.glb",
+  "size": 8480936,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/axt.glb",
+  "size": 1531180,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/valerias_tier2/valerias_tier2_dead.glb",
+  "size": 8226184,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/valerias_tier2/valerias_tier2_full.glb",
+  "size": 8428312,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/valerias_tier2/valerias_tier2_idle.glb",
+  "size": 8147344,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/valerias_tier2/valerias_tier2_walk.glb",
+  "size": 8140720,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/valerias_tier2/valerias_tier2_attack.glb",
+  "size": 8146192,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/elefant/elefant_full.glb",
+  "size": 52821076,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/drache.glb",
+  "size": 7699276,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/lionw/lionw_idle.glb",
+  "size": 7510756,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/lionw/lionw_walk.glb",
+  "size": 6862164,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/lionw/lionw_dead.glb",
+  "size": 6905004,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/lionw/lionw_attack.glb",
+  "size": 6851512,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/versus_tier2/versus_tier2_full.glb",
+  "size": 1321840,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/versus_tier2/versus_tier2_dead.glb",
+  "size": 1185620,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/versus_tier2/versus_tier2_idle.glb",
+  "size": 1132808,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/versus_tier2/versus_tier2_walk.glb",
+  "size": 1128644,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/versus_tier2/versus_tier2_attack.glb",
+  "size": 1131580,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/objekte/baum.glb",
+  "size": 15042628,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/objekte/saeule1.glb",
+  "size": 17500164,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/khalbmondaxt_low.glb",
+  "size": 1254688,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/elephas/attack.glb",
+  "size": 1774028,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/elephas/dead.glb",
+  "size": 1732700,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/elephas/idle.glb",
+  "size": 1860284,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/elephas/walk.glb",
+  "size": 1764112,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/bear/bear_walk.glb",
+  "size": 1921392,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/bear/bear_attack.glb",
+  "size": 1973332,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/bear/bear_full.glb",
+  "size": 7726596,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/bear/bear_idle.glb",
+  "size": 1985480,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/bear/bear_dead.glb",
+  "size": 1910348,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/bearalt/1.glb",
+  "size": 1087272,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/magnus_tier3/magnus_tier3_idle.glb",
+  "size": 4064208,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/magnus_tier3/magnus_tier3_walk.glb",
+  "size": 3896004,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/magnus_tier3/magnus_tier3_hurt.glb",
+  "size": 3939448,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/magnus_tier3/.glb",
+  "size": 4080816,
+  "ct": "application/octet-stream"
+ },
+ {
+  "url": "/public/assets/models/magnus_tier3/magnus_tier3_attack.glb",
+  "size": 7796812,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/magnus_tier3/magnus_tier3_dead.glb",
+  "size": 7849520,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/magnus_tier3/magnus_tier3_skill.glb",
+  "size": 3988520,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/magnus_tier3/magnus_tier3_full.glb",
+  "size": 4255912,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/1/1.glb",
+  "size": 851760,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/versus_tier3/versus_full.glb",
+  "size": 4856792,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/versus_tier3/versus_wurf.glb",
+  "size": 5532540,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/versus_tier3/versus_run.glb",
+  "size": 33236584,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/versus_tier3/2versus_walk.glb",
+  "size": 3386820,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/priscus/priscus_idle.glb",
+  "size": 1502608,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/priscus/priscus_attack.glb",
+  "size": 1514028,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/priscus/priscus_dead.glb",
+  "size": 1557064,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/priscus/priscus_walk.glb",
+  "size": 1496412,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/lionei.glb",
+  "size": 9298396,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/langaxt.glb",
+  "size": 33411836,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/skills/mutigeabwehr.glb",
+  "size": 4879440,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/skills/intuitiveagilitaet.glb",
+  "size": 4465520,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/skills/akutestaerke.glb",
+  "size": 3200008,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/skills/ewigemacht.glb",
+  "size": 4488904,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/khammer_low.glb",
+  "size": 1285052,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/magnus_tier2/magnus_tier2_attack.glb",
+  "size": 7774476,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/magnus_tier2/magnus_tier2_idle.glb",
+  "size": 7773624,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/magnus_tier2/magnus_tier2_full.glb",
+  "size": 7896916,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/magnus_tier2/magnus_tier2_dead.glb",
+  "size": 7783904,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/magnus_tier2/magnus_tier2_walk.glb",
+  "size": 7770032,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/priscus_tier3/priscus_tier3_full.glb",
+  "size": 1395324,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/priscus_tier3/priscus_tier3_dead.glb",
+  "size": 1227740,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/priscus_tier3/priscus_tier3_idle.glb",
+  "size": 1251228,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/priscus_tier3/priscus_tier3_walk.glb",
+  "size": 1190000,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/priscus_tier3/priscus_tier3_attack.glb",
+  "size": 1196072,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/modele/objekte/stein.glb",
+  "size": 13164944,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/modele/objekte/stone_wall_scan.glb",
+  "size": 9654504,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/modele/objekte/plants_ready.glb",
+  "size": 16415424,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/modele/objekte/wall_08.glb",
+  "size": 11569692,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/modele/objekte/low_poly_forest_tree_pack.glb",
+  "size": 10258136,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/modele/objekte/steinwand.glb",
+  "size": 592288,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/modele/objekte/stein-klein.glb",
+  "size": 2624440,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/modele/objekte/krug.glb",
+  "size": 5846360,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/modele/objekte/baum.glb",
+  "size": 15042628,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/modele/objekte/stone_wall.glb",
+  "size": 4609288,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/modele/objekte/old_skull.glb",
+  "size": 5490152,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/modele/objekte/wald.glb",
+  "size": 14782756,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/modele/objekte/stumpf.glb",
+  "size": 8287184,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/modele/objekte/stone_01.glb",
+  "size": 946864,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/modele/objekte/columns.glb",
+  "size": 3995540,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/modele/objekte/mossy_stone_wall.glb",
+  "size": 8152892,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/modele/objekte/landscape_living_wall_university_of_greenwich.glb",
+  "size": 33463344,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/modele/objekte/saeule1.glb",
+  "size": 17500164,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/modele/objekte/brunnen.glb",
+  "size": 30085688,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets//images//items//consumables//erfahrungsring.png",
+  "size": 881634,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/icons/silver.png",
+  "size": 17366,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/icons/gold.png",
+  "size": 24234,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/logo.webp",
+  "size": 37616,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/images/bg_lager2.webp",
+  "size": 66658,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/lager_redesign/assets/bg_priscus.webp",
+  "size": 81248,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/audio/xmas.mp3",
+  "size": 6379227,
+  "ct": "audio/mpeg"
+ },
+ {
+  "url": "/public/assets/images/advent/crest.png",
+  "size": 562721,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/cleopatra_silver_poison.png",
+  "size": 358002,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/advent/door-01.png",
+  "size": 244953,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/advent/door-02.png",
+  "size": 249466,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/advent/door-03.png",
+  "size": 318234,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/advent/door-04.png",
+  "size": 274287,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/advent/door-05.png",
+  "size": 287426,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/advent/door-06.png",
+  "size": 310509,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/advent/door-07.png",
+  "size": 283334,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/advent/door-08.png",
+  "size": 255337,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/advent/door-09.png",
+  "size": 373759,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/advent/door-10.png",
+  "size": 253056,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/advent/door-11.png",
+  "size": 293324,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/advent/door-12.png",
+  "size": 369334,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/advent/door-13.png",
+  "size": 246680,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/advent/door-14.png",
+  "size": 238278,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/advent/door-15.png",
+  "size": 310898,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/advent/door-16.png",
+  "size": 274757,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/advent/door-17.png",
+  "size": 268384,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/advent/door-18.png",
+  "size": 288805,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/advent/door-19.png",
+  "size": 261899,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/advent/door-20.png",
+  "size": 271168,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/advent/door-21.png",
+  "size": 358345,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/advent/door-22.png",
+  "size": 278013,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/advent/door-23.png",
+  "size": 255556,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/advent/door-24.png",
+  "size": 381310,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/audio/advent-door.mp3",
+  "size": 16211,
+  "ct": "audio/mpeg"
+ },
+ {
+  "url": "/public/lager_redesign/assets/bg_versus.webp",
+  "size": 306174,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/lager_redesign/assets/bg_magnus.webp",
+  "size": 522642,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/lager_redesign/assets/bg_valerias.webp",
+  "size": 71674,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/images/items/crafting/diamant.png",
+  "size": 69157,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/crafting/fell.png",
+  "size": 76366,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/crafting/stahl.png",
+  "size": 96950,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/crafting/leder.png",
+  "size": 70843,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/crafting/stahlerz.png",
+  "size": 85674,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/sound/upgrade.mp3",
+  "size": 41795,
+  "ct": "audio/mpeg"
+ },
+ {
+  "url": "/public/assets/images/items/silber.webp",
+  "size": 14168,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/images/items/gold.webp",
+  "size": 31532,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/images/items/jackpot.webp",
+  "size": 15180,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/classic-reference/logo.webp",
+  "size": 110920,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/images/chars/tier/versustier1.png",
+  "size": 923113,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/chars/tier/magnustier1.png",
+  "size": 1165850,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/chars/tier/priscustier1.png",
+  "size": 835166,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/chars/tier/valeriastier1.png",
+  "size": 1035480,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/weihnachtsmuetze.png",
+  "size": 554735,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/armor/eisen-schienen.png",
+  "size": 2439281,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/chars/priscus/full_nachtlager.jpg",
+  "size": 254646,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "/public/assets/images/chars/tier/priscustier2.png",
+  "size": 955303,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/chars/tier/priscustier3.png",
+  "size": 1106841,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/alloys/fire1.webp",
+  "size": 91214,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/images/items/alloys/tin2.png",
+  "size": 1810336,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/items/alloys/fire1.png",
+  "size": 1378785,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/video/zinn.mp4",
+  "size": 143190,
+  "ct": "video/mp4"
+ },
+ {
+  "url": "/public/assets/images/video/gift.mp4",
+  "size": 176123,
+  "ct": "video/mp4"
+ },
+ {
+  "url": "/public/assets/images/video/feuer.mp4",
+  "size": 169674,
+  "ct": "video/mp4"
+ },
+ {
+  "url": "/public/assets/img/flags/de.svg",
+  "size": 208,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "/public/assets/img/flags/en.svg",
+  "size": 450,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "/public/assets/img/flags/es.svg",
+  "size": 161,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "/public/assets/img/flags/tr.svg",
+  "size": 263,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "/public/assets/img/flags/fr.svg",
+  "size": 202,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "/public/assets/img/flags/pl.svg",
+  "size": 159,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "/public/assets/img/flags/ru.svg",
+  "size": 202,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "/public/assets/images/lager_bulletin_seal.webp",
+  "size": 258556,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/images/lager_bulletin_banner.webp",
+  "size": 140276,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/images/chatmod_apply.png",
+  "size": 668343,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public//assets//images//chatmod_apply.png",
+  "size": 668343,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public//assets//images//promoter_apply.png",
+  "size": 544689,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/jackpot_battle_signup.webp",
+  "size": 351274,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/images/items/weapons/speer-trans.png",
+  "size": 210577,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/repair/repair.webp",
+  "size": 109580,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/images/repair/repair2.webp",
+  "size": 117046,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/manifest.json",
+  "size": 555,
+  "ct": "application/json"
+ },
+ {
+  "url": "/public/assets/images/logo.png",
+  "size": 1070060,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/newlogo.png",
+  "size": 1070060,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/loader/eingang.png",
+  "size": 823341,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/newlogo.webp",
+  "size": 568992,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/images/loader/gate_rim_paint.webp",
+  "size": 114356,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/images/loader/eingangarena.webp",
+  "size": 156056,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/images/loader/portcullis.svg",
+  "size": 2225,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "/public/assets/images/items/kiste.webp",
+  "size": 17708,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/images/loader/controls/icon_mouse.svg",
+  "size": 464,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "/public/assets/images/loader/controls/icon_crystal_red.svg",
+  "size": 340,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "/public/assets/images/loader/controls/ui_guard_bar.svg",
+  "size": 254,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "/public/assets/images/loader/controls/icon_map_scroll.svg",
+  "size": 399,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "/public/assets/models/bastardpr\u00fcgelsilber.glb",
+  "size": 8589028,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/kpr\u00fcgel.glb",
+  "size": 10483840,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/drachent\u00f6ter.glb",
+  "size": 9000752,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/models/l\u00f6we.glb",
+  "size": 958788,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/modele/objekte/h\u00fctte.glb",
+  "size": 69932528,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/modele/objekte/baumgro\u00df.glb",
+  "size": 3972748,
+  "ct": "model/gltf-binary"
+ },
+ {
+  "url": "/public/assets/img/landing/nachtlager/landing-hero-base.webp",
+  "size": 76156,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/img/landing/nachtlager/landing-hero-flags.webp",
+  "size": 51418,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/img/landing/nachtlager/landing-panel.svg",
+  "size": 1522,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "/public/assets/img/landing/nachtlager/landing-moon-crest.svg",
+  "size": 1010,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "/public/assets/img/landing/nachtlager/story-gladiator-silhouettes.webp",
+  "size": 284872,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/images/bg_login.webp",
+  "size": 1488266,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/images/bg_lager.webp",
+  "size": 70768,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/images/screen1.png",
+  "size": 1507694,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/images/screen2.webp",
+  "size": 407652,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/images/screen3.webp",
+  "size": 136378,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/images/screen4.webp",
+  "size": 134618,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/images/events/heiliger_drache_modal.webp",
+  "size": 253376,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/images/newlogoc.webp",
+  "size": 193934,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/audio/eventdrache.mp3",
+  "size": 4194264,
+  "ct": "audio/mpeg"
+ },
+ {
+  "url": "/public/assets/sound/storyde.mp3",
+  "size": 2108643,
+  "ct": "audio/mpeg"
+ },
+ {
+  "url": "/public/assets/sound/storyen.mp3",
+  "size": 1875840,
+  "ct": "audio/mpeg"
+ },
+ {
+  "url": "/public/assets/images/bg_login4.webp",
+  "size": 1532924,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/images/bg_login2.webp",
+  "size": 1546950,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/images/bg_login3.webp",
+  "size": 1605182,
+  "ct": "image/webp"
+ },
+ {
+  "url": "/public/assets/terrain/templates/roman-sand.png",
+  "size": 267457,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/templates/roman-sand-shade.png",
+  "size": 51278,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/templates/grass.png",
+  "size": 204203,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/templates/grass-shade.png",
+  "size": 51278,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/templates/forest.png",
+  "size": 178528,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/templates/forest-shade.png",
+  "size": 51302,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/templates/stone.png",
+  "size": 208775,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/templates/stone-shade.png",
+  "size": 51278,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/templates/desert.png",
+  "size": 207900,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/templates/desert-shade.png",
+  "size": 51278,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/templates/mixed.png",
+  "size": 172723,
+  "ct": "image/png"
+ },
+ {
+  "url": "/public/assets/terrain/templates/mixed-shade.png",
+  "size": 51278,
+  "ct": "image/png"
+ }
+]

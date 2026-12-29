@@ -1,0 +1,103 @@
+{
+  "league_id": 5,
+  "arenas": [
+    {
+      "id": 106,
+      "name": "Arena Mortiferum",
+      "map_left": 11.09,
+      "map_top": 22,
+      "min_level": 5,
+      "travel_cost": 0,
+      "travel_currency": "silver",
+      "silver_drop_factor": 1,
+      "gold_drop_factor": 1,
+      "image_path": "assets/textures/_thumbs/texture-pack-2-ground_textures_Steinweg.jpg",
+      "league_id": 5,
+      "password_required": false
+    },
+    {
+      "id": 143,
+      "name": "Scylla’s Schlund",
+      "map_left": 46.96,
+      "map_top": 22.15,
+      "min_level": 1,
+      "travel_cost": 0,
+      "travel_currency": "silver",
+      "silver_drop_factor": 1,
+      "gold_drop_factor": 1,
+      "image_path": "assets/textures/_thumbs/texture-pack-2-ground_textures_dirt.jpg",
+      "league_id": 5,
+      "password_required": false
+    },
+    {
+      "id": 144,
+      "name": "Arena Solis Invicti",
+      "map_left": 28.8,
+      "map_top": 37.3,
+      "min_level": 5,
+      "travel_cost": 0,
+      "travel_currency": "silver",
+      "silver_drop_factor": 1,
+      "gold_drop_factor": 1,
+      "image_path": "assets/textures/_thumbs/texture-pack-2-ground_textures_Sand2.jpg",
+      "league_id": 5,
+      "password_required": false
+    },
+    {
+      "id": 145,
+      "name": "Pulvis et Umbra",
+      "map_left": 62.1,
+      "map_top": 18.89,
+      "min_level": 5,
+      "travel_cost": 0,
+      "travel_currency": "silver",
+      "silver_drop_factor": 1,
+      "gold_drop_factor": 1,
+      "image_path": "assets/textures/_thumbs/texture-pack-2-ground_textures_Sand.jpg",
+      "league_id": 5,
+      "password_required": false
+    },
+    {
+      "id": 156,
+      "name": "Locus Damnatorum",
+      "map_left": 21.89,
+      "map_top": 21.86,
+      "min_level": 5,
+      "travel_cost": 0,
+      "travel_currency": "silver",
+      "silver_drop_factor": 1,
+      "gold_drop_factor": 1,
+      "image_path": "assets/textures/_thumbs/texture-pack-2-ground_textures_grass_turf_soft.jpg",
+      "league_id": 5,
+      "password_required": false
+    },
+    {
+      "id": 157,
+      "name": "Pit of Orcus",
+      "map_left": 33.26,
+      "map_top": 21.41,
+      "min_level": 5,
+      "travel_cost": 0,
+      "travel_currency": "silver",
+      "silver_drop_factor": 1,
+      "gold_drop_factor": 1,
+      "image_path": "assets/textures/_thumbs/texture-pack-2-ground_textures_stone_bricks.jpg",
+      "league_id": 5,
+      "password_required": false
+    },
+    {
+      "id": 159,
+      "name": "Porta Libitinae",
+      "map_left": 16.77,
+      "map_top": 38.04,
+      "min_level": 5,
+      "travel_cost": 0,
+      "travel_currency": "silver",
+      "silver_drop_factor": 1,
+      "gold_drop_factor": 1,
+      "image_path": "assets/textures/_thumbs/texture-pack-2-ground_textures_grass_turf_soft.jpg",
+      "league_id": 5,
+      "password_required": false
+    }
+  ]
+}

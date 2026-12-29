@@ -1,0 +1,135 @@
+{
+  "rates": {
+    "efficiency_pct": 17,
+    "damage_factor": 5,
+    "crates_per_hour": 9,
+    "kills_per_hour": 45,
+    "sp_focus_boost_pct": 39,
+    "sp_focus_penalty_pct": 39,
+    "sp_focus_sp_boost_pct": 35,
+    "sp_drop_max_chance_pct": 35
+  },
+  "training": {
+    "max_level": 100,
+    "bonus_per_level_pct": 0.5,
+    "market_chance_pct": 5,
+    "gold_at_1": 5000,
+    "gold_at_max": 5500000,
+    "silver_at_1": 5000,
+    "silver_at_max": 19500000
+  },
+  "arenas": [
+    {
+      "id": 106,
+      "crates": {
+        "gold_min": 50,
+        "gold_max": 75,
+        "silver_min": 100,
+        "silver_max": 150,
+        "gold_chance": 10.666667,
+        "silver_chance": 55,
+        "crate_count": 12
+      },
+      "sp": {
+        "avg_sp": 2.727273,
+        "enemy_count": 11
+      }
+    },
+    {
+      "id": 144,
+      "crates": {
+        "gold_min": 50,
+        "gold_max": 75,
+        "silver_min": 100,
+        "silver_max": 150,
+        "gold_chance": 10.666667,
+        "silver_chance": 55,
+        "crate_count": 12
+      },
+      "sp": {
+        "avg_sp": 2.727273,
+        "enemy_count": 11
+      }
+    },
+    {
+      "id": 156,
+      "crates": {
+        "gold_min": 50,
+        "gold_max": 75,
+        "silver_min": 100,
+        "silver_max": 150,
+        "gold_chance": 10.666667,
+        "silver_chance": 55,
+        "crate_count": 12
+      },
+      "sp": {
+        "avg_sp": 2.727273,
+        "enemy_count": 11
+      }
+    },
+    {
+      "id": 157,
+      "crates": {
+        "gold_min": 50,
+        "gold_max": 75,
+        "silver_min": 100,
+        "silver_max": 150,
+        "gold_chance": 10.666667,
+        "silver_chance": 55,
+        "crate_count": 12
+      },
+      "sp": {
+        "avg_sp": 2.727273,
+        "enemy_count": 11
+      }
+    },
+    {
+      "id": 159,
+      "crates": {
+        "gold_min": 50,
+        "gold_max": 75,
+        "silver_min": 100,
+        "silver_max": 150,
+        "gold_chance": 10.666667,
+        "silver_chance": 55,
+        "crate_count": 12
+      },
+      "sp": {
+        "avg_sp": 2.727273,
+        "enemy_count": 11
+      }
+    },
+    {
+      "id": 145,
+      "crates": {
+        "gold_min": 50,
+        "gold_max": 75,
+        "silver_min": 100,
+        "silver_max": 150,
+        "gold_chance": 10.666667,
+        "silver_chance": 55,
+        "crate_count": 12
+      },
+      "sp": {
+        "avg_sp": 2.727273,
+        "enemy_count": 11
+      }
+    },
+    {
+      "id": 143,
+      "crates": {
+        "gold_min": 50,
+        "gold_max": 75,
+        "silver_min": 100,
+        "silver_max": 150,
+        "gold_chance": 10.666667,
+        "silver_chance": 55,
+        "crate_count": 12
+      },
+      "sp": {
+        "avg_sp": 2.727273,
+        "enemy_count": 11
+      }
+    }
+  ]
+}

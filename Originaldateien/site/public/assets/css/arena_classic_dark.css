@@ -1,0 +1,506 @@
+/**
+ * Arena Classic HUD — Dark-Variante (gleiches Layout, Navy/Stahl statt Rot/Beige).
+ */
+html.glory-skin-dark #ui-layer.arena-classic-hud,
+body.glory-skin-dark #ui-layer.arena-classic-hud {
+    --a-classic-red: #1a2438;
+    --a-classic-red-dark: #0a1018;
+    --a-classic-tan: #c8d0dc;
+    --a-classic-tan-btn: linear-gradient(180deg, #8a93a8 0%, #4a5568 55%, #2a3040 100%);
+    --a-classic-border: #6a7a90;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-header-bg,
+body.glory-skin-dark #ui-layer.arena-classic-hud .aog-header-bg {
+    background: linear-gradient(180deg, #1a2438 0%, #0a1018 100%) !important;
+    border-bottom-color: var(--a-classic-border) !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .arena-classic-player-name,
+body.glory-skin-dark #ui-layer.arena-classic-hud .arena-classic-player-name {
+    color: #8ab4e8 !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .arena-classic-player-weapon,
+body.glory-skin-dark #ui-layer.arena-classic-hud .arena-classic-player-weapon {
+    color: #c8d0dc !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-btn,
+body.glory-skin-dark #ui-layer.arena-classic-hud .aog-btn {
+    background: var(--a-classic-tan-btn) !important;
+    color: #f0f4fa !important;
+    border-color: #0a1018 !important;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18) !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-btn-red,
+body.glory-skin-dark #ui-layer.arena-classic-hud .aog-btn-red {
+    color: #f0f4fa !important;
+    background: linear-gradient(180deg, #3a4860 0%, #1a2438 100%) !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-label,
+body.glory-skin-dark #ui-layer.arena-classic-hud .aog-label {
+    color: #c8d0dc !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-bar-track,
+body.glory-skin-dark #ui-layer.arena-classic-hud .aog-bar-track {
+    background: #0a1018 !important;
+    border-color: #4a5568 !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-bar-fill-dura,
+body.glory-skin-dark #ui-layer.arena-classic-hud .aog-bar-fill-dura {
+    background: linear-gradient(to bottom, #8ab4e8, #4a78b0) !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud #arena-minimap-container,
+body.glory-skin-dark #ui-layer.arena-classic-hud #arena-minimap-container {
+    border-color: var(--a-classic-border) !important;
+    background: rgba(8, 12, 20, 0.94) !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-bottom-bar,
+body.glory-skin-dark #ui-layer.arena-classic-hud .aog-bottom-bar {
+    background: linear-gradient(180deg, #1a2438 0%, #0c1018 55%, #05070c 100%) !important;
+    border-top-color: #6a7a90 !important;
+    box-shadow: inset 0 1px 0 rgba(138, 180, 232, 0.16) !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .bar-switch-btn,
+body.glory-skin-dark #ui-layer.arena-classic-hud .bar-switch-btn {
+    background: linear-gradient(180deg, #3a4254 0%, #1a2230 100%) !important;
+    color: #d8dee8 !important;
+    border-color: #0a1018 !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-sidebar,
+body.glory-skin-dark #ui-layer.arena-classic-hud .aog-sidebar,
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-chat,
+body.glory-skin-dark #ui-layer.arena-classic-hud .aog-chat,
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-player-frame,
+body.glory-skin-dark #ui-layer.arena-classic-hud .aog-player-frame {
+    background: rgba(10, 16, 24, 0.88) !important;
+    border-color: var(--a-classic-border) !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-chat-tabs .aog-btn,
+body.glory-skin-dark #ui-layer.arena-classic-hud .aog-chat-tabs .aog-btn {
+    background: linear-gradient(180deg, #2a3040 0%, #1a2230 100%) !important;
+    color: #d8dee8 !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-skill-qty-track .aog-bar-text,
+body.glory-skin-dark #ui-layer.arena-classic-hud .aog-skill-qty-track .aog-bar-text {
+    color: #e8eef6 !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-menu-bar,
+body.glory-skin-dark #ui-layer.arena-classic-hud .aog-menu-bar {
+    filter: none;
+}
+
+html.glory-skin-dark :root,
+body.glory-skin-dark {
+    --a-bg: #05070c;
+    --a-panel: linear-gradient(145deg, rgba(26, 34, 48, 0.96), rgba(10, 16, 24, 0.98));
+    --a-gold: #8ab4e8;
+    --a-gold-bright: #c8d0dc;
+    --a-text: #d8dee8;
+    --a-muted: #9aa8bc;
+    --a-border: rgba(106, 122, 144, 0.35);
+    --a-border-strong: rgba(138, 180, 232, 0.4);
+}
+
+/* Alle Classic-Goldrahmen (Inline-Styles + CSS) */
+html.glory-skin-dark .summary-leave-box,
+body.glory-skin-dark .summary-leave-box,
+html.glory-skin-dark #arena-vendor-panel,
+html.glory-skin-dark #arena-list-panel,
+html.glory-skin-dark #settings-modal.summary-leave-box,
+html.glory-skin-dark #quests-modal.summary-leave-box,
+html.glory-skin-dark #arena-name-hud.summary-leave-box {
+    background: linear-gradient(180deg, #4a5568 0%, #2a3040 35%, #3a4254 65%, #1a2230 100%) !important;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.85), inset 0 0 0 2px #6a7a90 !important;
+    color: #d8dee8 !important;
+}
+
+html.glory-skin-dark .summary-leave-frame,
+html.glory-skin-dark .arena-list-frame,
+html.glory-skin-dark .arena-name-hud-frame,
+html.glory-skin-dark #quests-modal .summary-leave-frame,
+html.glory-skin-dark #settings-modal .summary-leave-frame,
+html.glory-skin-dark #arena-vendor-panel .summary-leave-frame {
+    background: #121820 !important;
+    border-color: #0a1018 !important;
+    box-shadow: inset 0 0 0 1px rgba(138, 180, 232, 0.22) !important;
+}
+
+html.glory-skin-dark .summary-leave-title,
+html.glory-skin-dark .vendor-leave-header,
+html.glory-skin-dark .settings-leave-header,
+html.glory-skin-dark .quests-leave-header,
+html.glory-skin-dark .arena-list-header,
+html.glory-skin-dark #arena-list-panel-header,
+html.glory-skin-dark #quests-modal-drag {
+    background: linear-gradient(180deg, #2a3040 0%, #121820 100%) !important;
+    color: #e8eef6 !important;
+    border-bottom-color: #0a1018 !important;
+}
+
+html.glory-skin-dark .vendor-leave-body,
+html.glory-skin-dark .summary-leave-settings-body,
+html.glory-skin-dark .quests-leave-body,
+html.glory-skin-dark .quests-modal-body,
+html.glory-skin-dark .arena-list-body,
+html.glory-skin-dark .summary-leave-intro,
+html.glory-skin-dark .summary-leave-body,
+html.glory-skin-dark .summary-leave-footer,
+html.glory-skin-dark #arena-list-content {
+    background: #121820 !important;
+    color: #d8dee8 !important;
+    border-color: #0a1018 !important;
+}
+
+html.glory-skin-dark .summary-leave-cancel-btn,
+html.glory-skin-dark .vendor-leave-close-btn,
+html.glory-skin-dark .vendor-buy-btn,
+html.glory-skin-dark .settings-leave-close-btn,
+html.glory-skin-dark .quests-leave-close-btn,
+html.glory-skin-dark .arena-list-close-btn,
+html.glory-skin-dark .arena-list-switch-btn,
+html.glory-skin-dark .arena-settings-gfx-btn,
+html.glory-skin-dark .arena-settings-cache-btn {
+    background: linear-gradient(180deg, #4a5568 0%, #2a3040 55%, #1a2230 100%) !important;
+    color: #f0f4fa !important;
+    border-color: #0a1018 !important;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16) !important;
+}
+
+html.glory-skin-dark .vendor-head,
+html.glory-skin-dark .vendor-name,
+html.glory-skin-dark .vendor-qty,
+html.glory-skin-dark .arena-vendor-intro,
+html.glory-skin-dark .arena-vendor-trade-hint,
+html.glory-skin-dark .arena-settings-section-title,
+html.glory-skin-dark .arena-settings-status,
+html.glory-skin-dark .arena-settings-slider-label,
+html.glory-skin-dark .quest-goal-row,
+html.glory-skin-dark #quests-modal .quests-scroll-content,
+html.glory-skin-dark #quests-modal [style*="color:#000"] {
+    color: #d8dee8 !important;
+}
+
+html.glory-skin-dark .vendor-row,
+html.glory-skin-dark .vendor-row-divider,
+html.glory-skin-dark .vendor-section-divider,
+html.glory-skin-dark .arena-settings-section-divider {
+    border-top-color: #3a4860 !important;
+    box-shadow: inset 0 1px 0 rgba(138, 180, 232, 0.12) !important;
+}
+
+html.glory-skin-dark .summary-leave-settings-body::-webkit-scrollbar-track,
+html.glory-skin-dark .vendor-leave-body::-webkit-scrollbar-track,
+html.glory-skin-dark .arena-list-body::-webkit-scrollbar-track {
+    background: #0c1018 !important;
+    border-left-color: #3a4860 !important;
+}
+html.glory-skin-dark .summary-leave-settings-body::-webkit-scrollbar-thumb,
+html.glory-skin-dark .vendor-leave-body::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #6a7a90 0%, #2a3040 100%) !important;
+    border-color: #1a2230 !important;
+}
+html.glory-skin-dark .summary-leave-settings-body,
+html.glory-skin-dark .vendor-leave-body,
+html.glory-skin-dark .arena-list-body {
+    scrollbar-color: #6a7a90 #0c1018 !important;
+}
+
+html.glory-skin-dark .arena-settings-range {
+    accent-color: #6a7a90;
+}
+html.glory-skin-dark .arena-settings-range::-webkit-slider-thumb {
+    background: #8ab4e8 !important;
+}
+
+html.glory-skin-dark #alloy-modal,
+html.glory-skin-dark .alloy-modal,
+html.glory-skin-dark #ui-layer.arena-classic-hud .alloy-modal {
+    background: #121820 !important;
+    border-color: #6a7a90 !important;
+    color: #d8dee8 !important;
+}
+html.glory-skin-dark #ui-layer.arena-classic-hud .alloy-header,
+html.glory-skin-dark .alloy-header {
+    background: linear-gradient(180deg, #2a3040 0%, #121820 100%) !important;
+    color: #e8eef6 !important;
+    border-color: #0a1018 !important;
+}
+html.glory-skin-dark #ui-layer.arena-classic-hud .alloy-item,
+html.glory-skin-dark .alloy-item {
+    background: #0c1018 !important;
+    border-color: #3a4860 !important;
+    color: #d8dee8 !important;
+}
+html.glory-skin-dark .alloy-item b,
+html.glory-skin-dark .alloy-item div {
+    color: #d8dee8 !important;
+}
+
+html.glory-skin-dark .arena-list-row {
+    border-color: #3a4860 !important;
+    color: #d8dee8 !important;
+}
+html.glory-skin-dark #arena-list-panel .arena-list-row:nth-child(odd) {
+    background: rgba(128, 22, 16, 0.55) !important;
+}
+html.glory-skin-dark #arena-list-panel .arena-list-row:nth-child(even) {
+    background: rgba(36, 6, 4, 0.72) !important;
+}
+html.glory-skin-dark .arena-list-row.current-location {
+    outline: 1px solid rgba(120, 200, 120, 0.45);
+}
+html.glory-skin-dark #quest-info-banner {
+    border-color: #6a7a90 !important;
+}
+
+html.glory-skin-dark #game-container #ui-layer.arena-classic-hud #arena-list-panel.summary-leave-box,
+html.glory-skin-dark #game-container #arena-list-panel.summary-leave-box,
+html.glory-skin-dark #ui-layer.arena-classic-hud #settings-modal,
+html.glory-skin-dark #game-container #settings-modal,
+html.glory-skin-dark #settings-modal.summary-leave-box,
+html.glory-skin-dark #game-container #ui-layer.arena-classic-hud #quests-modal.summary-leave-box,
+html.glory-skin-dark #game-container #quests-modal.summary-leave-box,
+html.glory-skin-dark #game-container #ui-layer.arena-classic-hud #arena-vendor-panel.summary-leave-box,
+html.glory-skin-dark #game-container #arena-vendor-panel.summary-leave-box {
+    background: linear-gradient(180deg, #4a5568 0%, #2a3040 35%, #3a4254 65%, #1a2230 100%) !important;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.85), inset 0 0 0 2px #6a7a90 !important;
+    color: #d8dee8 !important;
+}
+
+html.glory-skin-dark #game-container #arena-list-panel.summary-leave-box .arena-list-frame,
+html.glory-skin-dark #game-container #quests-modal.summary-leave-box .summary-leave-frame,
+html.glory-skin-dark #settings-modal .summary-leave-frame,
+html.glory-skin-dark #game-container #arena-vendor-panel.summary-leave-box .summary-leave-frame {
+    background: #121820 !important;
+    border-color: #0a1018 !important;
+    box-shadow: inset 0 0 0 1px rgba(138, 180, 232, 0.22) !important;
+}
+
+html.glory-skin-dark #game-container #arena-list-panel.summary-leave-box .arena-list-leave-header,
+html.glory-skin-dark #game-container #quests-modal.summary-leave-box .quests-leave-header,
+html.glory-skin-dark #settings-modal .settings-leave-header,
+html.glory-skin-dark #game-container #arena-vendor-panel.summary-leave-box .vendor-leave-header {
+    background: linear-gradient(180deg, #2a3040 0%, #121820 100%) !important;
+    color: #e8eef6 !important;
+    border-bottom-color: #0a1018 !important;
+}
+
+html.glory-skin-dark #game-container #arena-list-panel.summary-leave-box .arena-list-body,
+html.glory-skin-dark #game-container #arena-list-panel.summary-leave-box #arena-list-content,
+html.glory-skin-dark #game-container #quests-modal.summary-leave-box .quests-leave-body,
+html.glory-skin-dark #game-container #quests-modal.summary-leave-box .quests-modal-body,
+html.glory-skin-dark #settings-modal .settings-body,
+html.glory-skin-dark #game-container #arena-vendor-panel.summary-leave-box .vendor-leave-body {
+    background: #121820 !important;
+    color: #d8dee8 !important;
+}
+
+html.glory-skin-dark #game-container #quests-modal.summary-leave-box .quest-progress-fill {
+    background: linear-gradient(90deg, #2a4868, #8ab4e8) !important;
+}
+
+html.glory-skin-dark #game-container #arena-list-panel.summary-leave-box button,
+html.glory-skin-dark #game-container #quests-modal.summary-leave-box button,
+html.glory-skin-dark #settings-modal button,
+html.glory-skin-dark #game-container #arena-vendor-panel.summary-leave-box button {
+    background: linear-gradient(180deg, #4a5568 0%, #2a3040 55%, #1a2230 100%) !important;
+    color: #f0f4fa !important;
+    border-color: #0a1018 !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-side-btn,
+html.glory-skin-dark #ui-layer.arena-classic-hud #hud-hide-side-btn,
+html.glory-skin-dark #ui-layer.arena-classic-hud #arena-list-side-btn,
+html.glory-skin-dark #ui-layer.arena-classic-hud #vendor-side-btn {
+    background: linear-gradient(180deg, #3a4254 0%, #1a2230 55%, #0c1018 100%) !important;
+    border: 2px solid #6a7a90 !important;
+    color: #d8dee8 !important;
+    box-shadow: 0 0 5px #000 !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-stats-box,
+html.glory-skin-dark #ui-layer.arena-classic-hud #arena-current-stats-box {
+    background: #121820 !important;
+    border: 2px solid #6a7a90 !important;
+    color: #d8dee8 !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-chat,
+html.glory-skin-dark #ui-layer.arena-classic-hud #game-chat {
+    background: rgba(10, 16, 24, 0.94) !important;
+    border-color: #6a7a90 !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-chat-header,
+html.glory-skin-dark #ui-layer.arena-classic-hud #chat-header {
+    background: linear-gradient(180deg, #2a3040 0%, #121820 100%) !important;
+    color: #e8eef6 !important;
+    border-bottom-color: #0a1018 !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-chat-tabs {
+    background: rgba(12, 16, 24, 0.92) !important;
+    border-bottom-color: #3a4860 !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-chat-content {
+    background: linear-gradient(180deg, rgba(18, 24, 32, 0.95), rgba(10, 16, 24, 0.95)) !important;
+    color: #d8dee8 !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-chat .chat-pane > .chat-msg:nth-child(odd),
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-chat .chat-pane > .sys-msg:nth-child(odd) {
+    background: rgba(128, 22, 16, 0.55) !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-chat .chat-pane > .chat-msg:nth-child(even),
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-chat .chat-pane > .sys-msg:nth-child(even) {
+    background: rgba(36, 6, 4, 0.72) !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-chat-input {
+    background: rgba(8, 12, 20, 0.92) !important;
+    border-top-color: #3a4860 !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-chat-input input,
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-chat-input #chat-input {
+    background: #0a1018 !important;
+    color: #e8eef6 !important;
+    border-color: #6a7a90 !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-chat-input input::placeholder,
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-chat-input #chat-input::placeholder {
+    color: #9aa8bc !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-emoji-btn {
+    background: #121820 !important;
+    border-color: #6a7a90 !important;
+    color: #d8dee8 !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .aog-chat .chat-resizer {
+    border-color: rgba(138, 180, 232, 0.45) !important;
+    background: linear-gradient(135deg, rgba(138, 180, 232, 0.35), rgba(26, 36, 56, 0.25)) !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .arena-classic-br-frame {
+    background: linear-gradient(180deg, #1a2230 0%, #0c1018 100%) !important;
+    border-color: #6a7a90 !important;
+    box-shadow: inset 0 1px 0 rgba(138, 180, 232, 0.16) !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .arena-classic-br-pv {
+    background: linear-gradient(180deg, #2a3040 0%, #1a2230 55%, #121820 100%) !important;
+    border-color: #6a7a90 !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .arena-classic-br-pv-text {
+    color: #e8eef6 !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .arena-classic-br-sp-track {
+    background: #0a1018 !important;
+    border-color: #6a7a90 !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .arena-classic-br-sp-fill {
+    background: linear-gradient(180deg, #8ab4e8 0%, #4a78b0 45%, #2a4868 100%) !important;
+    box-shadow: 0 0 5px rgba(138, 180, 232, 0.45), inset 0 1px 0 rgba(200, 220, 255, 0.25) !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .arena-classic-br-bottom {
+    border-top-color: #3a4860 !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .arena-classic-br-cell {
+    background: linear-gradient(180deg, #1a2230 0%, #121820 55%, #0c1018 100%) !important;
+    border-right-color: #3a4860 !important;
+    box-shadow: inset 0 1px 0 rgba(138, 180, 232, 0.08) !important;
+}
+
+html.glory-skin-dark #ui-layer.arena-classic-hud .arena-classic-br-cell-text {
+    color: #d8dee8 !important;
+}
+
+html.glory-skin-dark #game-container #summary-modal .modal-box.summary-leave-box,
+html.glory-skin-dark #summary-modal .modal-box.summary-leave-box {
+    background: linear-gradient(180deg, #4a5568 0%, #2a3040 35%, #3a4254 65%, #1a2230 100%) !important;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.85), inset 0 0 0 2px #6a7a90 !important;
+    color: #d8dee8 !important;
+}
+
+html.glory-skin-dark #game-container #summary-modal .summary-leave-frame,
+html.glory-skin-dark #summary-modal .summary-leave-frame {
+    background: #121820 !important;
+    border-color: #0a1018 !important;
+    box-shadow: inset 0 0 0 1px rgba(138, 180, 232, 0.22) !important;
+}
+
+html.glory-skin-dark #game-container #summary-modal .modal-title.summary-leave-title,
+html.glory-skin-dark #summary-modal .modal-title.summary-leave-title {
+    background: linear-gradient(180deg, #2a3040 0%, #121820 100%) !important;
+    color: #e8eef6 !important;
+    border-bottom-color: #0a1018 !important;
+}
+
+html.glory-skin-dark #game-container #summary-modal .summary-leave-intro,
+html.glory-skin-dark #summary-modal .summary-leave-intro,
+html.glory-skin-dark #game-container #summary-modal .summary-leave-body,
+html.glory-skin-dark #summary-modal .summary-leave-body,
+html.glory-skin-dark #game-container #summary-modal .summary-silver-tip,
+html.glory-skin-dark #summary-modal .summary-silver-tip {
+    background: #121820 !important;
+    color: #d8dee8 !important;
+}
+
+html.glory-skin-dark #game-container #summary-modal .summary-stat-row:nth-child(odd),
+html.glory-skin-dark #summary-modal .summary-stat-row:nth-child(odd) {
+    background: rgba(128, 22, 16, 0.55) !important;
+    color: #e6cc93 !important;
+}
+
+html.glory-skin-dark #game-container #summary-modal .summary-stat-row:nth-child(even),
+html.glory-skin-dark #summary-modal .summary-stat-row:nth-child(even) {
+    background: rgba(36, 6, 4, 0.72) !important;
+    color: #e6cc93 !important;
+}
+
+html.glory-skin-dark #game-container #summary-modal .summary-stat-value,
+html.glory-skin-dark #summary-modal .summary-stat-value {
+    color: #8ab4e8 !important;
+}
+
+html.glory-skin-dark #game-container #summary-modal .summary-leave-footer,
+html.glory-skin-dark #summary-modal .summary-leave-footer {
+    background: #0c1018 !important;
+}
+
+html.glory-skin-dark #game-container #summary-modal .summary-leave-countdown,
+html.glory-skin-dark #summary-modal .summary-leave-countdown {
+    background: #0a1018 !important;
+    color: #d8dee8 !important;
+}
+
+html.glory-skin-dark #game-container #summary-modal .summary-leave-cancel-btn,
+html.glory-skin-dark #summary-modal .summary-leave-cancel-btn {
+    background: linear-gradient(180deg, #4a5568 0%, #2a3040 55%, #1a2230 100%) !important;
+    color: #f0f4fa !important;
+    border-color: #0a1018 !important;
+}
+

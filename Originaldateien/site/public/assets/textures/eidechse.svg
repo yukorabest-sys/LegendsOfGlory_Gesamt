@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 64" width="160" height="64">
+  <title>Eidechse</title>
+  <defs>
+    <linearGradient id="lizBody" x1="0" y1="0" x2="1" y2="0.35">
+      <stop offset="0%" stop-color="#7a9a48"/>
+      <stop offset="35%" stop-color="#6a8a3c"/>
+      <stop offset="70%" stop-color="#5a7834"/>
+      <stop offset="100%" stop-color="#4a6428"/>
+    </linearGradient>
+    <linearGradient id="lizBelly" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c8b878"/>
+      <stop offset="100%" stop-color="#a89858"/>
+    </linearGradient>
+    <linearGradient id="lizTail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5a7834"/>
+      <stop offset="100%" stop-color="#3a5018"/>
+    </linearGradient>
+    <radialGradient id="lizEye" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#2a2010"/>
+      <stop offset="70%" stop-color="#0a0804"/>
+      <stop offset="100%" stop-color="#000"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Soft contact shadow -->
+  <ellipse cx="72" cy="56" rx="48" ry="5" fill="#2a1c0c" opacity="0.22"/>
+
+  <!-- Tail -->
+  <path d="M96,34 C112,30 128,28 142,22 C150,18 156,20 154,26 C148,34 132,38 116,40 C108,41 100,40 96,38 Z"
+        fill="url(#lizTail)" stroke="#3a5018" stroke-width="0.6"/>
+  <path d="M100,36 C118,32 136,28 150,24" fill="none" stroke="#8aaa58" stroke-width="0.7" opacity="0.45"/>
+
+  <!-- Hind legs -->
+  <path d="M78,40 C82,46 86,52 84,56 C80,56 76,50 74,44 Z" fill="#5a7834" stroke="#3a5018" stroke-width="0.5"/>
+  <path d="M70,42 C66,48 62,54 64,56 C68,56 72,50 74,44 Z" fill="#5a7834" stroke="#3a5018" stroke-width="0.5"/>
+  <!-- Toes hind -->
+  <path d="M84,56 L88,58 M84,56 L86,60 M84,56 L82,60" stroke="#3a5018" stroke-width="0.8" stroke-linecap="round"/>
+  <path d="M64,56 L60,58 M64,56 L62,60 M64,56 L66,60" stroke="#3a5018" stroke-width="0.8" stroke-linecap="round"/>
+
+  <!-- Body -->
+  <ellipse cx="62" cy="34" rx="28" ry="11" fill="url(#lizBody)" stroke="#3a5018" stroke-width="0.7"/>
+  <ellipse cx="64" cy="37" rx="22" ry="6" fill="url(#lizBelly)" opacity="0.75"/>
+  <!-- Scale / spots -->
+  <g fill="#4a6428" opacity="0.45">
+    <ellipse cx="50" cy="30" rx="2.2" ry="1.4"/>
+    <ellipse cx="58" cy="28" rx="1.8" ry="1.2"/>
+    <ellipse cx="66" cy="29" rx="2" ry="1.3"/>
+    <ellipse cx="74" cy="31" rx="1.6" ry="1.1"/>
+    <ellipse cx="54" cy="34" rx="1.5" ry="1"/>
+    <ellipse cx="70" cy="33" rx="1.7" ry="1.1"/>
+  </g>
+  <path d="M36,34 C48,28 70,27 88,32" fill="none" stroke="#8aaa58" stroke-width="0.8" opacity="0.35"/>
+
+  <!-- Front legs -->
+  <path d="M48,38 C44,46 40,52 42,55 C46,55 50,48 52,42 Z" fill="#5a7834" stroke="#3a5018" stroke-width="0.5"/>
+  <path d="M42,40 C38,46 34,52 36,55 C40,55 44,48 46,42 Z" fill="#5a7834" stroke="#3a5018" stroke-width="0.5"/>
+  <path d="M42,55 L38,57 M42,55 L40,59 M42,55 L44,59" stroke="#3a5018" stroke-width="0.75" stroke-linecap="round"/>
+  <path d="M36,55 L32,57 M36,55 L34,59 M36,55 L38,59" stroke="#3a5018" stroke-width="0.75" stroke-linecap="round"/>
+
+  <!-- Head -->
+  <ellipse cx="32" cy="32" rx="12" ry="8" fill="url(#lizBody)" stroke="#3a5018" stroke-width="0.65"/>
+  <ellipse cx="30" cy="34" rx="8" ry="4" fill="url(#lizBelly)" opacity="0.65"/>
+  <!-- Snout -->
+  <path d="M22,32 C18,31 14,32 12,34 C14,36 18,36 22,35 Z" fill="#6a8a3c" stroke="#3a5018" stroke-width="0.5"/>
+  <!-- Eye -->
+  <circle cx="28" cy="29" r="2.1" fill="url(#lizEye)"/>
+  <circle cx="27.4" cy="28.4" r="0.55" fill="#e8e0c8" opacity="0.7"/>
+  <!-- Ear opening -->
+  <ellipse cx="36" cy="30" rx="1.4" ry="1.8" fill="#3a5018" opacity="0.35"/>
+  <!-- Mouth line -->
+  <path d="M14,34 C18,35.5 24,35.5 28,34" fill="none" stroke="#3a5018" stroke-width="0.55" opacity="0.55"/>
+</svg>

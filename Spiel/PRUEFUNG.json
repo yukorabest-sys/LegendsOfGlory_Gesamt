@@ -1,0 +1,46 @@
+{
+    "original_views":  24,
+    "maps":  7,
+    "catalog_entries":  56,
+    "unit_tests_passed":  26,
+    "direct_http_resources_checked":  180,
+    "direct_http_errors":  0,
+    "logo_removed":  true,
+    "arena_selection_browser_verified":  {
+                                             "league_id":  5,
+                                             "pages":  2,
+                                             "maps":  7
+                                         },
+    "arena_switch_browser_verified":  {
+                                          "from":  156,
+                                          "to":  143,
+                                          "preview":  true
+                                      },
+    "local_melee_browser_verified":  {
+                                         "weapon_damage":  214,
+                                         "base_damage":  8,
+                                         "damage":  2838,
+                                         "enemy_hp_before":  1049247,
+                                         "enemy_hp_after":  1046409,
+                                         "preview":  true
+                                     },
+    "limitations":  [
+                        "Andere Ligen nicht vom Live-Server freigegeben",
+                        "Mehrspielerdienst und vollständige Serverregeln fehlen",
+                        "Drei zusätzliche Editor-Modelle nicht am angegebenen Pfad verfügbar"
+                    ],
+    "ui_theme":  {
+                     "file":  "gamer-theme.css",
+                     "applied_to":  [
+                                        "Lagerstätte",
+                                        "Markt",
+                                        "Bank",
+                                        "Kampfplätze",
+                                        "Arena-HUD",
+                                        "lokale Ersatzseiten"
+                                    ],
+                     "art_assets_modified":  false,
+                     "gameplay_logic_modified":  false,
+                     "responsive_overflow_fixed":  true
+                 }
+}

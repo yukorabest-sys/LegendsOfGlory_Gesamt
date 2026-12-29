@@ -1,0 +1,2043 @@
+[
+  {
+    "path": "assets/modele/objekte/baum.glb",
+    "bytes": 15042628,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/modele/objekte/baumgroß.glb",
+    "bytes": 3972748,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/modele/objekte/brunnen.glb",
+    "bytes": 30085688,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/modele/objekte/columns.glb",
+    "bytes": 3995540,
+    "animations": [],
+    "extensions": [
+      "KHR_texture_transform"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/modele/objekte/hütte.glb",
+    "bytes": 69932528,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/modele/objekte/krug.glb",
+    "bytes": 5846360,
+    "animations": [],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/modele/objekte/landscape_living_wall_university_of_greenwich.glb",
+    "bytes": 33463344,
+    "animations": [],
+    "extensions": [],
+    "meshes": 13
+  },
+  {
+    "path": "assets/modele/objekte/low_poly_forest_tree_pack.glb",
+    "bytes": 10258136,
+    "animations": [],
+    "extensions": [],
+    "meshes": 30
+  },
+  {
+    "path": "assets/modele/objekte/mossy_stone_wall.glb",
+    "bytes": 8152892,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/modele/objekte/old_skull.glb",
+    "bytes": 5490152,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/modele/objekte/plants_ready.glb",
+    "bytes": 16415424,
+    "animations": [],
+    "extensions": [],
+    "meshes": 3
+  },
+  {
+    "path": "assets/modele/objekte/saeule1.glb",
+    "bytes": 17500164,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/modele/objekte/stein-klein.glb",
+    "bytes": 2624440,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/modele/objekte/stein.glb",
+    "bytes": 13164944,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/modele/objekte/steinwand.glb",
+    "bytes": 592288,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/modele/objekte/stone_01.glb",
+    "bytes": 946864,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/modele/objekte/stone_wall.glb",
+    "bytes": 4609288,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/modele/objekte/stone_wall_scan.glb",
+    "bytes": 9654504,
+    "animations": [],
+    "extensions": [],
+    "meshes": 3
+  },
+  {
+    "path": "assets/modele/objekte/stumpf.glb",
+    "bytes": 8287184,
+    "animations": [],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/modele/objekte/wald.glb",
+    "bytes": 14782756,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1480
+  },
+  {
+    "path": "assets/modele/objekte/wall_08.glb",
+    "bytes": 11569692,
+    "animations": [],
+    "extensions": [],
+    "meshes": 4
+  },
+  {
+    "path": "assets/models/1/1.glb",
+    "bytes": 851760,
+    "animations": [
+      "Armature|Unreal Take|baselayer"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/1axt.glb",
+    "bytes": 311280,
+    "animations": [],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/2halbmond-axt.glb",
+    "bytes": 311280,
+    "animations": [],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/2kurzschwert.glb",
+    "bytes": 811004,
+    "animations": [],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/admin/admin_attack.glb",
+    "bytes": 10275536,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/admin/admin_dead.glb",
+    "bytes": 10287772,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/admin/admin_idle.glb",
+    "bytes": 10293308,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/admin/admin_walk.glb",
+    "bytes": 10307308,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/axt.glb",
+    "bytes": 1531180,
+    "animations": [],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/barbarenschwertgold.glb",
+    "bytes": 12064060,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/barbarenschwertsilber.glb",
+    "bytes": 9607424,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/bastard.glb",
+    "bytes": 27303712,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/bastardg.glb",
+    "bytes": 6900328,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/bastardplatin.glb",
+    "bytes": 6570324,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/bastardprügelsilber.glb",
+    "bytes": 8589028,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/bastards.glb",
+    "bytes": 8480936,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/bear/bear_attack.glb",
+    "bytes": 1973332,
+    "animations": [
+      "Attack_StandAngry_01_Low"
+    ],
+    "extensions": [],
+    "meshes": 3
+  },
+  {
+    "path": "assets/models/bear/bear_dead.glb",
+    "bytes": 1910348,
+    "animations": [
+      "Death_Stand_R01"
+    ],
+    "extensions": [],
+    "meshes": 3
+  },
+  {
+    "path": "assets/models/bear/bear_full.glb",
+    "bytes": 7726596,
+    "animations": [
+      "idle",
+      "walk",
+      "attack",
+      "dead"
+    ],
+    "extensions": [],
+    "meshes": 12
+  },
+  {
+    "path": "assets/models/bear/bear_idle.glb",
+    "bytes": 1985480,
+    "animations": [
+      "Stand_Idle_02"
+    ],
+    "extensions": [],
+    "meshes": 3
+  },
+  {
+    "path": "assets/models/bear/bear_walk.glb",
+    "bytes": 1921392,
+    "animations": [
+      "walk"
+    ],
+    "extensions": [],
+    "meshes": 3
+  },
+  {
+    "path": "assets/models/bearalt/1.glb",
+    "bytes": 1087272,
+    "animations": [
+      "Armature|Unreal Take|baselayer"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/blutkeule.glb",
+    "bytes": 11392764,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/blutkeuleg.glb",
+    "bytes": 12833224,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/cornu.glb",
+    "bytes": 12068700,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/cornug.glb",
+    "bytes": 10875576,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/drache.glb",
+    "bytes": 7699276,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/drachenei.glb",
+    "bytes": 15085864,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/drachentoeter.glb",
+    "bytes": 9000752,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/drachentöter.glb",
+    "bytes": 9000752,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/elefant/attack.glb",
+    "bytes": 13207868,
+    "animations": [
+      "Take 001"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/elefant/elefant_combined.glb",
+    "bytes": 13970596,
+    "animations": [
+      "idle",
+      "walk",
+      "attack",
+      "dead"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/elefant/elefant_full.glb",
+    "bytes": 52821076,
+    "animations": [
+      "idle",
+      "walk",
+      "attack",
+      "dead"
+    ],
+    "extensions": [],
+    "meshes": 4
+  },
+  {
+    "path": "assets/models/elefant/idle.glb",
+    "bytes": 13300180,
+    "animations": [
+      "Take 001"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/elefant/idle2.glb",
+    "bytes": 13192368,
+    "animations": [
+      "Take 001"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/elefant/walk.glb",
+    "bytes": 13198492,
+    "animations": [
+      "Take 001"
+    ],
+    "extensions": [],
+    "meshes": 2
+  },
+  {
+    "path": "assets/models/elephas/attack.glb",
+    "bytes": 1774028,
+    "animations": [
+      "Take 001"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/elephas/dead.glb",
+    "bytes": 1732700,
+    "animations": [
+      "Take 001"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/elephas/idle.glb",
+    "bytes": 1860284,
+    "animations": [
+      "Take 001"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/elephas/walk.glb",
+    "bytes": 1764112,
+    "animations": [
+      "Take 001"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/falcatagold.glb",
+    "bytes": 12064060,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/falcataklinge.glb",
+    "bytes": 11297548,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/flegelplatin.glb",
+    "bytes": 8819628,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/fleisch.glb",
+    "bytes": 105976,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/geschenk.glb",
+    "bytes": 9021356,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/goldaxt.glb",
+    "bytes": 8249248,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/goldgladius.glb",
+    "bytes": 9969868,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/halbmondaxt.glb",
+    "bytes": 6113752,
+    "animations": [],
+    "extensions": [
+      "KHR_draco_mesh_compression"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/halbmondgold.glb",
+    "bytes": 10326388,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/halbmondplatin.glb",
+    "bytes": 9417496,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/items/gold.glb",
+    "bytes": 2186068,
+    "animations": [],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/items/jackpot.glb",
+    "bytes": 5779660,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/items/silber.glb",
+    "bytes": 5466128,
+    "animations": [],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/kampfbeilg.glb",
+    "bytes": 10055468,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/kampfbeils.glb",
+    "bytes": 11076080,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/khalbmondaxt.glb",
+    "bytes": 11036752,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/khalbmondaxt_low.glb",
+    "bytes": 1254688,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/khammer.glb",
+    "bytes": 12365032,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/khammer_low.glb",
+    "bytes": 1285052,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/khelm.glb",
+    "bytes": 12448336,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/khelm_low.glb",
+    "bytes": 1694416,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/kiste.glb",
+    "bytes": 4195508,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/kiste2.glb",
+    "bytes": 6188808,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/knochenbrecher.glb",
+    "bytes": 10415876,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/knochenbrecherg.glb",
+    "bytes": 13246848,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/kpruegel_low.glb",
+    "bytes": 1219116,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/kprügel.glb",
+    "bytes": 10483840,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/kuerbis.glb",
+    "bytes": 9369992,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/kuerbis2.glb",
+    "bytes": 7977016,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/kuerbisgeist.glb",
+    "bytes": 1394040,
+    "animations": [
+      "attack",
+      "dead",
+      "idle",
+      "walk"
+    ],
+    "extensions": [],
+    "meshes": 8
+  },
+  {
+    "path": "assets/models/kuerbismantel.glb",
+    "bytes": 1040620,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/kurzschwert.glb",
+    "bytes": 811004,
+    "animations": [],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/langaxt.glb",
+    "bytes": 33411836,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/lanze.glb",
+    "bytes": 5837904,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/lebhalbmondaxt.glb",
+    "bytes": 4581432,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/lionei.glb",
+    "bytes": 9298396,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/lionm/lionm_attack.glb",
+    "bytes": 959200,
+    "animations": [
+      "Atk4"
+    ],
+    "extensions": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/lionm/lionm_dead.glb",
+    "bytes": 1004972,
+    "animations": [
+      "Die"
+    ],
+    "extensions": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/lionm/lionm_full.glb",
+    "bytes": 1250224,
+    "animations": [
+      "idle",
+      "walk",
+      "attack",
+      "dead"
+    ],
+    "extensions": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/lionm/lionm_idle.glb",
+    "bytes": 928540,
+    "animations": [
+      "Idle"
+    ],
+    "extensions": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/lionm/lionm_walk.glb",
+    "bytes": 954588,
+    "animations": [
+      "Walk"
+    ],
+    "extensions": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/lionw/lionw_attack.glb",
+    "bytes": 6851512,
+    "animations": [
+      "Lioness|A_StandStraight2Frighten_F"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/lionw/lionw_dead.glb",
+    "bytes": 6905004,
+    "animations": [
+      "Lioness|A_WalkSlowWounded2Lying"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/lionw/lionw_idle.glb",
+    "bytes": 7510756,
+    "animations": [
+      "Lioness|A_Lion_Idle"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/lionw/lionw_walk.glb",
+    "bytes": 6862164,
+    "animations": [
+      "Lioness|A_WalkFast_F"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/löwe.glb",
+    "bytes": 958788,
+    "animations": [
+      "Armature|Unreal Take|baselayer"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/magnus/magnus_attack.glb",
+    "bytes": 1219824,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/magnus/magnus_dead.glb",
+    "bytes": 1283184,
+    "animations": [
+      "Armature|mixamo.com|Layer0"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/magnus/magnus_idle.glb",
+    "bytes": 1208136,
+    "animations": [
+      "idle"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/magnus/magnus_walk.glb",
+    "bytes": 1211652,
+    "animations": [
+      "walk"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/Magnus_Body1/magnus_body1_attack.glb",
+    "bytes": 4852572,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/Magnus_Body1/magnus_body1_dead.glb",
+    "bytes": 4952416,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/Magnus_Body1/magnus_body1_idle.glb",
+    "bytes": 4877680,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/Magnus_Body1/magnus_body1_walk.glb",
+    "bytes": 4860336,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/Magnus_Body2/magnus_body2_attack.glb",
+    "bytes": 5366644,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/Magnus_Body2/magnus_body2_dead.glb",
+    "bytes": 5451436,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/Magnus_Body2/magnus_body2_idle.glb",
+    "bytes": 5375940,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/Magnus_Body2/magnus_body2_walk.glb",
+    "bytes": 5369200,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/Magnus_Body3/magnus_body3_attack.glb",
+    "bytes": 5137216,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/Magnus_Body3/magnus_body3_dead.glb",
+    "bytes": 5212620,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/Magnus_Body3/magnus_body3_idle.glb",
+    "bytes": 5138568,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/Magnus_Body3/magnus_body3_walk.glb",
+    "bytes": 5120524,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/magnus_tier1/magnus_tier1_attack.glb",
+    "bytes": 7067592,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/magnus_tier1/magnus_tier1_dead.glb",
+    "bytes": 7147384,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/magnus_tier1/magnus_tier1_full.glb",
+    "bytes": 7348708,
+    "animations": [
+      "idle",
+      "walk",
+      "attack",
+      "dead"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/magnus_tier1/magnus_tier1_idle.glb",
+    "bytes": 7068324,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/magnus_tier1/magnus_tier1_walk.glb",
+    "bytes": 7062164,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/magnus_tier2/magnus_tier2_attack.glb",
+    "bytes": 7774476,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/magnus_tier2/magnus_tier2_dead.glb",
+    "bytes": 7783904,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/magnus_tier2/magnus_tier2_full.glb",
+    "bytes": 7896916,
+    "animations": [
+      "idle",
+      "walk",
+      "attack",
+      "dead"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/magnus_tier2/magnus_tier2_idle.glb",
+    "bytes": 7773624,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/magnus_tier2/magnus_tier2_walk.glb",
+    "bytes": 7770032,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/magnus_tier3/.glb",
+    "bytes": 4080816,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 2
+  },
+  {
+    "path": "assets/models/magnus_tier3/magnus_tier3_attack.glb",
+    "bytes": 7796812,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/magnus_tier3/magnus_tier3_dead.glb",
+    "bytes": 7849520,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/magnus_tier3/magnus_tier3_full.glb",
+    "bytes": 4255912,
+    "animations": [
+      "idle",
+      "walk",
+      "attack",
+      "dead"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/magnus_tier3/magnus_tier3_hurt.glb",
+    "bytes": 3939448,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 2
+  },
+  {
+    "path": "assets/models/magnus_tier3/magnus_tier3_idle.glb",
+    "bytes": 4064208,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/magnus_tier3/magnus_tier3_skill.glb",
+    "bytes": 3988520,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 2
+  },
+  {
+    "path": "assets/models/magnus_tier3/magnus_tier3_walk.glb",
+    "bytes": 3896004,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/neu/neu_attack.glb",
+    "bytes": 1289248,
+    "animations": [
+      "attack"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/neu/neu_dead.glb",
+    "bytes": 1288644,
+    "animations": [
+      "dead"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/neu/neu_full.glb",
+    "bytes": 1663360,
+    "animations": [
+      "idle",
+      "walk",
+      "attack",
+      "dead"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/neu/neu_idle.glb",
+    "bytes": 1399364,
+    "animations": [
+      "idle"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/neu/neu_walk.glb",
+    "bytes": 1296900,
+    "animations": [
+      "walk"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/objekte/baum.glb",
+    "bytes": 15042628,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/objekte/saeule1.glb",
+    "bytes": 17500164,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/praeferoxei.glb",
+    "bytes": 15353756,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/preafox/preafox_attack.glb",
+    "bytes": 485328,
+    "animations": [
+      "Take 001"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/preafox/preafox_dead.glb",
+    "bytes": 515104,
+    "animations": [
+      "Take 001"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/preafox/preafox_full.glb",
+    "bytes": 1905924,
+    "animations": [
+      "idle",
+      "walk",
+      "attack",
+      "dead"
+    ],
+    "extensions": [],
+    "meshes": 4
+  },
+  {
+    "path": "assets/models/preafox/preafox_idle.glb",
+    "bytes": 480152,
+    "animations": [
+      "Take 001"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/preafox/preafox_walk.glb",
+    "bytes": 477744,
+    "animations": [
+      "Take 001"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/priscus/priscus_attack.glb",
+    "bytes": 1514028,
+    "animations": [
+      "attack"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/priscus/priscus_dead.glb",
+    "bytes": 1557064,
+    "animations": [
+      "dead"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/priscus/priscus_idle.glb",
+    "bytes": 1502608,
+    "animations": [
+      "idle"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/priscus/priscus_walk.glb",
+    "bytes": 1496412,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/priscus_tier1/priscus_tier1_attack.glb",
+    "bytes": 4961344,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/priscus_tier1/priscus_tier1_dead.glb",
+    "bytes": 5004276,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/priscus_tier1/priscus_tier1_full.glb",
+    "bytes": 5125780,
+    "animations": [
+      "idle",
+      "walk",
+      "attack",
+      "dead"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/priscus_tier1/priscus_tier1_idle.glb",
+    "bytes": 4969016,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/priscus_tier1/priscus_tier1_walk.glb",
+    "bytes": 4956552,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/priscus_tier2/priscus_tier2_attack.glb",
+    "bytes": 5408360,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/priscus_tier2/priscus_tier2_dead.glb",
+    "bytes": 5451668,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/priscus_tier2/priscus_tier2_full.glb",
+    "bytes": 5565244,
+    "animations": [
+      "idle",
+      "walk",
+      "attack",
+      "dead"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/priscus_tier2/priscus_tier2_idle.glb",
+    "bytes": 5407508,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/priscus_tier2/priscus_tier2_walk.glb",
+    "bytes": 5404124,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/priscus_tier3/priscus_tier3_attack.glb",
+    "bytes": 1196072,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/priscus_tier3/priscus_tier3_dead.glb",
+    "bytes": 1227740,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/priscus_tier3/priscus_tier3_full.glb",
+    "bytes": 1395324,
+    "animations": [
+      "idle",
+      "walk",
+      "attack",
+      "dead"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/priscus_tier3/priscus_tier3_idle.glb",
+    "bytes": 1251228,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/priscus_tier3/priscus_tier3_walk.glb",
+    "bytes": 1190000,
+    "animations": [
+      "Armature|mixamo.com|Layer0"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/schild.glb",
+    "bytes": 4510496,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/schneemannkiste.glb",
+    "bytes": 4424472,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/schwein.glb",
+    "bytes": 1239228,
+    "animations": [
+      "Armature|Unreal Take|baselayer"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/silbergladius.glb",
+    "bytes": 11652684,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/skills/akutestaerke.glb",
+    "bytes": 3200008,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/skills/ewigemacht.glb",
+    "bytes": 4488904,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/skills/intuitiveagilitaet.glb",
+    "bytes": 4465520,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/skills/mutigeabwehr.glb",
+    "bytes": 4879440,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/todesklaues.glb",
+    "bytes": 12597204,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/todeskralle.glb",
+    "bytes": 16924368,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/valerias_tier1/valerias_tier1_attack.glb",
+    "bytes": 7634188,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/valerias_tier1/valerias_tier1_dead.glb",
+    "bytes": 7677848,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/valerias_tier1/valerias_tier1_full.glb",
+    "bytes": 7791248,
+    "animations": [
+      "idle",
+      "walk",
+      "attack",
+      "dead"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/valerias_tier1/valerias_tier1_idle.glb",
+    "bytes": 7633100,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/valerias_tier1/valerias_tier1_walk.glb",
+    "bytes": 7629688,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/valerias_tier2/valerias_tier2_attack.glb",
+    "bytes": 8146192,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/valerias_tier2/valerias_tier2_dead.glb",
+    "bytes": 8226184,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/valerias_tier2/valerias_tier2_full.glb",
+    "bytes": 8428312,
+    "animations": [
+      "idle",
+      "walk",
+      "attack",
+      "dead"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/valerias_tier2/valerias_tier2_idle.glb",
+    "bytes": 8147344,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/valerias_tier2/valerias_tier2_walk.glb",
+    "bytes": 8140720,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/versus/versus_attack.glb",
+    "bytes": 1257288,
+    "animations": [
+      "attack"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/versus/versus_dead.glb",
+    "bytes": 1297456,
+    "animations": [
+      "dead"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/versus/versus_idle.glb",
+    "bytes": 1249764,
+    "animations": [
+      "idle"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/versus/versus_walk.glb",
+    "bytes": 1255404,
+    "animations": [
+      "walk"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/versus_tier1/versus_tier1_attack.glb",
+    "bytes": 1200180,
+    "animations": [
+      "Armature|mixamo.com|Layer0"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/versus_tier1/versus_tier1_dead.glb",
+    "bytes": 1290376,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/versus_tier1/versus_tier1_full.glb",
+    "bytes": 1484804,
+    "animations": [
+      "idle",
+      "walk",
+      "attack",
+      "dead"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/versus_tier1/versus_tier1_idle.glb",
+    "bytes": 1212096,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/versus_tier1/versus_tier1_walk.glb",
+    "bytes": 1210540,
+    "animations": [
+      "Armature|mixamo.com|Layer0"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/versus_tier2/versus_tier2_attack.glb",
+    "bytes": 1131580,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/versus_tier2/versus_tier2_dead.glb",
+    "bytes": 1185620,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/versus_tier2/versus_tier2_full.glb",
+    "bytes": 1321840,
+    "animations": [
+      "idle",
+      "walk",
+      "attack",
+      "dead"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/versus_tier2/versus_tier2_idle.glb",
+    "bytes": 1132808,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/versus_tier2/versus_tier2_walk.glb",
+    "bytes": 1128644,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/versus_tier3/2versus_walk.glb",
+    "bytes": 3386820,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/versus_tier3/versus_attack.glb",
+    "bytes": 4406176,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/versus_tier3/versus_dead.glb",
+    "bytes": 4481852,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/versus_tier3/versus_full.glb",
+    "bytes": 4856792,
+    "animations": [
+      "idle",
+      "walk",
+      "attack",
+      "dead",
+      "wurf"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/versus_tier3/versus_idle.glb",
+    "bytes": 4407348,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/versus_tier3/versus_run.glb",
+    "bytes": 33236584,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/versus_tier3/versus_walk.glb",
+    "bytes": 4389680,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/versus_tier3/versus_wurf.glb",
+    "bytes": 5532540,
+    "animations": [
+      "mixamo.com"
+    ],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/wuthammer.glb",
+    "bytes": 6392916,
+    "animations": [],
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/wuthammerg.glb",
+    "bytes": 8394708,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/wuthammerplatin.glb",
+    "bytes": 7488056,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/xmas/bulb.glb",
+    "bytes": 7280,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/xmas/giftbox.glb",
+    "bytes": 1508,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  },
+  {
+    "path": "assets/models/xmas/star.glb",
+    "bytes": 1228,
+    "animations": [],
+    "extensions": [],
+    "meshes": 1
+  }
+]

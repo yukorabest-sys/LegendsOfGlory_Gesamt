@@ -1,0 +1,94 @@
+[
+  {
+    "path": "assets/models/schneemannkiste.glb",
+    "status": "present"
+  },
+  {
+    "path": "assets/png/tor_gitterfenster.svg",
+    "status": "present"
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/Sand.png",
+    "status": "present"
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/Sand2.png",
+    "status": "present"
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/Steinweg.png",
+    "status": "present"
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/dirt.png",
+    "status": "present"
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/grass_turf_soft.png",
+    "status": "present"
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/stone_bricks.png",
+    "status": "present"
+  },
+  {
+    "path": "assets/textures/arena_path/arena_106_path.png",
+    "status": "present"
+  },
+  {
+    "path": "assets/textures/arena_path/arena_143_path.png",
+    "status": "present"
+  },
+  {
+    "path": "assets/textures/arena_path/arena_144_path.png",
+    "status": "present"
+  },
+  {
+    "path": "assets/textures/arena_path/arena_145_path.png",
+    "status": "present"
+  },
+  {
+    "path": "assets/textures/arena_path/arena_156_path.png",
+    "status": "present"
+  },
+  {
+    "path": "assets/textures/arena_path/arena_157_path.png",
+    "status": "present"
+  },
+  {
+    "path": "assets/textures/arena_path/arena_159_path.png",
+    "status": "present"
+  },
+  {
+    "path": "assets/textures/arena_walk/arena_106_walk.png",
+    "status": "present"
+  },
+  {
+    "path": "assets/textures/arena_walk/arena_143_walk.png",
+    "status": "present"
+  },
+  {
+    "path": "assets/textures/arena_walk/arena_144_walk.png",
+    "status": "present"
+  },
+  {
+    "path": "assets/textures/arena_walk/arena_145_walk.png",
+    "status": "present"
+  },
+  {
+    "path": "assets/textures/arena_walk/arena_156_walk.png",
+    "status": "present"
+  },
+  {
+    "path": "assets/textures/arena_walk/arena_157_walk.png",
+    "status": "present"
+  },
+  {
+    "path": "assets/textures/arena_walk/arena_159_walk.png",
+    "status": "present"
+  },
+  {
+    "path": "assets/textures/lochzu.svg",
+    "status": "present"
+  }
+]

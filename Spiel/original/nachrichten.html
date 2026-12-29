@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html class="glory-skin-dark" data-glory-skin="dark" data-theme="dark" lang="de"><head><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+
+
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="/captured/assets/68d1b90e1998f3ff781b8f7d.css" rel="stylesheet"/>
+<style>
+        /* Nachrichten — Lagerstätten-Modal (#312114, Holzleisten, beige Buttons) */
+        :root {
+            --p-bg: #312114;
+            --p-panel: #312114;
+            --p-gold: #c4a060;
+            --p-gold-bright: #f0e0c0;
+            --p-text: #f0e4c8;
+            --p-muted: #d4c4a0;
+            --p-border: #3a2418;
+            --p-border-strong: #5a3a22;
+        }
+        html, body { margin: 0; min-height: 100%; box-sizing: border-box; }
+        *, *::before, *::after { box-sizing: border-box; }
+        body.popup-glory-body {
+            padding: 10px 12px 14px;
+            font-family: Verdana, Geneva, sans-serif;
+            font-size: 12px;
+            color: var(--p-text);
+            background: #312114;
+        }
+        body.popup-glory-body::before { display: none; }
+        .popup-glory-wrap {
+            position: relative;
+            z-index: 1;
+            max-width: 100%;
+            width: 100%;
+            margin: 0 auto;
+            padding: 0;
+            background: #312114;
+            border: none;
+            border-radius: 0;
+            box-shadow: none;
+        }
+        .msg-title {
+            font-family: 'Cinzel', serif;
+            color: #f0e0c0;
+            background: url('assets/classic-reference/panel-header.webp') center / 100% 100% no-repeat,
+                linear-gradient(180deg, #7a3a20 0%, #4a2010 100%);
+            border: 1px solid #8a5030;
+            padding: 6px 10px;
+            margin: 0 0 12px;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+        }
+        .msg-layout { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-start; }
+        .msg-layout-main { flex: 2 1 320px; min-width: 0; }
+        .msg-layout-side { flex: 1 1 220px; min-width: 0; }
+        .msg-panel-title {
+            color: #f0e0c0;
+            margin: 0 0 8px;
+            font-family: 'Cinzel', serif;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            background: url('assets/classic-reference/panel-header.webp') center / 100% 100% no-repeat,
+                linear-gradient(180deg, #7a3a20 0%, #4a2010 100%);
+            border: 1px solid #8a5030;
+            padding: 4px 8px;
+        }
+        .msg-box {
+            border: 1px solid #3a2418;
+            border-radius: 0;
+            background: rgba(8, 4, 2, 0.45);
+            margin-bottom: 12px;
+            padding: 8px 10px;
+            min-width: 0;
+        }
+        .msg-table-scroll {
+            overflow: auto;
+            -webkit-overflow-scrolling: touch;
+            max-width: 100%;
+            max-height: 260px;
+        }
+        .msg-table { width: 100%; border-collapse: collapse; table-layout: fixed; min-width: 560px; }
+        .msg-table th {
+            text-align: left;
+            padding: 6px 8px;
+            font-family: 'Cinzel', serif;
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: #f0e0c0;
+            background: rgba(8, 4, 2, 0.55);
+            border-bottom: 1px solid #5a3a22;
+        }
+        .msg-table td {
+            padding: 6px 8px;
+            border-bottom: 1px solid #3a2418;
+            color: #d4c4a0;
+            vertical-align: top;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+        .msg-row:hover { background: rgba(20, 10, 6, 0.45); }
+        .msg-sender { color: #f0e4c8 !important; font-weight: 600; }
+        .msg-quote {
+            padding: 10px 12px;
+            border-bottom: 1px solid #3a2418;
+            color: #d4c4a0;
+            line-height: 1.55;
+            background: rgba(8, 4, 2, 0.35);
+        }
+        .msg-reply-box {
+            padding: 10px 12px;
+            background: rgba(8, 4, 2, 0.4);
+            border-bottom: 1px solid #3a2418;
+        }
+        .msg-reply-box .msg-reply-heading {
+            margin: 0 0 8px;
+            font-family: 'Cinzel', serif;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: #f0e0c0;
+        }
+        .msg-reply-box input[readonly] {
+            background: #1a1008;
+            color: var(--p-muted);
+        }
+        .msg-reply-box button[type="submit"] { width: auto; min-width: 120px; }
+        .msg-row-unread { background: rgba(20, 10, 6, 0.55); }
+        .msg-row-unread .msg-sender { font-weight: 700; }
+        .msg-badge {
+            display: inline-block;
+            padding: 2px 6px;
+            border-radius: 0;
+            font-size: 9px;
+            font-family: Verdana, Geneva, sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+        .msg-badge--new {
+            background: #4a1810;
+            color: #f0c8b0;
+            border: 1px solid #8a3020;
+        }
+        .msg-badge--read {
+            background: #1a1008;
+            color: var(--p-muted);
+            border: 1px solid #3a2418;
+        }
+        .msg-actions {
+            text-align: right;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 4px;
+            min-width: 0;
+        }
+        .msg-actions .btn-small { margin-left: 0; vertical-align: middle; }
+        .btn-small {
+            background: url('assets/classic-reference/button-normal.webp') center / 100% 100% no-repeat,
+                linear-gradient(180deg, #d8bc88 0%, #a07a48 100%);
+            border: 1px solid #6a5030;
+            color: #1a1208;
+            cursor: pointer;
+            font-size: 9px;
+            padding: 4px 8px;
+            text-decoration: none;
+            display: inline-block;
+            font-family: Verdana, Geneva, sans-serif;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            border-radius: 0;
+        }
+        .btn-small:hover {
+            background: url('assets/classic-reference/button-hover.webp') center / 100% 100% no-repeat,
+                linear-gradient(180deg, #ead4a8 0%, #c4a070 100%);
+            color: #1a1208;
+        }
+        .btn-small.btn-danger {
+            background: url('assets/classic-reference/button-normal.webp') center / 100% 100% no-repeat,
+                linear-gradient(180deg, #c48860 0%, #8a5030 100%);
+            border-color: #6a3020;
+            color: #1a1208;
+        }
+        .btn-small.btn-danger:hover { filter: brightness(1.08); color: #1a1208; }
+        .outbox-clear-form { margin-bottom: 8px; text-align: right; }
+        .outbox-clear-form button { width: auto; cursor: pointer; }
+        .inbox-bulk-form { margin-bottom: 8px; text-align: right; display: flex; gap: 6px; justify-content: flex-end; flex-wrap: wrap; }
+        .inbox-bulk-form button { width: auto; cursor: pointer; }
+        label { display: block; color: var(--p-muted); font-weight: 600; font-size: 11px; margin-top: 6px; }
+        input, textarea {
+            background: #1a1008;
+            border: 1px solid #6a5030;
+            color: #f0e4c8;
+            padding: 6px 8px;
+            width: 100%;
+            font-family: Verdana, Geneva, sans-serif;
+            font-size: 12px;
+            margin-bottom: 6px;
+            border-radius: 0;
+        }
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #8a5030;
+            box-shadow: none;
+        }
+        button[type="submit"] {
+            background: url('assets/classic-reference/button-normal.webp') center / 100% 100% no-repeat,
+                linear-gradient(180deg, #d8bc88 0%, #a07a48 100%);
+            border: 1px solid #6a5030;
+            color: #1a1208;
+            padding: 6px 12px;
+            cursor: pointer;
+            font-weight: 700;
+            width: 100%;
+            font-family: Verdana, Geneva, sans-serif;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            border-radius: 0;
+            margin-top: 6px;
+        }
+        button[type="submit"]:hover {
+            background: url('assets/classic-reference/button-hover.webp') center / 100% 100% no-repeat,
+                linear-gradient(180deg, #ead4a8 0%, #c4a070 100%);
+        }
+        .msg {
+            padding: 8px 10px;
+            text-align: center;
+            margin-bottom: 10px;
+            border-radius: 0;
+            font-size: 12px;
+            line-height: 1.45;
+        }
+        .msg.success {
+            background: rgba(40, 90, 40, 0.35);
+            color: #c8e8c0;
+            border: 1px solid #3a5a30;
+        }
+        .msg.error {
+            background: rgba(90, 30, 20, 0.4);
+            color: #f0c8b0;
+            border: 1px solid #8a3020;
+        }
+        .msg-empty { padding: 16px; text-align: center; color: var(--p-muted); }
+        ::-webkit-scrollbar { width: 8px; height: 8px; }
+        ::-webkit-scrollbar-track { background: #1a1008; }
+        ::-webkit-scrollbar-thumb { background: #5a3a22; border-radius: 0; }
+    </style>
+<link href="/assets/css/nachtlager_pages.css" rel="stylesheet"/>
+<link href="/assets/css/lager_duster.css" rel="stylesheet"/>
+<link href="/lager_redesign/glory_skin_dark.css" rel="stylesheet"/>
+
+<style id="lager-ui-dialog-css">.lager-ui-dialog-overlay{position:fixed;inset:0;z-index:10100;display:none;align-items:center;justify-content:center;background:rgba(8,4,2,.72);padding:16px;box-sizing:border-box;}.lager-ui-dialog-overlay.is-open{display:flex;}.lager-ui-dialog-box{width:min(92vw,420px);background:#312114;border:2px solid #5a3a22;box-shadow:0 12px 40px rgba(0,0,0,.75),inset 0 0 0 1px #2a180c;color:#f0e4c8;font-family:Verdana,Geneva,sans-serif;}.lager-ui-dialog-head{padding:6px 10px;background:url("assets/classic-reference/panel-header.webp") center/100% 100% no-repeat,linear-gradient(180deg,#7a3a20 0%,#4a2010 100%);border-bottom:1px solid #8a5030;color:#f0e0c0;font-family:Cinzel,serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase;}.lager-ui-dialog-body{padding:14px 12px;font-size:12px;line-height:1.45;white-space:pre-wrap;word-wrap:break-word;}.lager-ui-dialog-input{display:block;width:100%;box-sizing:border-box;margin-top:10px;padding:6px 8px;background:#1a1008;border:1px solid #6a5030;color:#f0e4c8;font-family:Verdana,Geneva,sans-serif;font-size:12px;}.lager-ui-dialog-actions{display:flex;justify-content:flex-end;gap:8px;padding:0 12px 12px;}.lager-ui-dialog-btn{cursor:pointer;padding:5px 14px;font-family:Verdana,Geneva,sans-serif;font-size:11px;font-weight:700;text-transform:uppercase;color:#1a1208;background:url("assets/classic-reference/button-normal.webp") center/100% 100% no-repeat,linear-gradient(180deg,#d8bc88 0%,#a07a48 100%);border:1px solid #6a5030;}.lager-ui-dialog-btn:hover{background:url("assets/classic-reference/button-hover.webp") center/100% 100% no-repeat,linear-gradient(180deg,#ead4a8 0%,#c4a070 100%);}</style><link href="/lager_redesign/glory_skin_dark.css" rel="stylesheet"/><link href="/original.css?v=6222f203718d" rel="stylesheet"/><script>window.OriginalLocal=__ORIGINAL_LOCAL_JSON__;</script><script defer="" src="/original.js"></script></head>
+<body class="popup-glory-body lager-msg-popup glory-skin-dark" data-glory-skin="dark">
+<div class="popup-glory-wrap">
+<h2 class="msg-title">KOMMUNIKATION</h2>
+<div class="msg-layout">
+<div class="msg-layout-main">
+<h3 class="msg-panel-title">POSTEINGANG</h3>
+<div class="msg-box">
+<div class="msg-empty">Keine Nachrichten vorhanden.</div>
+</div>
+</div>
+<div class="msg-layout-side">
+<h3 class="msg-panel-title" id="msg-compose">VERFASSEN</h3>
+<div class="msg-box">
+<form data-original-form="1" method="POST">
+<label>Empfänger:</label>
+<input name="receiver" placeholder="Name des Gladiators" required="" type="text"/>
+<label>Betreff:</label>
+<input name="subject" placeholder="Thema" required="" type="text"/>
+<label>Nachricht:</label>
+<textarea name="message" required="" rows="8"></textarea>
+<button name="send_msg" type="submit">ABSENDEN</button>
+<input name="action" type="hidden" value="local_message"/></form>
+</div>
+<h3 class="msg-panel-title">POSTAUSGANG</h3>
+<div class="msg-box">
+<div class="msg-empty">Keine Nachrichten vorhanden.</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="lager-ui-dialog-overlay" id="lager-ui-dialog"><div aria-modal="true" class="lager-ui-dialog-box" role="dialog"><div class="lager-ui-dialog-head" id="lager-ui-dialog-title"></div><div class="lager-ui-dialog-body" id="lager-ui-dialog-msg"></div><input class="lager-ui-dialog-input" id="lager-ui-dialog-input" style="display:none" type="text"/><div class="lager-ui-dialog-actions"><button class="lager-ui-dialog-btn" id="lager-ui-dialog-cancel" type="button"></button><button class="lager-ui-dialog-btn" id="lager-ui-dialog-ok" type="button"></button></div></div></div></body></html>

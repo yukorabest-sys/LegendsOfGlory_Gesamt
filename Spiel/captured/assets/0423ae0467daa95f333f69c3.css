@@ -1,0 +1,1259 @@
+/* Katakomben — gleicher Chrome wie Lagerstätte */
+
+body.page-lager.lager-has-layout.katakomben-preview-page .lager-content-stage > #game-wrapper.lager-classic-screen {
+  min-height: 100vh !important;
+}
+
+body.page-lager.lager-has-layout.katakomben-preview-page #main-frame.katakomben-main-frame {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0 0 4px 0 !important;
+  overflow: visible !important;
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  background: #312114 !important;
+  background-image: none !important;
+}
+
+body.page-lager.lager-has-layout.katakomben-preview-page #lager-chrome-below {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 8px 0 !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme.kata-container {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 4px 6px 12px !important;
+  background: #312114 !important;
+  border-radius: 0 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 11px !important;
+  color: #e8dcc4 !important;
+  box-sizing: border-box !important;
+}
+
+body.katakomben-preview-page .msg {
+  padding: 8px 12px !important;
+  text-align: center !important;
+  margin-bottom: 8px !important;
+  font-size: 11px !important;
+  font-weight: bold !important;
+  border-radius: 0 !important;
+  border: 1px solid #5e4b35 !important;
+}
+
+body.katakomben-preview-page .msg.success {
+  background: rgba(40, 100, 50, 0.25) !important;
+  border-color: #2d6b3a !important;
+  color: #9fdf9f !important;
+}
+
+body.katakomben-preview-page .msg.error {
+  background: rgba(120, 30, 30, 0.25) !important;
+  border-color: #c62828 !important;
+  color: #ff9999 !important;
+}
+
+/* Profilsuche */
+body.katakomben-preview-page .kata-classic-theme .search-imitate {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 6px !important;
+  background: #312114 !important;
+  padding: 5px 8px !important;
+  border: 1px solid #6a4028 !important;
+  margin-bottom: 4px !important;
+  font-size: 10px !important;
+  color: #e8dcc4 !important;
+  border-radius: 0 !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .search-imitate input[type="text"] {
+  background: #c4a574 !important;
+  border: 1px solid #000 !important;
+  color: #1a1008 !important;
+  padding: 2px 4px !important;
+  font-size: 11px !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  border-radius: 0 !important;
+  height: 14px !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .search-imitate a {
+  color: #ffcc00 !important;
+}
+
+/* PROFIL / CLAN Leiste */
+body.katakomben-preview-page .kata-classic-theme .section-bar {
+  background: url("../assets/classic-reference/panel-header.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #7a3a20 0%, #4a2010 100%) !important;
+  border: 1px solid #8a5030 !important;
+  border-radius: 0 !important;
+  padding: 4px 10px !important;
+  color: #f0e0c0 !important;
+  font-weight: bold !important;
+  font-size: 10px !important;
+  text-transform: uppercase !important;
+  margin-top: 6px !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  letter-spacing: 0.05em !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .section-bar .kata-username-highlight {
+  color: #ffcc00 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 11px !important;
+  text-transform: none !important;
+}
+
+/* Profil-Box */
+body.katakomben-preview-page .kata-classic-theme .profile-box {
+  background: #312114 !important;
+  border: 1px solid #6a4028 !important;
+  border-radius: 0 !important;
+  padding: 8px !important;
+  display: flex !important;
+  gap: 8px !important;
+  min-height: 190px !important;
+  box-shadow: none !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .profile-left {
+  width: 140px !important;
+  flex-shrink: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 4px !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .profile-img-frame {
+  width: 126px !important;
+  height: 126px !important;
+  border: 2px solid #8b6914 !important;
+  border-radius: 0 !important;
+  background: #0a0604 !important;
+  overflow: hidden !important;
+  box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.65) !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .profile-img-frame img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .btn-small {
+  width: 100% !important;
+  max-width: 126px !important;
+  background: url("../assets/classic-reference/button-normal.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #d4b888 0%, #a08058 100%) !important;
+  border: 1px solid #6a5030 !important;
+  color: #1a1208 !important;
+  font-size: 9px !important;
+  padding: 4px 6px !important;
+  cursor: pointer !important;
+  text-transform: uppercase !important;
+  font-weight: bold !important;
+  text-align: center !important;
+  text-decoration: none !important;
+  display: block !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .btn-small:hover {
+  filter: brightness(1.12) !important;
+  transform: none !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .profile-mid {
+  flex: 1 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  color: #d8c8a8 !important;
+  min-width: 0 !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-profile-label {
+  font-size: 11px !important;
+  color: #c9a962 !important;
+  margin-bottom: 4px !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-profile-actions {
+  margin-top: 6px !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-btn-text-change {
+  width: auto !important;
+  min-width: 110px !important;
+  padding-left: 12px !important;
+  padding-right: 12px !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .text-area-box {
+  flex: 1 !important;
+  background: #c4a574 !important;
+  border: 1px solid #000 !important;
+  border-radius: 0 !important;
+  color: #1a1008 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 11px !important;
+  padding: 6px !important;
+  min-height: 120px !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .profile-right {
+  width: 240px !important;
+  flex-shrink: 0 !important;
+  background: #312114 !important;
+  border: 1px solid #6a4028 !important;
+  border-radius: 0 !important;
+  padding: 8px 10px !important;
+  font-size: 10px !important;
+  line-height: 1.55 !important;
+  text-align: right !important;
+  color: #e8dcc4 !important;
+  box-shadow: none !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .profile-right .kata-stat-val {
+  color: #ffffff !important;
+  font-weight: bold !important;
+}
+
+/* Clan-Navigation */
+body.katakomben-preview-page .kata-classic-theme .clan-nav-bar {
+  background: linear-gradient(180deg, #4a3018 0%, #2a1808 100%) !important;
+  border: 2px solid #5e4b35 !important;
+  border-top: none !important;
+  border-radius: 0 !important;
+  padding: 5px 8px !important;
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 8px !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .clan-nav-bar span {
+  color: #c9a962 !important;
+  font-size: 10px !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .clan-select {
+  background: #c4a574 !important;
+  color: #1a1008 !important;
+  border: 1px solid #000 !important;
+  font-size: 11px !important;
+  padding: 2px 4px !important;
+  border-radius: 0 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .clan-tabs {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 3px !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .clan-tab {
+  background: linear-gradient(180deg, #6b5a42 0%, #3d2b1f 45%, #1a0d00 100%) !important;
+  border: 1px solid #8b7355 !important;
+  color: #f0e6d4 !important;
+  font-size: 9px !important;
+  padding: 4px 8px !important;
+  text-decoration: none !important;
+  text-transform: uppercase !important;
+  font-weight: bold !important;
+  cursor: pointer !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  border-radius: 0 !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15) !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .clan-tab:hover {
+  filter: brightness(1.12) !important;
+  color: #fff8e8 !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .clan-tab--member {
+  background: linear-gradient(180deg, #c9a96a 0%, #a8844a 55%, #8b6b38 100%) !important;
+  color: #1a1008 !important;
+  border-color: #5e4b35 !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35) !important;
+}
+
+/* Clan-Inhalt */
+body.katakomben-preview-page .kata-classic-theme .clan-content-wrapper {
+  display: flex !important;
+  flex-direction: row-reverse !important;
+  border: 2px solid #5e4b35 !important;
+  border-top: none !important;
+  border-radius: 0 !important;
+  background: linear-gradient(180deg, #1c1208 0%, #141008 100%) !important;
+  min-height: 280px !important;
+  overflow: hidden !important;
+  box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.4) !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .clan-content-wrapper--triple {
+  min-height: 340px !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .clan-col-left {
+  width: 40% !important;
+  border-right: none !important;
+  border-left: 1px solid #5e4b35 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  min-width: 0 !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .clan-col-right {
+  width: 60% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  min-width: 0 !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .clan-content-wrapper--triple .clan-col {
+  width: 33.333% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  min-width: 0 !important;
+  border-right: 1px solid #5e4b35 !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .clan-content-wrapper--triple .clan-col-news {
+  border-right: none !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .clan-header-red {
+  color: #c22929 !important;
+  font-family: 'Times New Roman', Times, serif !important;
+  font-size: 13px !important;
+  font-weight: bold !important;
+  text-align: center !important;
+  text-transform: uppercase !important;
+  padding: 6px 6px !important;
+  background: linear-gradient(180deg, #2a1808 0%, #1a1008 100%) !important;
+  border-bottom: 1px solid #5e4b35 !important;
+  letter-spacing: 0.04em !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .clan-inner-box {
+  padding: 8px 10px !important;
+  flex: 1 !important;
+  font-size: 11px !important;
+  color: #d8c8a8 !important;
+  overflow-y: auto !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-clan-details-panel {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 4px !important;
+  min-height: 0 !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-detail-row {
+  font-size: 10px !important;
+  line-height: 1.45 !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-detail-label {
+  color: #c9a962 !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-detail-val {
+  color: #ffffff !important;
+  font-weight: bold !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-clan-text-label {
+  color: #c9a962 !important;
+  font-size: 10px !important;
+  margin-top: 6px !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-clan-text-block {
+  background: rgba(0, 0, 0, 0.25) !important;
+  border: 1px solid #3d2814 !important;
+  padding: 6px !important;
+  font-size: 10px !important;
+  color: #e8dcc8 !important;
+  max-height: 72px !important;
+  overflow-y: auto !important;
+  margin-bottom: 6px !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-join-leave-title {
+  color: #c9a962 !important;
+  font-size: 10px !important;
+  font-weight: bold !important;
+  margin-top: 4px !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-scroll-box {
+  background: linear-gradient(180deg, #0f0a06 0%, #080504 100%) !important;
+  border: 1px solid #3d2814 !important;
+  padding: 5px 6px !important;
+  overflow-y: auto !important;
+  font-size: 10px !important;
+  color: #e8dcc8 !important;
+  box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.55) !important;
+  scrollbar-color: #d8d0c8 #1a1008 !important;
+  scrollbar-width: thin !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-scroll-box::-webkit-scrollbar {
+  width: 10px !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-scroll-box::-webkit-scrollbar-track {
+  background: #1a1008 !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-scroll-box::-webkit-scrollbar-thumb {
+  background: #d8d0c8 !important;
+  border: 1px solid #8b7355 !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-scroll-box--join {
+  flex: 1 !important;
+  min-height: 90px !important;
+  max-height: 120px !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-scroll-box--bilanz,
+body.katakomben-preview-page .kata-classic-theme .kata-scroll-box--news {
+  flex: 1 !important;
+  min-height: 180px !important;
+  max-height: 220px !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-scroll-empty {
+  color: #8a7a68 !important;
+  text-align: center !important;
+  padding: 16px 6px !important;
+  font-style: italic !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-join-line,
+body.katakomben-preview-page .kata-classic-theme .kata-bilanz-line {
+  padding: 2px 0 !important;
+  border-bottom: 1px solid rgba(94, 75, 53, 0.35) !important;
+  line-height: 1.4 !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-news-line {
+  padding: 4px 0 !important;
+  border-bottom: 1px solid rgba(94, 75, 53, 0.35) !important;
+  line-height: 1.35 !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-news-date {
+  color: #8a7a68 !important;
+  display: block !important;
+  font-size: 9px !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-news-author {
+  color: #ffcc00 !important;
+  font-weight: bold !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-news-text {
+  color: #e8dcc8 !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-newsletter-form {
+  padding: 6px 8px 8px !important;
+  border-top: 1px solid #3d2814 !important;
+  background: rgba(0, 0, 0, 0.2) !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-newsletter-compose-label {
+  color: #c9a962 !important;
+  font-size: 10px !important;
+  margin-bottom: 4px !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-newsletter-input {
+  width: 100% !important;
+  box-sizing: border-box !important;
+  min-height: 52px !important;
+  background: #c4a574 !important;
+  border: 1px solid #000 !important;
+  color: #1a1008 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 11px !important;
+  padding: 5px !important;
+  margin-bottom: 6px !important;
+  resize: vertical !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-newsletter-send {
+  width: 100% !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .form-row {
+  display: flex !important;
+  margin-bottom: 6px !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 4px !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .form-label {
+  width: 80px !important;
+  color: #c9a962 !important;
+  font-size: 11px !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .form-input,
+body.katakomben-preview-page .kata-classic-theme .form-textarea {
+  background: #c4a574 !important;
+  border: 1px solid #000 !important;
+  color: #1a1008 !important;
+  font-size: 11px !important;
+  padding: 4px 6px !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  border-radius: 0 !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .form-input {
+  flex: 1 !important;
+  min-width: 0 !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .form-textarea {
+  width: 100% !important;
+  height: 72px !important;
+  margin-bottom: 6px !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .btn-bar {
+  margin-top: auto !important;
+  display: flex !important;
+  gap: 6px !important;
+  padding: 8px !important;
+  flex-wrap: wrap !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .btn-gold {
+  flex: 1 !important;
+  min-width: 120px !important;
+  background: linear-gradient(180deg, #6b5a42 0%, #3d2b1f 45%, #1a0d00 100%) !important;
+  border: 1px solid #8b7355 !important;
+  color: #f0e6d4 !important;
+  font-weight: bold !important;
+  font-size: 9px !important;
+  padding: 6px 10px !important;
+  cursor: pointer !important;
+  text-transform: uppercase !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  border-radius: 0 !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18) !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .btn-gold:hover:not(:disabled) {
+  filter: brightness(1.12) !important;
+  transform: none !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .btn-gold:disabled,
+body.katakomben-preview-page .kata-classic-theme .btn-gold.btn-gold--muted {
+  background: #4a4038 !important;
+  border-color: #5e4b35 !important;
+  color: #9a8878 !important;
+  cursor: default !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-guest-banner {
+  text-align: center !important;
+  padding: 12px !important;
+  color: #d8c8a8 !important;
+  background: linear-gradient(180deg, #1c1208 0%, #141008 100%) !important;
+  border: 2px solid #5e4b35 !important;
+  margin-top: 8px !important;
+  border-radius: 0 !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-guest-banner strong {
+  color: #ffcc00 !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .kata-profile-guest {
+  color: #9a8878 !important;
+  font-size: 10px !important;
+}
+
+body.katakomben-preview-page .modal-overlay {
+  z-index: 50000 !important;
+}
+
+body.katakomben-preview-page .modal-box {
+  background: linear-gradient(180deg, #e8d5a8 0%, #c9a96a 100%) !important;
+  border: 2px solid #3d2814 !important;
+  border-radius: 0 !important;
+  color: #2a1a0a !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5) !important;
+}
+
+body.katakomben-preview-page .modal-title {
+  font-family: 'Times New Roman', Times, serif !important;
+  color: #8b0000 !important;
+  border-bottom: 1px solid #5e4b35 !important;
+}
+
+body.katakomben-preview-page #intro-modal .modal-box.intro-box {
+  width: min(96vw, 720px) !important;
+}
+
+body.katakomben-preview-page #intro-modal .intro-text {
+  color: #2a1a0a !important;
+  font-size: 12px !important;
+}
+
+body.katakomben-preview-page #intro-modal .intro-footer-text,
+body.katakomben-preview-page #intro-modal .intro-img-caption,
+body.katakomben-preview-page #intro-modal .checkbox-container {
+  color: #3d2814 !important;
+}
+
+body.katakomben-preview-page #intro-modal .img-example {
+  border: 1px solid #5e4b35 !important;
+  background: rgba(43, 21, 9, 0.18) !important;
+  border-radius: 0 !important;
+  padding: 6px !important;
+}
+
+body.katakomben-preview-page #intro-modal .img-example img.kata-intro-preview {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  border-radius: 0 !important;
+  border: 1px solid #7a5e1a;
+  display: block;
+  margin: 0 auto;
+}
+
+body.katakomben-preview-page .modal-content {
+  color: #2a1a0a !important;
+  font-size: 11px !important;
+}
+
+body.katakomben-preview-page .modal-close-btn,
+body.katakomben-preview-page .modal-btn {
+  background: linear-gradient(#3d2b1f, #1a0d00) !important;
+  border: 1px solid #5e4b35 !important;
+  color: #dcc89b !important;
+  border-radius: 0 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 10px !important;
+}
+
+body.katakomben-preview-page .modal-btn.confirm {
+  background: linear-gradient(180deg, #6b4a2a 0%, #4a3018 100%) !important;
+}
+
+body.katakomben-preview-page .member-table th {
+  color: #8b0000 !important;
+  font-family: 'Times New Roman', Times, serif !important;
+}
+
+body.katakomben-preview-page .member-table td {
+  color: #2a1a0a !important;
+}
+
+body.katakomben-preview-page #modal-clan-desc {
+  background: #dcc89b !important;
+  border: 1px solid #000 !important;
+  color: #2b1b10 !important;
+  border-radius: 0 !important;
+}
+
+body.katakomben-preview-page #clan-apply-modal textarea,
+body.katakomben-preview-page .kata-classic-theme textarea[name="clan_description"],
+body.katakomben-preview-page .kata-classic-theme input[name="clan_website"],
+body.katakomben-preview-page .kata-classic-theme input[name="amount"],
+body.katakomben-preview-page #clan-pinboard-modal input[type="text"],
+body.katakomben-preview-page #username-change-modal input[type="text"] {
+  background: #dcc89b !important;
+  border: 1px solid #000 !important;
+  color: #2b1b10 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  border-radius: 0 !important;
+}
+
+body.katakomben-preview-page #clan-pinboard-modal .modal-content > div:first-child {
+  background: rgba(255, 248, 220, 0.55) !important;
+  border: 1px solid #5e4b35 !important;
+  border-radius: 0 !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .clan-inner-box div[style*="background:#2b1b10"] {
+  background: rgba(0, 0, 0, 0.35) !important;
+  border-color: #5e4b35 !important;
+}
+
+body.katakomben-preview-page .kata-classic-theme .clan-inner-box div[style*="color:#fff"] {
+  color: #ffffff !important;
+}
+
+/* ── Clan-Verwaltung (Modal) ── */
+body.katakomben-preview-page #clan-management-modal .kata-clan-mgmt-box {
+  width: min(900px, 96vw) !important;
+  max-height: 82vh !important;
+  overflow-y: auto !important;
+  padding: 10px 12px 12px !important;
+  background: linear-gradient(180deg, #e8d5a8 0%, #c9a96a 55%, #b89458 100%) !important;
+  border: 3px solid #2b1509 !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 10px 28px rgba(0, 0, 0, 0.55) !important;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-clan-mgmt-title {
+  font-family: 'Times New Roman', Times, serif !important;
+  font-size: 18px !important;
+  font-weight: bold !important;
+  color: #8b0000 !important;
+  text-align: center !important;
+  border-bottom: 2px solid #5e4b35 !important;
+  padding-bottom: 8px !important;
+  margin-bottom: 10px !important;
+  letter-spacing: 0.04em !important;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-clan-mgmt-content {
+  color: #2a1a0a !important;
+  font-size: 11px !important;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-section {
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #5e4b35;
+  text-align: center;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-section--left {
+  text-align: left;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-section--log {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-section-title {
+  color: #8b6914;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-section-title--muted {
+  color: #5a4a38;
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-label {
+  color: #8b6914;
+  font-size: 11px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-label--spaced {
+  margin-top: 12px;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-silver-line {
+  color: #2a1a0a;
+  margin-bottom: 6px;
+  font-size: 11px;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-silver-line strong {
+  color: #8b6914;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-hint {
+  color: #5a4a38;
+  font-size: 9px;
+  margin-bottom: 6px;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-hint--legend {
+  margin-top: 8px;
+  line-height: 1.35;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-form-row {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  flex-wrap: wrap;
+  margin: 0;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-form-row--align {
+  align-items: center;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-form-actions {
+  margin-top: 8px;
+  text-align: center;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-input,
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-textarea,
+body.katakomben-preview-page #clan-management-modal select.kata-mgmt-input {
+  background: #f5ecd8 !important;
+  border: 1px solid #2b1509 !important;
+  color: #2b1b10 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 11px !important;
+  padding: 4px 6px !important;
+  border-radius: 0 !important;
+  box-sizing: border-box;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-textarea {
+  width: 100%;
+  max-width: 100%;
+  resize: vertical;
+  min-height: 88px;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-input--full {
+  width: 100%;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-input--amount {
+  width: 100px;
+  text-align: right;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-input--qty {
+  width: 80px;
+  text-align: right;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-input--tax {
+  width: 90px;
+  text-align: right;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-input--select {
+  width: 120px;
+  font-size: 10px !important;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-input--clan {
+  width: min(100%, 240px);
+  font-size: 10px !important;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-btn {
+  width: auto !important;
+  display: inline-block !important;
+  background: linear-gradient(180deg, #f0f0f0 0%, #c8c8c8 45%, #a8a8a8 100%) !important;
+  border: 1px solid #666 !important;
+  color: #111 !important;
+  font-size: 9px !important;
+  padding: 5px 10px !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45) !important;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-btn:hover {
+  filter: brightness(1.05) !important;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-btn--leave {
+  background: linear-gradient(180deg, #8b7355 0%, #5e4b35 100%) !important;
+  border-color: #aa4444 !important;
+  color: #fff !important;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-btn--delete {
+  background: linear-gradient(180deg, #882222 0%, #550000 100%) !important;
+  border-color: #cc3333 !important;
+  color: #fff !important;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-relations-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-relations-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  width: 100%;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-relation-col {
+  flex: 1 1 140px;
+  min-width: 130px;
+  max-width: 200px;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-relation-label {
+  font-size: 9px;
+  font-weight: bold;
+  margin-bottom: 3px;
+  text-transform: uppercase;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-relation-label--war { color: #aa2222; }
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-relation-label--alliance { color: #997700; }
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-relation-label--peace { color: #1166aa; }
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-relation-label--neutral { color: #444; }
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-relation-btns {
+  display: flex;
+  gap: 3px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-btn--war {
+  background: linear-gradient(180deg, #aa3333 0%, #660000 100%) !important;
+  border-color: #aa0000 !important;
+  color: #fff !important;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-btn--war-end {
+  background: linear-gradient(180deg, #336633 0%, #113311 100%) !important;
+  border-color: #228822 !important;
+  color: #fff !important;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-btn--alliance {
+  background: linear-gradient(180deg, #888822 0%, #444400 100%) !important;
+  border-color: #aaaa00 !important;
+  color: #fff !important;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-btn--alliance-end {
+  background: linear-gradient(180deg, #666633 0%, #333300 100%) !important;
+  border-color: #777700 !important;
+  color: #fff !important;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-btn--peace {
+  background: linear-gradient(180deg, #226688 0%, #002233 100%) !important;
+  border-color: #0088cc !important;
+  color: #fff !important;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-btn--peace-end {
+  background: linear-gradient(180deg, #113344 0%, #001122 100%) !important;
+  border-color: #005577 !important;
+  color: #fff !important;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-btn--neutral {
+  background: linear-gradient(180deg, #666 0%, #333 100%) !important;
+  border-color: #bbb !important;
+  color: #fff !important;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-btn--neutral-end {
+  background: linear-gradient(180deg, #444 0%, #222 100%) !important;
+  border-color: #888 !important;
+  color: #fff !important;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-scroll-box {
+  height: 90px;
+  overflow-y: auto;
+  background: linear-gradient(180deg, rgba(42, 28, 16, 0.88) 0%, rgba(26, 16, 8, 0.94) 100%);
+  border: 1px solid #8b6914;
+  padding: 5px 6px;
+  text-align: left;
+  box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.35);
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-scroll-box--tall {
+  height: 100px;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-scroll-empty {
+  color: #9a8878;
+  text-align: center;
+  padding-top: 28px;
+  font-style: italic;
+  font-size: 10px;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-scroll-item {
+  border-bottom: 1px solid rgba(139, 105, 20, 0.45);
+  padding: 4px 2px;
+  margin-bottom: 3px;
+  font-size: 9px;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-scroll-item-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-scroll-item-title {
+  color: #f0e6d4;
+  font-weight: bold;
+  font-size: 10px;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-scroll-item-actions {
+  display: flex;
+  gap: 3px;
+  flex-shrink: 0;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-scroll-item-meta {
+  color: #c9b896;
+  margin-top: 2px;
+  font-size: 9px;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-scroll-item-quote {
+  font-size: 9px;
+  color: #c9b896;
+  font-style: italic;
+  margin-top: 2px;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-war-pending {
+  color: #e0a63d;
+  margin-left: 6px;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-log-table {
+  width: 100%;
+  color: #f0e6d4;
+  font-size: 9px;
+  border-collapse: collapse;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-log-name {
+  color: #e8a820;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-log-amount {
+  text-align: right;
+  font-weight: bold;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-log-date {
+  text-align: right;
+  color: #9a8878;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-footer {
+  margin-top: 12px;
+  border-top: 2px solid #5e4b35;
+  padding-top: 10px;
+  text-align: center;
+}
+
+body.katakomben-preview-page #clan-management-modal .kata-mgmt-footer-form {
+  display: inline-block;
+  margin: 0 5px;
+}
+
+body.katakomben-preview-page #clan-management-modal .accept-btn,
+body.katakomben-preview-page #clan-management-modal .reject-btn {
+  border-radius: 0 !important;
+  font-size: 10px !important;
+  padding: 2px 7px !important;
+  cursor: pointer;
+}
+
+body.katakomben-preview-page #clan-management-modal .modal-close-btn {
+  margin-top: 10px !important;
+  width: 100%;
+  max-width: 220px;
+}
+
+@media (max-width: 900px) {
+  body.katakomben-preview-page .kata-classic-theme .profile-box {
+    flex-direction: column !important;
+  }
+
+  body.katakomben-preview-page .kata-classic-theme .profile-right {
+    width: 100% !important;
+  }
+
+  body.katakomben-preview-page .kata-classic-theme .clan-content-wrapper,
+  body.katakomben-preview-page .kata-classic-theme .clan-content-wrapper--triple {
+    flex-direction: column !important;
+    height: auto !important;
+  }
+
+body.katakomben-preview-page .kata-classic-theme .clan-col-left,
+body.katakomben-preview-page .kata-classic-theme .clan-col-right,
+body.katakomben-preview-page .kata-classic-theme .clan-content-wrapper--triple .clan-col {
+    width: 100% !important;
+    border-right: none !important;
+    border-left: none !important;
+    border-bottom: 1px solid #5e4b35 !important;
+  }
+}
+
+body.katakomben-preview-page .kata-classic-theme .clan-member-history-list,
+body.katakomben-preview-page .kata-classic-theme .clan-info-wall-list {
+  overflow-y: auto !important;
+  scrollbar-width: thin;
+}
+body.katakomben-preview-page .kata-classic-theme .clan-info-wall h4 {
+  color: #c22929 !important;
+  font-family: 'Times New Roman', Times, serif;
+}
+body.katakomben-preview-page .kata-classic-theme .clan-info-wall-text {
+  color: #dcc89b !important;
+}
+body.katakomben-preview-page .kata-classic-theme .clan-info-wall-form {
+  display: block !important;
+  margin: 6px 0 10px !important;
+}
+body.katakomben-preview-page .kata-classic-theme .clan-info-wall-input {
+  display: block !important;
+  width: 100% !important;
+  min-height: 64px !important;
+  background: #c4a574 !important;
+  border: 1px solid #2b1509 !important;
+  color: #2b1b10 !important;
+  border-radius: 0 !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  font-size: 11px !important;
+  padding: 6px !important;
+  box-sizing: border-box !important;
+}
+body.katakomben-preview-page .kata-classic-theme .clan-info-wall-send {
+  display: inline-block !important;
+  width: auto !important;
+}
+
+/* Kampfbericht — Classic Battle-Report */
+body.katakomben-preview-page #fight-detail-modal {
+  z-index: 50001 !important;
+}
+body.katakomben-preview-page #fight-detail-modal .battle-report-frame {
+  width: min(520px, 94vw) !important;
+  max-width: 520px !important;
+  padding: 10px !important;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      #b8956a 0px,
+      #c9a96a 3px,
+      #a08050 6px,
+      #c4a574 9px,
+      #b8956a 12px
+    ) !important;
+  border: 2px solid #5a4028 !important;
+  border-radius: 0 !important;
+  box-shadow:
+    0 0 0 1px #2a1a0a,
+    0 14px 42px rgba(0, 0, 0, 0.85) !important;
+}
+body.katakomben-preview-page #fight-detail-modal .battle-report-inner {
+  background: #3d2b1f !important;
+  border: 2px solid #1a0d07 !important;
+  box-shadow:
+    inset 0 0 0 1px #c9a227,
+    inset 0 0 18px rgba(0, 0, 0, 0.45) !important;
+  padding: 12px 14px 14px !important;
+  color: #d2a679 !important;
+}
+body.katakomben-preview-page #fight-detail-modal .battle-report-title {
+  text-align: center !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-weight: bold !important;
+  font-size: 14px !important;
+  color: #c48656 !important;
+  margin: 0 0 10px !important;
+  letter-spacing: 0.02em !important;
+  background: none !important;
+  border: none !important;
+}
+body.katakomben-preview-page #fight-detail-modal .battle-report-log {
+  height: min(52vh, 320px) !important;
+  overflow: auto !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 12px !important;
+  line-height: 1.5 !important;
+  text-align: left !important;
+  padding: 2px 4px 6px !important;
+  scrollbar-color: #8b7355 #2a1a10;
+  scrollbar-width: thin;
+}
+body.katakomben-preview-page #fight-detail-modal .battle-report-log::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+body.katakomben-preview-page #fight-detail-modal .battle-report-log::-webkit-scrollbar-track {
+  background: #2a1a10;
+}
+body.katakomben-preview-page #fight-detail-modal .battle-report-log::-webkit-scrollbar-thumb {
+  background: #8b7355;
+  border: 1px solid #5a4028;
+}
+body.katakomben-preview-page #fight-detail-modal .br-line {
+  margin: 0 0 2px;
+}
+body.katakomben-preview-page #fight-detail-modal .br-gold {
+  color: #ffcc00 !important;
+}
+body.katakomben-preview-page #fight-detail-modal .br-tan {
+  color: #d2a679 !important;
+}
+body.katakomben-preview-page #fight-detail-modal .br-spacer {
+  height: 8px;
+}
+body.katakomben-preview-page #fight-detail-modal .br-confirm-btn {
+  display: block !important;
+  margin: 12px auto 0 !important;
+  min-width: 150px !important;
+  padding: 8px 26px !important;
+  background: linear-gradient(180deg, #f0e0a0 0%, #e0c868 18%, #c9a227 45%, #9a7b2a 78%, #7a6020 100%) !important;
+  border: 1px solid #3d2814 !important;
+  color: #1a1208 !important;
+  font-weight: bold !important;
+  font-size: 11px !important;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+  cursor: pointer !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+  border-radius: 0 !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    0 2px 6px rgba(0, 0, 0, 0.45) !important;
+}
+body.katakomben-preview-page #fight-detail-modal .br-confirm-btn:hover {
+  filter: brightness(1.05);
+}

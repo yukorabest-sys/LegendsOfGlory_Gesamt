@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+
+<html class="glory-skin-dark" data-glory-skin="dark" lang="de"><head><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>Katakomben – Legends of Glory</title>
+
+<link href="/assets/images/logo.webp" rel="icon" type="image/png"/>
+<link as="style" href="/captured/assets/c402b1811e9c1bae30c48d5e.css" rel="stylesheet"/>
+<noscript></noscript>
+<link href="/assets/css/log-responsive-global.css" rel="stylesheet"/>
+<link href="/lager_redesign/preview_embed.css" rel="stylesheet"/>
+<link href="/lager_redesign/lager_live_frame.css" rel="stylesheet"/>
+<link href="/lager_redesign/lager_preview_match.css" rel="stylesheet"/>
+<link href="/lager_redesign/lager_classic_inventory.css" rel="stylesheet"/>
+
+<link href="/lager_redesign/katakomben_classic.css" rel="stylesheet"/>
+<link href="/lager_redesign/preview_child_chrome.css" rel="stylesheet"/>
+<style>
+                :root {--lager-bg-inset-top: 0vh;--lager-bg-inset-right: 0vw;--lager-bg-inset-bottom: 0vh;--lager-bg-inset-left: 0vw;--lager-bg-x: 0px;--lager-bg-y: 0px;--lager-bg-scale-w: 1;--lager-bg-scale-h: 1;--lager-content-x: 0px;--lager-content-y: 0px;--lager-content-scale: 1;--lager-bg-z: 0;--lager-content-z: 4;--lager-right-col-x: 0px;--lager-right-col-y: 0px;--lager-right-col-scale: 1;--lager-top-header-x: 0px;--lager-top-header-y: 0px;--lager-top-header-scale: 1;}        body.page-lager .lager-bg-lager-image {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+            z-index: var(--lager-bg-z, 9999);
+            background-image: url('/public/assets/images/bg_lager2.webp');
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-size: 100% 100%;
+            transform: translate(var(--lager-bg-x, 0px), var(--lager-bg-y, 0px)) scale(var(--lager-bg-scale-w, 1), var(--lager-bg-scale-h, 1));
+            transform-origin: center center;
+        }
+        body.page-lager .lager-content-stage {
+            position: relative;
+            z-index: var(--lager-content-z, 2);
+            box-sizing: border-box;
+            min-height: 100vh;
+            padding-top: var(--lager-bg-inset-top, 0);
+            padding-right: var(--lager-bg-inset-right, 0);
+            padding-bottom: var(--lager-bg-inset-bottom, 0);
+            padding-left: var(--lager-bg-inset-left, 0);
+        }
+        body.page-lager .lager-content-stage > .lager-redesign-root,
+        body.page-lager .lager-content-stage > #game-wrapper.lager-redesign-root {
+            transform: translate(var(--lager-content-x, 0px), var(--lager-content-y, 0px)) scale(var(--lager-content-scale, 1));
+            transform-origin: top center;
+        }
+        body.page-lager #right-col {
+            transform: translate(var(--lager-right-col-x, 0px), var(--lager-right-col-y, 0px)) scale(var(--lager-right-col-scale, 1));
+            transform-origin: top left;
+        }
+        body.page-lager #top-header {
+            transform: translate(var(--lager-top-header-x, 0px), var(--lager-top-header-y, 0px)) scale(var(--lager-top-header-scale, 1));
+            transform-origin: top left;
+        }
+        #lager-right-col-front,
+        #lager-top-header-front {
+            position: fixed;
+            pointer-events: none;
+        }
+        #lager-right-col-front {
+            z-index: 10001;
+        }
+        #lager-top-header-front {
+            z-index: 10002;
+        }
+        #lager-right-col-front #right-col,
+        #lager-top-header-front #top-header {
+            pointer-events: auto;
+        }
+        #lager-right-col-spacer,
+        #lager-top-header-spacer {
+            visibility: hidden;
+            pointer-events: none;
+            flex-shrink: 0;
+        }
+                /* Roter Vorhang + Holzrahmen — Pfade relativ zu /public/ */
+        body.page-lager {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            font-family: 'Cinzel', serif;
+            font-size: 11px;
+            color: #e8d5a0;
+            --lager-frame-bg-image: url('/public/lager_redesign/assets/bg_jail.webp');
+            background-color: #0b0202;
+            background-image:
+                radial-gradient(circle at 50% 30%, rgba(139, 10, 10, 0.4) 0%, rgba(0, 0, 0, 0.8) 85%),
+                linear-gradient(to right,
+                    #000000 0%, #150202 4%, #350404 12%, #550707 20%,
+                    #350404 28%, #150202 36%, #000000 40%, #150202 44%,
+                    #350404 52%, #550707 60%, #350404 68%, #150202 76%, #000000 80%);
+            background-size: 320px 100%;
+            background-attachment: fixed;
+            overflow-x: hidden;
+        }
+        body.page-lager #main-frame {
+            background-color: #1c0f08;
+            background-image:
+                linear-gradient(180deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.15) 40%, rgba(0,0,0,0.6) 100%),
+                var(--lager-frame-bg-image);
+            background-size: cover;
+            background-position: center, -677px 6px;
+            border: 6px solid #2b1509;
+            border-image: linear-gradient(135deg, #4d260f 0%, #2b1509 100%) 6;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.9), inset 0 0 20px rgba(0,0,0,0.9);
+        }
+        body.page-lager #main-frame::before {
+            content: '';
+            position: absolute;
+            inset: -2px;
+            border: 2px solid #7a5e1a;
+            pointer-events: none;
+        }
+        /* Ganzes Lager-Bild skaliert mit dem Fenster, Layout bleibt. Handy/Tablet und Desktop-Client aus. */
+        html.lager-ui-fit {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+        html.lager-ui-fit body.page-lager {
+            width: var(--lager-ui-ref-w, 100%);
+            height: var(--lager-ui-ref-h, 100%);
+            min-height: 0 !important;
+            margin: 0;
+            overflow: hidden !important;
+            transform-origin: 0 0;
+            transform: scale(var(--lager-ui-sx, 1), var(--lager-ui-sy, 1));
+        }
+        .lager-msg-modal {
+            position: fixed;
+            inset: 0;
+            z-index: 10050;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            background: rgba(8, 4, 2, 0.72);
+        }
+        body.lager-msg-modal-open .lager-msg-modal { display: flex; }
+        body.lager-msg-modal-open { overflow: hidden; }
+        .lager-msg-modal-box {
+            width: min(96vw, 1020px);
+            height: min(88vh, 720px);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            background: #312114;
+            border: 2px solid #5a3a22;
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.75), inset 0 0 0 1px #2a180c;
+        }
+        .lager-msg-modal-head {
+            flex: 0 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 6px 10px;
+            background: url('assets/classic-reference/panel-header.webp') center / 100% 100% no-repeat,
+                linear-gradient(180deg, #7a3a20 0%, #4a2010 100%);
+            border-bottom: 1px solid #8a5030;
+            color: #f0e0c0;
+            font-family: 'Cinzel', serif;
+            font-size: 12px;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+        .lager-msg-modal-close {
+            cursor: pointer;
+            padding: 3px 10px;
+            font-family: Verdana, Geneva, sans-serif;
+            font-size: 11px;
+            font-weight: 700;
+            color: #1a1208;
+            background: url('assets/classic-reference/button-normal.webp') center / 100% 100% no-repeat,
+                linear-gradient(180deg, #d8bc88 0%, #a07a48 100%);
+            border: 1px solid #6a5030;
+        }
+        .lager-msg-modal-close:hover {
+            background: url('assets/classic-reference/button-hover.webp') center / 100% 100% no-repeat,
+                linear-gradient(180deg, #ead4a8 0%, #c4a070 100%);
+        }
+        .lager-msg-modal-frame {
+            flex: 1 1 auto;
+            min-height: 0;
+            width: 100%;
+            border: 0;
+            background: #312114;
+        }
+        body.page-lager .lager-redesign-root,
+        body.page-lager #game-wrapper {
+            max-width: 1040px;
+            margin: 0 auto;
+            padding: 10px;
+            position: relative;
+            z-index: 1;
+        }
+    </style>
+<link href="/lager_redesign/lager_classic_stage.css" rel="stylesheet"/>
+<link href="/lager_redesign/glory_skin.css" rel="stylesheet"/>
+<link href="/assets/css/christmas_lager.css" rel="stylesheet"/>
+<style id="lager-ui-dialog-css">.lager-ui-dialog-overlay{position:fixed;inset:0;z-index:10100;display:none;align-items:center;justify-content:center;background:rgba(8,4,2,.72);padding:16px;box-sizing:border-box;}.lager-ui-dialog-overlay.is-open{display:flex;}.lager-ui-dialog-box{width:min(92vw,420px);background:#312114;border:2px solid #5a3a22;box-shadow:0 12px 40px rgba(0,0,0,.75),inset 0 0 0 1px #2a180c;color:#f0e4c8;font-family:Verdana,Geneva,sans-serif;}.lager-ui-dialog-head{padding:6px 10px;background:url("assets/classic-reference/panel-header.webp") center/100% 100% no-repeat,linear-gradient(180deg,#7a3a20 0%,#4a2010 100%);border-bottom:1px solid #8a5030;color:#f0e0c0;font-family:Cinzel,serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase;}.lager-ui-dialog-body{padding:14px 12px;font-size:12px;line-height:1.45;white-space:pre-wrap;word-wrap:break-word;}.lager-ui-dialog-input{display:block;width:100%;box-sizing:border-box;margin-top:10px;padding:6px 8px;background:#1a1008;border:1px solid #6a5030;color:#f0e4c8;font-family:Verdana,Geneva,sans-serif;font-size:12px;}.lager-ui-dialog-actions{display:flex;justify-content:flex-end;gap:8px;padding:0 12px 12px;}.lager-ui-dialog-btn{cursor:pointer;padding:5px 14px;font-family:Verdana,Geneva,sans-serif;font-size:11px;font-weight:700;text-transform:uppercase;color:#1a1208;background:url("assets/classic-reference/button-normal.webp") center/100% 100% no-repeat,linear-gradient(180deg,#d8bc88 0%,#a07a48 100%);border:1px solid #6a5030;}.lager-ui-dialog-btn:hover{background:url("assets/classic-reference/button-hover.webp") center/100% 100% no-repeat,linear-gradient(180deg,#ead4a8 0%,#c4a070 100%);}</style><link href="/lager_redesign/glory_skin_dark.css" rel="stylesheet"/><link href="/original.css?v=6222f203718d" rel="stylesheet"/><script>window.OriginalLocal=__ORIGINAL_LOCAL_JSON__;</script><script defer="" src="/original.js"></script></head>
+<body class="page-lager katakomben-preview-page lager-has-layout log-page-katakomben glory-skin-dark" data-glory-skin="dark">
+
+
+
+
+<div aria-hidden="true" class="lager-bg-lager-image"></div>
+<div aria-hidden="false" id="lager-top-header-front"></div>
+<div aria-hidden="false" id="lager-right-col-front"></div>
+<div class="lager-content-stage">
+<!-- legends-katakomben-perf:1 -->
+<style>
+    /* Katakomben — Basis (Frame + Klassik in katakomben_classic.css) */
+    @keyframes kata-merc-busy-blink {
+        0%, 100% { color: #ff2a2a; text-shadow: 0 0 6px rgba(255, 40, 40, 0.95); opacity: 1; }
+        50% { color: #8b1212; text-shadow: none; opacity: 0.35; }
+    }
+    .kata-merc-busy-thumb {
+        position: relative;
+        display: inline-block;
+        cursor: not-allowed;
+    }
+    .kata-merc-busy-icon {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+        animation: kata-merc-busy-blink 1s ease-in-out infinite;
+        pointer-events: none;
+    }
+
+    .modal-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.65);
+        z-index: 9999;
+        display: none;
+        justify-content: center;
+        align-items: center;
+    }
+    .modal-box {
+        width: min(96vw, 450px);
+        padding: 18px 20px;
+        text-align: center;
+    }
+    .modal-title {
+        font-size: 1rem;
+        font-weight: bold;
+        padding-bottom: 10px;
+        margin-bottom: 12px;
+        text-transform: uppercase;
+    }
+    .modal-content { text-align: left; line-height: 1.55; }
+    .modal-close-btn {
+        margin-top: 14px;
+        padding: 8px 16px;
+        cursor: pointer;
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+    #clan-rejoin-lock-modal .modal-content { text-align: center; }
+    body.katakomben-preview-page.glory-skin-gold #clan-rejoin-lock-modal .modal-box,
+    html.glory-skin-gold body.katakomben-preview-page #clan-rejoin-lock-modal .modal-box,
+    body.nachtlager-site.glory-skin-gold #clan-rejoin-lock-modal .modal-box {
+        background: linear-gradient(180deg, #e8d5a8 0%, #c9a96a 100%) !important;
+        border: 2px solid #3d2814 !important;
+        color: #2a1a0a !important;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5) !important;
+        border-radius: 0 !important;
+    }
+    body.katakomben-preview-page.glory-skin-gold #clan-rejoin-lock-modal .modal-title,
+    html.glory-skin-gold body.katakomben-preview-page #clan-rejoin-lock-modal .modal-title,
+    body.nachtlager-site.glory-skin-gold #clan-rejoin-lock-modal .modal-title {
+        color: #8b0000 !important;
+        border-bottom: 1px solid #5e4b35 !important;
+        font-family: 'Times New Roman', Times, serif !important;
+    }
+    body.katakomben-preview-page.glory-skin-gold #clan-rejoin-lock-modal .modal-content,
+    html.glory-skin-gold body.katakomben-preview-page #clan-rejoin-lock-modal .modal-content,
+    body.nachtlager-site.glory-skin-gold #clan-rejoin-lock-modal .modal-content {
+        color: #2a1a0a !important;
+    }
+    body.katakomben-preview-page.glory-skin-gold #clan-rejoin-lock-modal .modal-close-btn,
+    html.glory-skin-gold body.katakomben-preview-page #clan-rejoin-lock-modal .modal-close-btn,
+    body.nachtlager-site.glory-skin-gold #clan-rejoin-lock-modal .modal-close-btn {
+        background: linear-gradient(180deg, #f0e2c0 0%, #c9a96a 100%) !important;
+        border: 1px solid #3d2814 !important;
+        color: #2a1a0a !important;
+    }
+    html.glory-skin-dark body.katakomben-preview-page #clan-rejoin-lock-modal .modal-box,
+    body.nachtlager-site.glory-skin-dark #clan-rejoin-lock-modal .modal-box,
+    body.katakomben-preview-page.glory-skin-dark #clan-rejoin-lock-modal .modal-box {
+        background: linear-gradient(180deg, #1a2230 0%, #121820 55%, #0c1018 100%) !important;
+        border: 2px solid #6a7a90 !important;
+        color: #d8dee8 !important;
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.85), inset 0 0 0 1px #0a1018 !important;
+        border-radius: 0 !important;
+    }
+    html.glory-skin-dark body.katakomben-preview-page #clan-rejoin-lock-modal .modal-title,
+    body.nachtlager-site.glory-skin-dark #clan-rejoin-lock-modal .modal-title,
+    body.katakomben-preview-page.glory-skin-dark #clan-rejoin-lock-modal .modal-title {
+        color: #e8eef6 !important;
+        border-bottom: 1px solid #3a4860 !important;
+    }
+    html.glory-skin-dark body.katakomben-preview-page #clan-rejoin-lock-modal .modal-content,
+    body.nachtlager-site.glory-skin-dark #clan-rejoin-lock-modal .modal-content,
+    body.katakomben-preview-page.glory-skin-dark #clan-rejoin-lock-modal .modal-content {
+        color: #d8dee8 !important;
+    }
+    html.glory-skin-dark body.katakomben-preview-page #clan-rejoin-lock-modal .modal-close-btn,
+    body.nachtlager-site.glory-skin-dark #clan-rejoin-lock-modal .modal-close-btn,
+    body.katakomben-preview-page.glory-skin-dark #clan-rejoin-lock-modal .modal-close-btn {
+        background: linear-gradient(180deg, #4a5568 0%, #2a3040 100%) !important;
+        border: 1px solid #1a2230 !important;
+        color: #f0f4fa !important;
+    }
+    .modal-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 8px;
+        border-bottom: 1px solid rgba(94, 75, 53, 0.35);
+        padding-bottom: 5px;
+        margin-bottom: 7px;
+        font-size: 11px;
+    }
+    .member-table { width: 100%; border-collapse: collapse; font-size: 11px; }
+    .member-table th { text-align: left; border-bottom: 1px solid #5e4b35; padding: 5px 4px; font-weight: bold; }
+    .member-table td { padding: 5px 4px; border-bottom: 1px solid rgba(94, 75, 53, 0.2); vertical-align: middle; }
+    .kick-btn { background: #8b3030; border: 1px solid #5e2020; color: #fff; font-size: 10px; cursor: pointer; padding: 3px 7px; }
+    .accept-btn { background: #2d6b3a; border: 1px solid #1a4a22; color: #fff; font-size: 10px; padding: 3px 7px; margin-right: 5px; cursor: pointer; }
+    .reject-btn { background: #8b3030; border: 1px solid #5e2020; color: #fff; font-size: 10px; padding: 3px 7px; cursor: pointer; }
+
+    .modal-box.intro-box { width: min(96vw, 600px) !important; }
+    #intro-modal .intro-text { text-align: left; padding: 6px 2px; font-size: 12px; line-height: 1.55; }
+    #intro-modal .intro-text ul { margin-left: 18px; margin-top: 8px; }
+    #intro-modal .intro-text li { margin-bottom: 5px; }
+    .modal-btn-group { display: flex; flex-direction: column; align-items: center; margin-top: 14px; gap: 8px; }
+    .modal-btn {
+        padding: 8px 16px;
+        cursor: pointer;
+        font-weight: bold;
+        text-transform: uppercase;
+        min-width: 88px;
+        font-size: 10px;
+    }
+    .checkbox-container { margin-top: 10px; font-size: 11px; }
+    .kata-classic-theme .img-example {
+        text-align: center;
+        margin: 10px 0;
+        border: 1px solid #5e4b35;
+        padding: 8px;
+        background: rgba(255, 248, 220, 0.5);
+    }
+    .kata-classic-theme .img-example img { max-width: 100%; height: auto; }
+    #intro-modal .intro-img-caption { font-size: 10px; margin: 5px 0 0 0; }
+    #intro-modal .intro-footer-text { margin-top: 10px; font-size: 12px; text-align: center; }
+
+    .kata-classic-theme .clan-member-history h4 {
+        color: #c22929;
+        font-size: 11px;
+        margin: 10px 0 6px;
+        text-transform: uppercase;
+    }
+    .kata-classic-theme .clan-silver-ops {
+        margin: 0 0 8px;
+        padding-bottom: 8px;
+        border-bottom: 1px solid #5e4b35;
+        text-align: left;
+    }
+    .kata-classic-theme .clan-silver-ops h4 {
+        color: #c22929;
+        font-size: 11px;
+        margin: 8px 0 4px;
+        text-transform: uppercase;
+    }
+    .kata-classic-theme .clan-silver-ops form {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        align-items: center;
+    }
+    .kata-classic-theme .clan-silver-ops input,
+    .kata-classic-theme .clan-silver-ops select {
+        background: #dcc89b;
+        border: 1px solid #000;
+        color: #1a1008;
+        font-size: 11px;
+        padding: 3px 4px;
+    }
+    .kata-classic-theme .clan-silver-ops input { width: 90px; }
+    .kata-classic-theme .clan-silver-ops select { max-width: 140px; }
+    .kata-classic-theme .clan-silver-ops .btn-small { width: auto; }
+    .kata-classic-theme .clan-silver-ops .clan-silver-hint { color: #888; font-size: 9px; margin-top: 3px; }
+    .kata-classic-theme .clan-member-history-when { color: #888; font-size: 9px; }
+    .kata-classic-theme .clan-member-history-user { color: #c9a962; font-weight: bold; }
+    .kata-classic-theme .clan-member-history-amt { color: #dcc89b; }
+    .kata-classic-theme .clan-member-history-list {
+        overflow-y: auto;
+        font-size: 10px;
+        line-height: 1.45;
+        scrollbar-width: thin;
+    }
+    .kata-classic-theme .clan-info-wall {
+        margin-top: 10px;
+        padding-top: 8px;
+        border-top: 1px solid #5e4b35;
+        text-align: left;
+    }
+    .kata-classic-theme .clan-info-wall h4 {
+        color: #c22929;
+        font-size: 11px;
+        margin: 0 0 6px;
+        text-transform: uppercase;
+    }
+    .kata-classic-theme .clan-info-wall-list {
+        max-height: 155px;
+        overflow-y: auto;
+        font-size: 10px;
+        line-height: 1.4;
+        margin-bottom: 8px;
+    }
+    .kata-classic-theme .clan-info-wall-empty { color: #888; font-style: italic; }
+    .kata-classic-theme .clan-info-wall-row {
+        padding: 4px 0;
+        border-bottom: 1px solid rgba(94, 75, 53, 0.35);
+    }
+    .kata-classic-theme .clan-info-wall-meta {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 6px;
+    }
+    .kata-classic-theme .clan-info-wall-text {
+        color: #2a1a0a;
+        margin-top: 2px;
+        word-break: break-word;
+    }
+    .kata-classic-theme .clan-info-wall-del { display: inline; margin: 0; }
+    .kata-classic-theme .clan-info-wall-del-btn {
+        background: linear-gradient(180deg, #f0f0f0 0%, #c8c8c8 45%, #a8a8a8 100%);
+        border: 1px solid #666;
+        color: #111;
+        font-size: 8px;
+        padding: 1px 6px;
+        cursor: pointer;
+        text-transform: uppercase;
+    }
+    .kata-classic-theme .clan-info-wall-form { margin-top: 6px; }
+    .kata-classic-theme .clan-info-wall-input {
+        width: 100%;
+        box-sizing: border-box;
+        background: #c4a574;
+        border: 1px solid #2b1509;
+        color: #2b1b10;
+        font-family: Verdana, Geneva, sans-serif;
+        font-size: 11px;
+        padding: 4px 6px;
+        resize: vertical;
+        min-height: 54px;
+    }
+    .kata-classic-theme .clan-info-wall-form-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 4px;
+        gap: 8px;
+    }
+    .kata-classic-theme .clan-info-wall-count { color: #5a4a38; font-size: 9px; }
+    .kata-classic-theme .clan-info-wall-send { width: auto !important; }
+    .kata-classic-theme .clan-info-wall-apps { margin-bottom: 8px; }
+    .kata-classic-theme .clan-info-wall-app {
+        background: rgba(90, 40, 10, 0.12);
+        padding: 6px 4px;
+    }
+    .kata-classic-theme .clan-info-wall-app-actions { display: inline-flex; gap: 4px; margin: 0; }
+    .kata-classic-theme .clan-info-wall-app-btn {
+        background: linear-gradient(180deg, #f0f0f0 0%, #c8c8c8 45%, #a8a8a8 100%);
+        border: 1px solid #666;
+        color: #111;
+        font-size: 8px;
+        padding: 1px 6px;
+        cursor: pointer;
+        text-transform: uppercase;
+    }
+</style>
+
+<canvas id="ember-canvas"></canvas>
+<div class="lager-redesign-root lager-container lager-glory-theme katakomben-preview-root lager-classic-screen" id="game-wrapper">
+<div id="top-header">
+<div class="header-left-side">
+<div class="user-info-box">
+      User: <span id="lbl-username">Gladiator</span>
+       |  Rang: <span class="stat-val" id="lbl-rank">554</span>
+</div>
+<div class="currency-bar">
+<div class="currency-item" title="Silber">
+<img alt="Silber" src="/captured/assets/1a40d52b48e11e1f0bf5cf0f.webp"/>
+<span class="currency-label">Silber</span>
+<span class="currency-val stat-val" id="val-silver">976,20</span>
+</div>
+<div class="currency-item" title="Gold">
+<img alt="Gold" src="/captured/assets/f76b8f48abc13e301da06081.webp"/>
+<span class="currency-label">Gold</span>
+<span class="currency-val stat-val" id="val-gold">4.537</span>
+</div>
+<div class="currency-item" title="Jackpot">
+<img alt="Jackpot" src="/captured/assets/d326e4d746cc9a65940663fc.webp"/>
+<span class="currency-label">Jackpot</span>
+<span class="currency-val stat-val" id="val-jackpot">0,02</span>
+</div>
+</div>
+</div>
+
+<div class="header-links-box">
+<div class="header-link-row">
+<span class="link-prefix">[N]</span>
+<a class="link-text" href="/index.php?page=nachrichten">Keine Nachrichten</a>
+</div>
+<div class="header-link-row">
+<span class="link-prefix">[S]</span>
+<a class="link-text" href="/index.php?page=nachrichten#msg-compose">Nachrichten schreiben</a>
+</div>
+<div class="header-link-subrow">
+<a class="header-link-btn" href="/index.php?page=hilfe">[Hilfe]</a>
+<a class="header-forum-text" href="https://discord.legendsofglory.de/" rel="noopener noreferrer" target="_blank">[Discord]</a>
+<span class="header-forum-text">ID:1</span>
+</div>
+<div class="header-link-subrow lager-server-line">Server: Lokal</div>
+</div>
+</div>
+<nav id="nav-bar">
+<a class="nav-tab" href="/index.php?page=lager">LAGERSTÄTTE</a>
+<a class="nav-tab" href="/index.php?page=markt&amp;cat=items">MARKT</a>
+<a class="nav-tab" href="/index.php?page=liga">KAMPFPLÄTZE</a>
+<a class="nav-tab" href="/index.php?page=bank">BANK</a>
+<a class="nav-tab active" href="/index.php?page=katakomben">KATAKOMBEN</a>
+<a class="nav-tab" href="/index.php?page=rank">RANGLISTE</a>
+<a class="nav-tab" href="/index.php?page=editor">EDITOR</a>
+<a class="nav-tab" href="/index.php?page=logout" style="color:#ff6060">LOGOUT</a>
+</nav>
+<div id="prepare-banner">KATAKOMBEN:<div class="help-icon">?</div></div>
+<div class="katakomben-main-frame" id="main-frame">
+<div class="kata-container kata-glory-theme kata-classic-theme">
+<div class="search-imitate">
+<span style="margin-right:10px;">Profilsuche: A-Z</span>
+<select class="clan-select" style="margin-right:5px;">
+<option value="">-</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+<option value="E">E</option>
+<option value="F">F</option>
+<option value="G">G</option>
+<option value="H">H</option>
+<option value="I">I</option>
+<option value="J">J</option>
+<option value="K">K</option>
+<option value="L">L</option>
+<option value="M">M</option>
+<option value="N">N</option>
+<option value="O">O</option>
+<option value="P">P</option>
+<option value="Q">Q</option>
+<option value="R">R</option>
+<option value="S">S</option>
+<option value="T">T</option>
+<option value="U">U</option>
+<option value="V">V</option>
+<option value="W">W</option>
+<option value="X">X</option>
+<option value="Y">Y</option>
+<option value="Z">Z</option>
+</select>
+<span style="margin-right:5px;">Suche:</span>
+<form data-original-form="1" method="GET" style="display:inline;">
+<input name="page" type="hidden" value="katakomben"/>
+<input name="search_name" style="background:#dcc89b; border:1px solid #000; color:#1a1008; width:150px; height:12px;" type="text"/>
+</form>
+</div>
+<div class="section-bar">PROFIL: <span class="kata-username-highlight">Gladiator</span></div>
+<div class="profile-box">
+<div class="profile-left">
+<div class="profile-img-frame"><img alt="Avatar" src="/captured/assets/384348baaeb5212abfc11cc7.png"/></div>
+<a class="btn-small" href="/index.php?page=katakomben&amp;view=settings">DATEN ÄNDERN</a>
+<a class="btn-small" href="/index.php?page=katakomben&amp;view=battles">KÄMPFE</a>
+<a class="btn-small" href="/index.php?page=katakomben&amp;view=avatar">PROFILBILD</a>
+</div>
+<div class="profile-mid"><div style="font-size:10px; color:#6d4a1a; font-weight:bold; margin-bottom:4px;">Kampflogs:</div><div style="height:96px; overflow-y:auto; font-size:10px;"><table style="width:100%; border-collapse:collapse;"><tbody><tr style="background:#332211; color:#6d4a1a;"><th style="text-align:left;">Beginn</th><th style="text-align:left;">Ende</th><th>Kämpfe</th><th>Kills</th><th>SP</th></tr><tr class="session-row-click" data-session-detail='{"session_id":113966,"started":"28.12. 16:44","ended":"28.12. 18:02","ended_raw":"2026-12-28 18:02:49","fights_total":33,"kills_total":33,"sp_total":"25,330","silver_total":"400","silver_bonus":"0","silver_label":"Silber gesamt (inkl. +9% Bonus):","silver_bonus_label":"davon +9% Bonus:","gold_total":"308,00","fights":[{"time":"28.12. 16:45","player":"Gladiator","target":"Praeferox Porcinus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:45","player":"Gladiator","target":"Henricus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:45","player":"Gladiator","target":"Petrusa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:45","player":"Gladiator","target":"Martius","type":"Gegner","log_type":"enemy","sp":"0,688","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:45","player":"Gladiator","target":"Petricus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:45","player":"Gladiator","target":"Achillia","type":"Gegner","log_type":"enemy","sp":"0,688","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:45","player":"Gladiator","target":"Dircus Freso","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:45","player":"Gladiator","target":"Obelixa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:45","player":"Gladiator","target":"Henrikus","type":"Gegner","log_type":"enemy","sp":"0,632","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:45","player":"Gladiator","target":"Luziak","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:46","player":"Gladiator","target":"Petrusa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:56","player":"Gladiator","target":"Henrikus","type":"Gegner","log_type":"enemy","sp":"0,632","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:56","player":"Gladiator","target":"Achillia","type":"Gegner","log_type":"enemy","sp":"0,688","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:56","player":"Gladiator","target":"Martius","type":"Gegner","log_type":"enemy","sp":"0,632","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:56","player":"Gladiator","target":"Obelixa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:56","player":"Gladiator","target":"Petrusa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:56","player":"Gladiator","target":"Spartacus","type":"Gegner","log_type":"enemy","sp":"0,632","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:56","player":"Gladiator","target":"Dircus Freso","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:56","player":"Gladiator","target":"Henricus","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:56","player":"Gladiator","target":"Petricus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:56","player":"Gladiator","target":"Luziak","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:57","player":"Gladiator","target":"Martius","type":"Gegner","log_type":"enemy","sp":"0,632","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:57","player":"Gladiator","target":"Obelixa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:57","player":"Gladiator","target":"Henrikus","type":"Gegner","log_type":"enemy","sp":"0,632","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 18:01","player":"Gladiator","target":"Praeferox Porcinus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 18:01","player":"Gladiator","target":"Obelixa","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 18:02","player":"Gladiator","target":"Spartacus","type":"Gegner","log_type":"enemy","sp":"0,576","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 18:02","player":"Gladiator","target":"Henricus","type":"Gegner","log_type":"enemy","sp":"0,688","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 18:02","player":"Gladiator","target":"Achillia","type":"Gegner","log_type":"enemy","sp":"0,632","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 18:02","player":"Gladiator","target":"Martius","type":"Gegner","log_type":"enemy","sp":"0,576","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 18:02","player":"Gladiator","target":"Luziak","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 18:02","player":"Gladiator","target":"Obelixa","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 18:02","player":"Gladiator","target":"Petricus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Halbmond-Axt","damage":"","dust":"","item":"","target_protection":"","fight_sec":""}]}' data-session-id="113966" style="border-bottom:1px solid #443322; cursor:pointer; background:#3a2a18;"><td style="color:#6d5e50;">28.12. 16:44</td><td style="color:#6a5a48;">28.12. 18:02</td><td style="color:#7a5a24; text-align:center;">33</td><td style="color:#6a5a48; text-align:center;">33</td><td style="color:#3f6a3f; text-align:center;">25,330</td></tr><tr class="session-row-click" data-session-detail='{"session_id":113912,"started":"28.12. 16:30","ended":"28.12. 16:42","ended_raw":"2026-12-28 16:42:20","fights_total":44,"kills_total":44,"sp_total":"35,680","silver_total":"3.075","silver_bonus":"2.455","silver_label":"Silber gesamt (inkl. +9% Bonus):","silver_bonus_label":"davon +9% Bonus:","gold_total":"192,00","fights":[{"time":"28.12. 16:31","player":"Gladiator","target":"Henrikus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:31","player":"Gladiator","target":"Praeferox Porcinus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:31","player":"Gladiator","target":"Praeferox Porcinus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:31","player":"Gladiator","target":"Praeferox Porcinus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:31","player":"Gladiator","target":"Achillia","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:31","player":"Gladiator","target":"Praeferox Porcinus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:31","player":"Gladiator","target":"Praeferox Porcinus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:31","player":"Gladiator","target":"Praeferox Porcinus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:31","player":"Gladiator","target":"Spartacus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:35","player":"Gladiator","target":"Henrikus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:35","player":"Gladiator","target":"Petrusa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:35","player":"Gladiator","target":"Martius","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:36","player":"Gladiator","target":"Spartacus","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:36","player":"Gladiator","target":"Praeferox Porcinus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:36","player":"Gladiator","target":"Henricus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:36","player":"Gladiator","target":"Henrikus","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:36","player":"Gladiator","target":"Praeferox Porcinus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:36","player":"Gladiator","target":"Petrusa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:36","player":"Gladiator","target":"Luziak","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:37","player":"Gladiator","target":"Martius","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:37","player":"Gladiator","target":"Henrikus","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:37","player":"Gladiator","target":"Spartacus","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:37","player":"Gladiator","target":"Petrusa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:37","player":"Gladiator","target":"Luziak","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:37","player":"Gladiator","target":"Obelixa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:37","player":"Gladiator","target":"Achillia","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:37","player":"Gladiator","target":"Henricus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:38","player":"Gladiator","target":"Petricus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:39","player":"Gladiator","target":"Petrusa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:39","player":"Gladiator","target":"Luziak","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:39","player":"Gladiator","target":"Achillia","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:39","player":"Gladiator","target":"Henrikus","type":"Gegner","log_type":"enemy","sp":"0,688","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:39","player":"Gladiator","target":"Dircus Freso","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:39","player":"Gladiator","target":"Spartacus","type":"Gegner","log_type":"enemy","sp":"0,688","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:39","player":"Gladiator","target":"Obelixa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:39","player":"Gladiator","target":"Petricus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:39","player":"Gladiator","target":"Martius","type":"Gegner","log_type":"enemy","sp":"0,688","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:39","player":"Gladiator","target":"Henricus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:40","player":"Gladiator","target":"Achillia","type":"Gegner","log_type":"enemy","sp":"0,744","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:41","player":"Gladiator","target":"Luziak","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:41","player":"Gladiator","target":"Henricus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:41","player":"Gladiator","target":"Petricus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:41","player":"Gladiator","target":"Dircus Freso","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:41","player":"Gladiator","target":"Martius","type":"Gegner","log_type":"enemy","sp":"0,688","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""}]}' data-session-id="113912" style="border-bottom:1px solid #443322; cursor:pointer;"><td style="color:#6d5e50;">28.12. 16:30</td><td style="color:#6a5a48;">28.12. 16:42</td><td style="color:#7a5a24; text-align:center;">44</td><td style="color:#6a5a48; text-align:center;">44</td><td style="color:#3f6a3f; text-align:center;">35,680</td></tr><tr class="session-row-click" data-session-detail='{"session_id":113885,"started":"28.12. 16:20","ended":"28.12. 16:25","ended_raw":"2026-12-28 16:25:07","fights_total":9,"kills_total":9,"sp_total":"7,600","silver_total":"181","silver_bonus":"81","silver_label":"Silber gesamt (inkl. +9% Bonus):","silver_bonus_label":"davon +9% Bonus:","gold_total":"100,00","fights":[{"time":"28.12. 16:20","player":"Gladiator","target":"Petrusa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:20","player":"Gladiator","target":"Dircus Freso","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:21","player":"Gladiator","target":"Luziak","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:21","player":"Gladiator","target":"Henrikus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:24","player":"Gladiator","target":"Martius","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:24","player":"Gladiator","target":"Petrusa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:24","player":"Gladiator","target":"Spartacus","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:24","player":"Gladiator","target":"Achillia","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""},{"time":"28.12. 16:24","player":"Gladiator","target":"Obelixa","type":"Gegner","log_type":"enemy","sp":"0,800","weapon":"Gladius","damage":"","dust":"","item":"","target_protection":"","fight_sec":""}]}' data-session-id="113885" style="border-bottom:1px solid #443322; cursor:pointer;"><td style="color:#6d5e50;">28.12. 16:20</td><td style="color:#6a5a48;">28.12. 16:25</td><td style="color:#7a5a24; text-align:center;">9</td><td style="color:#6a5a48; text-align:center;">9</td><td style="color:#3f6a3f; text-align:center;">7,600</td></tr></tbody></table></div><div style="text-align:center; margin-top:5px;"><a class="btn-small" href="/index.php?page=katakomben" style="display:inline-block; width:auto; padding:2px 10px; text-decoration:none;">ZURÜCK</a></div></div>
+<div class="profile-right">
+            Benutzer-ID: <span class="kata-stat-val">1941</span><br/><br/>
+            aktuelle Platzierung: <span class="kata-stat-val">167</span><br/>
+            geschlagene Duelle: <span class="kata-stat-val">0</span><br/>
+            davon gewonnen: <span class="kata-stat-val">0</span><br/>
+            davon verloren: <span class="kata-stat-val">0</span><br/>
+            Erfolgsrate: <span class="kata-stat-val">0%</span><br/>
+            Feinde besiegt: <span class="kata-stat-val">86</span><br/>
+            in Arena gestorben: <span class="kata-stat-val">1</span><br/>
+            gesammeltes Silber: <span class="kata-stat-val">3.656,20 Silber</span>
+</div>
+</div>
+<style>
+#kata-wardrobe-modal {
+    display: none; position: fixed; inset: 0; z-index: 50020;
+    background: rgba(0,0,0,0.72); align-items: center; justify-content: center;
+}
+#kata-wardrobe-modal.is-on { display: flex; }
+.kata-wardrobe-pop {
+    position: relative; max-width: 460px; width: min(96vw, 460px); max-height: 96vh; overflow: auto;
+    padding: 12px 14px 10px; background: rgba(18,10,6,0.96); border: 1px solid #c9a962;
+}
+.kata-wardrobe-close {
+    position: absolute; top: 6px; right: 8px; z-index: 5;
+    background: transparent; border: 0; color: #e6c56a; font-size: 18px; cursor: pointer;
+}
+.kata-wardrobe { margin: 0 auto; max-width: 420px; text-align: center; color: #f0e0c0; }
+.kata-wardrobe-title { font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #e6c56a; margin: 0 0 6px; }
+.kata-wardrobe-stage { position: relative; width: min(340px, 92vw); margin: 0 auto 8px; aspect-ratio: 3 / 4; cursor: pointer; perspective: 1400px; }
+.kata-wardrobe-frame { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; pointer-events: none; z-index: 1; }
+.kata-wardrobe-door {
+    position: absolute; top: 12.5%; height: 69.5%; width: 37.5%;
+    object-fit: fill; pointer-events: none; z-index: 4;
+    transition: transform 1.05s cubic-bezier(.2,.7,.2,1);
+}
+.kata-wardrobe-door-left { left: 12.5%; transform-origin: left center; transform: rotateY(0deg); }
+.kata-wardrobe-door-right { left: 50%; transform-origin: right center; transform: rotateY(0deg); }
+.kata-wardrobe.is-open .kata-wardrobe-door-left { transform: rotateY(-108deg); }
+.kata-wardrobe.is-open .kata-wardrobe-door-right { transform: rotateY(108deg); }
+.kata-wardrobe-preview {
+    position: absolute; left: 27%; top: 28%; width: 46%; height: 42%;
+    z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    opacity: 0; transform: translateY(8px); transition: opacity 0.45s ease 0.35s, transform 0.45s ease 0.35s;
+}
+.kata-wardrobe.is-open .kata-wardrobe-preview { opacity: 1; transform: none; }
+.kata-wardrobe-preview canvas {
+    width: 168px; height: 150px; display: block; flex: 0 0 auto;
+    filter: drop-shadow(0 8px 8px rgba(0,0,0,0.55));
+}
+.kata-wardrobe-preview-name { margin-top: 4px; font-size: 11px; color: #f3e2b0; text-shadow: 0 1px 2px #000; }
+.kata-wardrobe-glow {
+    position: absolute; left: 30%; top: 34%; width: 40%; height: 28%; z-index: 1; pointer-events: none;
+    background: radial-gradient(circle, rgba(255,196,90,0.28), transparent 70%);
+    opacity: 0; animation: kataWardrobeGlow 2.4s ease-in-out infinite;
+}
+.kata-wardrobe.is-open .kata-wardrobe-glow { opacity: 1; }
+@keyframes kataWardrobeFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+}
+@keyframes kataWardrobeGlow {
+    0%, 100% { opacity: 0.35; }
+    50% { opacity: 0.85; }
+}
+.kata-wardrobe-list { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-top: 8px; }
+.kata-wardrobe-chip, .kata-wardrobe-wear {
+    border: 1px solid #c9a962; background: #2a160c; color: #f0e0c0;
+    font-size: 11px; padding: 4px 8px; cursor: pointer;
+}
+.kata-wardrobe-chip.is-on { outline: 1px solid #e6c56a; }
+.kata-wardrobe-chip:disabled, .kata-wardrobe-wear:disabled { opacity: 0.45; cursor: default; }
+.kata-wardrobe-state { min-height: 16px; font-size: 11px; color: #d7c49a; margin-top: 4px; }
+</style>
+<div aria-hidden="true" id="kata-wardrobe-modal">
+<div class="kata-wardrobe-pop">
+<button aria-label="Schließen" class="kata-wardrobe-close" id="kata-wardrobe-close" type="button">×</button>
+<section aria-label="Kleiderschrank" class="kata-wardrobe" id="kata-wardrobe">
+<h2 class="kata-wardrobe-title">Kleiderschrank</h2>
+<div class="kata-wardrobe-stage" id="kata-wardrobe-stage" title="Schrank öffnen">
+<img alt="Kleiderschrank" class="kata-wardrobe-frame" src="/captured/assets/29822f0a193b98e5f77ae76d.png"/>
+<div aria-hidden="true" class="kata-wardrobe-glow"></div>
+<div class="kata-wardrobe-preview">
+<canvas data-engine="three.js r160" height="160" id="kata-wardrobe-preview-canvas" width="180"></canvas>
+<div class="kata-wardrobe-preview-name" id="kata-wardrobe-preview-name">Kürbishelm</div>
+</div>
+<img alt="" class="kata-wardrobe-door kata-wardrobe-door-left" src="/captured/assets/50f9cfe25e5fc9d3464cc4f1.png"/>
+<img alt="" class="kata-wardrobe-door kata-wardrobe-door-right" src="/captured/assets/6789536a60f883f65df12ecd.png"/>
+</div>
+<div class="kata-wardrobe-list" id="kata-wardrobe-list"><button class="kata-wardrobe-chip is-on" type="button">Kürbishelm</button><button class="kata-wardrobe-chip" type="button">Kürbis-Halbmondaxt</button></div>
+<button class="kata-wardrobe-wear" disabled="" id="kata-wardrobe-wear" type="button">Ausrüsten</button>
+<div class="kata-wardrobe-state" id="kata-wardrobe-state">Skin nicht freigeschaltet</div>
+</section>
+</div>
+</div>
+
+
+
+<div class="section-bar">CLAN:</div>
+<div class="clan-nav-bar">
+<div style="display:flex; align-items:center; gap:5px;">
+<span style="font-size:10px; color:#888;">Clan-Auswahl:</span>
+<select class="clan-select">
+<option value="">Bitte wählen ...</option>
+<option value="55">[-TR-] --GÖKTÜRK-- (Lv.1)</option>
+<option value="64">[CK] 1 Loyal Brother (Lv.1)</option>
+<option value="49">[666] 666 (Lv.1)</option>
+<option value="25">[ABC] ABC (Lv.1)</option>
+<option value="82">[ATR] Agence Tout Risque (Lv.1)</option>
+<option value="86">[AK] AKINCILAR (Lv.1)</option>
+<option value="10">[AL] ALBANIA (Lv.1)</option>
+<option value="24">[Test] AlbanianHeadhunters (Lv.1)</option>
+<option value="87">[APX] APEX (Lv.1)</option>
+<option value="36">[AoG] Arenas of Glory (Lv.1)</option>
+<option value="57">[™] Army Loyalty ™ (Lv.1)</option>
+<option value="52">[BTD] Bastardi dentro (Lv.1)</option>
+<option value="63">[butt] Butt Lovers (Lv.1)</option>
+<option value="35">[ŒÆ] Caedite Aeos (Lv.1)</option>
+<option value="54">[CM] Chatmod (Lv.1)</option>
+<option value="41">[[DGB]] Die Gummibären Bande (Lv.1)</option>
+<option value="67">[ESP] ESPAÑA (Lv.1)</option>
+<option value="8">[GER] Germany (Lv.1)</option>
+<option value="70">[GMC] GOLDEN MEDAL CLAN (Lv.1)</option>
+<option value="18">[HP] HolyPalije (Lv.1)</option>
+<option value="85">[PRO] IMPERIUM (Lv.6)</option>
+<option value="13">[®ƒ] JustRed®Flag (Lv.15)</option>
+<option value="48">[®ƒ²] JustRed®Flag (Lv.1)</option>
+<option value="42">[187] Kirche (Lv.1)</option>
+<option value="83">[KRD] KurdishEmpire (Lv.1)</option>
+<option value="43">[ES™] Legio Invicta (Lv.1)</option>
+<option value="46">[RU2] LOS RUDOS (Lv.1)</option>
+<option value="61">[(÷)] Löwenrudel (Lv.1)</option>
+<option value="72">[OGS] OldSchoolGuys (Lv.1)</option>
+<option value="73">[OMA] One Man Army (Lv.1)</option>
+<option value="79">[0MG] Only for Guys (Lv.1)</option>
+<option value="51">[300] ONLY WAR (Lv.14)</option>
+<option value="76">[300] ONLY WAR 2 (Lv.1)</option>
+<option value="65">[AV] PeoplePPwhentheyCme (Lv.1)</option>
+<option value="62">[PVE] PLAYER VS NPC (Lv.1)</option>
+<option value="44">[PvE] Player vs. Environment (Lv.1)</option>
+<option value="26">[PT™] Portugal Team (Lv.1)</option>
+<option value="45">[ROf] RomanianFighters (Lv.1)</option>
+<option value="68">[S-F] Schattenfront (Lv.1)</option>
+<option value="71">[SK] Schwarzkopf (Lv.1)</option>
+<option value="53">[Wik] WIkiclan (Lv.1)</option>
+<option value="21">[ΞİB] ΞFSΛNΞ İZ BIRΛKΛNLΛR (Lv.1)</option>
+<option value="84">[༺PLH༻] ༺⚔ Poland Hussars ⚔༻ (Lv.1)</option>
+<option value="88">[★HR★] ★ HEROES ★ (Lv.1)</option>
+<option value="80">[Sʜᴅᴡ] 彡[Sʜᴀᴅᴏᴡ Lᴇɢɪᴏɴ]彡 (Lv.1)</option>
+</select>
+</div>
+<div class="clan-tabs">
+<a class="clan-tab" data-clan-panel="details">ÜBERSICHT</a>
+<a class="clan-tab" data-clan-panel="members">MITGLIEDER</a>
+<a class="clan-tab" data-clan-panel="management" title="">VERWALTUNG</a>
+</div>
+</div>
+<div class="clan-content-wrapper">
+<div class="clan-col-left">
+<div class="clan-header-red">CLAN-INFOS UND BEITRETEN:</div>
+<div class="clan-inner-box">
+<div id="clan-info-text">Wähle oben einen Clan, um Dir Informationen zum Clan anzeigen zu lassen und um Dich zu bewerben.</div>
+</div>
+<div class="btn-bar">
+<button class="btn-gold" data-clan-panel="details" id="btn-clan-details" style="background: rgba(0, 0, 0, 0.35); color: rgb(154, 136, 120); border-color: rgba(201, 169, 98, 0.22); cursor: default;" type="button">CLAN DETAILS</button>
+<button class="btn-gold" data-clan-panel="apply" id="btn-clan-apply" style="background: rgba(0, 0, 0, 0.35); color: rgb(154, 136, 120); border-color: rgba(201, 169, 98, 0.22); cursor: default;" type="button">BEI CLAN BEWERBEN</button>
+</div>
+</div>
+<div class="clan-col-right">
+<div class="clan-header-red">EIGENEN CLAN GRÜNDEN:</div>
+<div class="clan-inner-box">
+<div style="margin-bottom:10px;">Wenn Du keinem bestehenden Clan beitreten möchtest, kannst Du hier Deinen eigenen Clan gründen. Die Gründung eines neuen Clans kostet <span class="kata-stat-val">200.000 Silber!</span></div>
+<form data-original-form="1" method="POST">
+<input name="action" type="hidden" value="create_clan"/>
+<div class="form-row"><div class="form-label">Clanname:</div><input class="form-input" maxlength="30" name="clan_name" required="" type="text"/><div class="form-label" style="width:60px; text-align:right; padding-right:5px;">Clankürzel:</div><input class="form-input" maxlength="5" name="clan_tag" required="" style="width:50px; flex:none;" type="text"/></div>
+<div class="form-row"><div class="form-label">Webseite:</div><input class="form-input" name="clan_web" type="text"/></div>
+<div class="form-label">Clan-Text:</div><textarea class="form-textarea" name="clan_text"></textarea>
+<button class="btn-gold" style="width:100%;" type="submit">JETZT EINEN CLAN GRÜNDEN</button>
+</form>
+</div>
+</div>
+</div>
+</div>
+<div class="modal-overlay" id="clan-detail-modal"><div class="modal-box"><div class="modal-title" id="modal-clan-name">CLAN DETAILS</div><div class="modal-content"><div class="modal-row"><span>Gründer:</span> <span id="modal-clan-founder" style="color:#5a3b1a;"></span></div><div class="modal-row"><span>Mitglieder:</span> <span id="modal-clan-members" style="color:#fff;"></span></div><div class="modal-row"><span>Webseite:</span> <span id="modal-clan-web" style="color:#888;"></span></div><div style="margin-top:10px; color:#d4a574;">Beschreibung:</div><div id="modal-clan-desc" style="background:#221100; padding:5px; border:1px solid #553311; height:80px; overflow-y:auto; color:#aaa;"></div></div><button class="modal-close-btn" data-close-modal="clan-detail-modal">SCHLIESSEN</button></div></div>
+<div class="modal-overlay" id="fight-detail-modal">
+<div class="battle-report-frame">
+<div class="battle-report-inner">
+<div class="battle-report-title">Kampfbericht</div>
+<div aria-live="polite" class="battle-report-log" id="fight-detail-log"></div>
+<button class="br-confirm-btn" data-close-modal="fight-detail-modal" type="button">BESTÄTIGEN</button>
+</div>
+</div>
+</div>
+<div class="modal-overlay" id="clan-rejoin-lock-modal" style="display:none;"><div class="modal-box"><div class="modal-title">Clan-Sperre</div><div class="modal-content">Du kannst erst in weniger als eine Minute einem neuen Clan beitreten oder selbst einen Clan gründen.</div><button class="modal-close-btn" data-close-modal="clan-rejoin-lock-modal" type="button">SCHLIESSEN</button></div></div>
+<div class="modal-overlay" id="clan-apply-modal"><div class="modal-box"><div class="modal-title">BEWERBUNG SCHREIBEN</div><div class="modal-content"><div style="margin-bottom:10px;">Bewerbung an Clan: <span id="apply-clan-name" style="color:#c9a962; font-weight:bold;"></span></div><form data-original-form="1" method="POST"><input name="action" type="hidden" value="apply_to_clan"/><input id="apply-clan-id" name="clan_id" type="hidden"/><textarea name="application_text" placeholder="Warum möchtest du beitreten?" style="width:100%; height:100px; background:#dcc89b; border:1px solid #000; color:#1a1008; font-family:'Verdana'; font-size:11px;"></textarea><div style="margin-top:15px; display:flex; justify-content:center; gap:10px;"><button class="modal-close-btn" style="background:linear-gradient(#006400, #003300); border-color:#0f0; color:#fff;" type="submit">SENDEN</button><button class="modal-close-btn" data-close-modal="clan-apply-modal" type="button">ABBRECHEN</button></div></form></div></div></div>
+<div class="modal-overlay" id="clan-members-modal"><div class="modal-box" style="width:500px;"><div class="modal-title" id="modal-members-title">MITGLIEDER</div><div class="modal-content" id="modal-members-content" style="height:250px; overflow-y:auto;"></div><button class="modal-close-btn" data-close-modal="clan-members-modal">SCHLIESSEN</button></div></div>
+<div class="modal-overlay" id="clan-pinboard-modal">
+<div class="modal-box" style="width:500px;">
+<div class="modal-title">CLAN NACHRICHTEN (PINNWAND)</div>
+<div class="modal-content">
+<div style="height:200px; overflow-y:auto; background:#110a05; padding:5px; margin-bottom:10px; border:1px solid #332211;">
+<div style="color:#555; text-align:center;">Keine Nachrichten vorhanden.</div>
+</div>
+<form data-original-form="1" method="POST" style="display:flex; gap:5px;">
+<input name="action" type="hidden" value="post_pin"/>
+<input maxlength="250" name="pin_text" placeholder="Nachricht an den Clan..." style="flex:1; background:rgba(8,14,22,0.9); border:1px solid rgba(197,212,232,0.28); padding:3px;" type="text"/>
+<button class="btn-small" style="width:auto;" type="submit">SENDEN</button>
+</form>
+</div>
+<button class="modal-close-btn" data-close-modal="clan-pinboard-modal">SCHLIESSEN</button>
+</div>
+</div>
+<div class="modal-overlay kata-clan-mgmt-overlay" id="clan-management-modal">
+<div class="modal-box kata-clan-mgmt-box">
+<div class="modal-title kata-clan-mgmt-title">CLAN VERWALTUNG</div>
+<div class="modal-content kata-clan-mgmt-content">
+<div class="kata-mgmt-footer">
+<form clan="" class="kata-mgmt-footer-form" data-original-form="1" den="" du="" method="POST" verlassen?");"="" willst="" wirklich="">
+<input name="action" type="hidden" value="leave_clan"/>
+<button class="btn-small kata-mgmt-btn kata-mgmt-btn--leave" type="submit">CLAN VERLASSEN</button>
+</form>
+</div>
+</div>
+<button class="modal-close-btn" data-close-modal="clan-management-modal">SCHLIESSEN</button>
+</div>
+</div>
+<div class="modal-overlay" id="username-change-modal" style="display:none;">
+<div class="modal-box" style="width:450px; max-width:95vw; text-align:center;">
+<div class="modal-title">USERNAME ÄNDERN</div>
+<div class="modal-content">
+<div style="color:#888; font-size:10px; margin-bottom:8px; line-height:1.45;">
+                Nur alle 30 Tage möglich.<br/>
+                Kosten: 350.000 Gold · A–Z, a–z, 0–9, _, 亗, ꧁, ꧂ · 3–20 Zeichen<br/>
+                Dein Gold: 4.537            </div>
+<form action="/index.php?page=katakomben&amp;view=settings" data-original-form="1" method="POST" style="display:flex; flex-direction:column; gap:10px; align-items:stretch;">
+<input name="page" type="hidden" value="katakomben"/>
+<input name="view" type="hidden" value="settings"/>
+<input name="action" type="hidden" value="change_username"/>
+<input id="username-change-input" maxlength="20" name="new_username" pattern="[A-Za-z0-9_亗꧁꧂]{3,20}" placeholder="Neuer Username" style="background:rgba(8,14,22,0.9); border:1px solid rgba(197,212,232,0.28); padding:8px; text-align:center; font-family:Verdana; color:#d8e2ee;" title="A–Z, a–z, 0–9, Unterstrich sowie 亗 ꧁ ꧂" type="text"/>
+<div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:5px;">
+<button class="modal-btn confirm" style="background:linear-gradient(#d4a574,#8a6e26); border-color:#fff; color:#d8e2ee; min-width:140px;" type="submit">
+                        OK                        (350.000 Gold)
+                    </button>
+<button class="modal-close-btn" data-close-modal="username-change-modal" style="min-width:140px;" type="button">
+                        Abbrechen                    </button>
+</div>
+</form>
+</div>
+</div>
+</div>
+
+
+</div><!-- #main-frame -->
+</div><!-- #game-wrapper -->
+</div>
+
+<div aria-labelledby="lager-msg-modal-title" aria-modal="true" class="lager-msg-modal" id="lager-msg-modal" role="dialog">
+<div class="lager-msg-modal-box">
+<div class="lager-msg-modal-head">
+<span id="lager-msg-modal-title">Nachrichten</span>
+<button class="lager-msg-modal-close" id="lager-msg-modal-close" type="button">X</button>
+</div>
+
+</div>
+</div>
+
+<div class="alloy-info-overlay" hidden="" id="weapon-info-modal">
+<div aria-labelledby="weapon-info-title" aria-modal="true" class="alloy-info-box" role="dialog">
+<div class="alloy-info-head">
+<span id="weapon-info-title"></span>
+<button class="alloy-info-close" id="weapon-info-close" type="button">×</button>
+</div>
+<div class="alloy-info-split">
+<div class="alloy-info-video-col">
+<img alt="" id="weapon-info-img"/>
+</div>
+<div class="alloy-info-desc-col" id="weapon-info-desc"></div>
+</div>
+</div>
+</div>
+
+<div class="lager-ui-dialog-overlay" id="lager-ui-dialog"><div aria-modal="true" class="lager-ui-dialog-box" role="dialog"><div class="lager-ui-dialog-head" id="lager-ui-dialog-title"></div><div class="lager-ui-dialog-body" id="lager-ui-dialog-msg"></div><input class="lager-ui-dialog-input" id="lager-ui-dialog-input" style="display:none" type="text"/><div class="lager-ui-dialog-actions"><button class="lager-ui-dialog-btn" id="lager-ui-dialog-cancel" type="button"></button><button class="lager-ui-dialog-btn" id="lager-ui-dialog-ok" type="button"></button></div></div></div></body></html>

@@ -1,0 +1,211 @@
+{
+  "v": 4,
+  "tile_px": 256,
+  "cell": 10,
+  "grid_w": 15,
+  "grid_h": 15,
+  "map_size": 150,
+  "source": "arena_floor_aog.png (flat AoG style)",
+  "base_path": "assets/textures/arena_tileset/",
+  "tiles": [
+    {
+      "id": 0,
+      "key": "empty",
+      "file": null,
+      "layer": "ground",
+      "label": "Base (Fallback)",
+      "height": 0
+    },
+    {
+      "id": 1,
+      "key": "grass",
+      "file": "tile_grass.png",
+      "layer": "ground",
+      "label": "Gras",
+      "height": 0,
+      "side": "#2d4a1c"
+    },
+    {
+      "id": 2,
+      "key": "sand",
+      "file": "tile_sand.png",
+      "layer": "ground",
+      "label": "Sand",
+      "height": 0,
+      "side": "#8a7048"
+    },
+    {
+      "id": 3,
+      "key": "dirt",
+      "file": "tile_dirt.png",
+      "layer": "ground",
+      "label": "Erde",
+      "height": 0,
+      "side": "#4a3520"
+    },
+    {
+      "id": 4,
+      "key": "stone",
+      "file": "tile_stone.png",
+      "layer": "ground",
+      "label": "Stein",
+      "height": 0,
+      "side": "#5a5850"
+    },
+    {
+      "id": 5,
+      "key": "gs_n",
+      "file": "tile_grass_sand_n.png",
+      "layer": "ground",
+      "label": "Gras/Sand N",
+      "height": 0,
+      "side": "#5a6038"
+    },
+    {
+      "id": 6,
+      "key": "gs_e",
+      "file": "tile_grass_sand_e.png",
+      "layer": "ground",
+      "label": "Gras/Sand E",
+      "height": 0,
+      "side": "#5a6038"
+    },
+    {
+      "id": 7,
+      "key": "gs_s",
+      "file": "tile_grass_sand_s.png",
+      "layer": "ground",
+      "label": "Gras/Sand S",
+      "height": 0,
+      "side": "#5a6038"
+    },
+    {
+      "id": 8,
+      "key": "gs_w",
+      "file": "tile_grass_sand_w.png",
+      "layer": "ground",
+      "label": "Gras/Sand W",
+      "height": 0,
+      "side": "#5a6038"
+    },
+    {
+      "id": 9,
+      "key": "gs_ne",
+      "file": "tile_grass_sand_ne.png",
+      "layer": "ground",
+      "label": "Gras/Sand NE",
+      "height": 0,
+      "side": "#5a6038"
+    },
+    {
+      "id": 10,
+      "key": "gs_nw",
+      "file": "tile_grass_sand_nw.png",
+      "layer": "ground",
+      "label": "Gras/Sand NW",
+      "height": 0,
+      "side": "#5a6038"
+    },
+    {
+      "id": 11,
+      "key": "gs_se",
+      "file": "tile_grass_sand_se.png",
+      "layer": "ground",
+      "label": "Gras/Sand SE",
+      "height": 0,
+      "side": "#5a6038"
+    },
+    {
+      "id": 12,
+      "key": "gs_sw",
+      "file": "tile_grass_sand_sw.png",
+      "layer": "ground",
+      "label": "Gras/Sand SW",
+      "height": 0,
+      "side": "#5a6038"
+    },
+    {
+      "id": 13,
+      "key": "gs_cne",
+      "file": "tile_grass_sand_corner_ne.png",
+      "layer": "ground",
+      "label": "Ecke NE",
+      "height": 0,
+      "side": "#5a6038"
+    },
+    {
+      "id": 14,
+      "key": "gs_cnw",
+      "file": "tile_grass_sand_corner_nw.png",
+      "layer": "ground",
+      "label": "Ecke NW",
+      "height": 0,
+      "side": "#5a6038"
+    },
+    {
+      "id": 15,
+      "key": "gs_cse",
+      "file": "tile_grass_sand_corner_se.png",
+      "layer": "ground",
+      "label": "Ecke SE",
+      "height": 0,
+      "side": "#5a6038"
+    },
+    {
+      "id": 16,
+      "key": "gs_csw",
+      "file": "tile_grass_sand_corner_sw.png",
+      "layer": "ground",
+      "label": "Ecke SW",
+      "height": 0,
+      "side": "#5a6038"
+    }
+  ],
+  "props": [
+    {
+      "key": "bush1",
+      "file": "prop_bush_1.png",
+      "label": "Busch 1",
+      "scale": 1.2,
+      "model": "stumpf.glb",
+      "model_scale": 0.55,
+      "y_offset": 0
+    },
+    {
+      "key": "bush2",
+      "file": "prop_bush_2.png",
+      "label": "Baum/Busch",
+      "scale": 1.35,
+      "model": "baum.glb",
+      "model_scale": 0.45,
+      "y_offset": 0
+    },
+    {
+      "key": "rock1",
+      "file": "prop_rock_1.png",
+      "label": "Stein 1",
+      "scale": 1.1,
+      "model": "stein.glb",
+      "model_scale": 0.5,
+      "y_offset": 0
+    },
+    {
+      "key": "rock2",
+      "file": "prop_rock_2.png",
+      "label": "Fels",
+      "scale": 1.2,
+      "model": "Meshy_AI_Jagged_Stone_0301082508_texture.glb",
+      "model_scale": 0.4,
+      "y_offset": 0
+    },
+    {
+      "key": "clump",
+      "file": "prop_grass_clump.png",
+      "label": "Blumen",
+      "scale": 1.1,
+      "model": "Meshy_AI_Purple_Crocuses_in_Sn_0228224805_texture.glb",
+      "model_scale": 0.35,
+      "y_offset": 0
+    }
+  ]
+}

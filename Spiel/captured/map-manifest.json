@@ -1,0 +1,58 @@
+[
+  {
+    "id": 106,
+    "name": "Arena Mortiferum",
+    "enemies": 10,
+    "crates": 12,
+    "objects": 40,
+    "sha256": "e78d04521ba5b6b0682af682cb3d329f04e9e4b81c872d41d05766720f8a5e50"
+  },
+  {
+    "id": 143,
+    "name": "Scylla’s Schlund",
+    "enemies": 10,
+    "crates": 12,
+    "objects": 39,
+    "sha256": "69c74e2da828e838e8db1befb273c4c6b3027518a6c34e8999e89096d6972b90"
+  },
+  {
+    "id": 144,
+    "name": "Arena Solis Invicti",
+    "enemies": 10,
+    "crates": 12,
+    "objects": 44,
+    "sha256": "6bc7b1dc3f951c7ed3a92c69061f29f9990e4ff40ad3bc3a96e2ef73c22c458e"
+  },
+  {
+    "id": 145,
+    "name": "Pulvis et Umbra",
+    "enemies": 10,
+    "crates": 12,
+    "objects": 42,
+    "sha256": "c744f2ec290e7bc57dde136a68f2345805a3c9166fd6c5e6c6201e91482f3fcd"
+  },
+  {
+    "id": 156,
+    "name": "Locus Damnatorum",
+    "enemies": 10,
+    "crates": 12,
+    "objects": 40,
+    "sha256": "6e467b67accfb995f3b908db5aa88e2c376a36c05725ef0be7c649c86d683257"
+  },
+  {
+    "id": 157,
+    "name": "Pit of Orcus",
+    "enemies": 10,
+    "crates": 12,
+    "objects": 39,
+    "sha256": "a90f97600812c5cd8200d0abb7a3ea89fb7a6f032f18bb728ac5fd17a04e3679"
+  },
+  {
+    "id": 159,
+    "name": "Porta Libitinae",
+    "enemies": 10,
+    "crates": 12,
+    "objects": 46,
+    "sha256": "b9d421bc7e2e38779800b84a1c62fee50af9e84be3ddd85b9e92a093a18ca34f"
+  }
+]

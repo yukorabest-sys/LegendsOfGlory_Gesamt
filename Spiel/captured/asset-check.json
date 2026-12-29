@@ -1,0 +1,1250 @@
+[
+  {
+    "path": "assets/classic-reference/button-hover.webp",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/button-normal.webp",
+    "error": null
+  },
+  {
+    "path": "assets/classic-reference/panel-header.webp",
+    "error": null
+  },
+  {
+    "path": "assets/css/advent_calendar.css",
+    "error": null
+  },
+  {
+    "path": "assets/css/auktionshaus_classic.css",
+    "error": null
+  },
+  {
+    "path": "assets/css/christmas_lager.css",
+    "error": null
+  },
+  {
+    "path": "assets/css/crafting_menu.css",
+    "error": null
+  },
+  {
+    "path": "assets/css/lager_duster.css",
+    "error": null
+  },
+  {
+    "path": "assets/css/log-responsive-global.css",
+    "error": null
+  },
+  {
+    "path": "assets/css/nachtlager_pages.css",
+    "error": null
+  },
+  {
+    "path": "assets/css/soeldner.css",
+    "error": null
+  },
+  {
+    "path": "assets/images/bg_lager2.webp",
+    "error": null
+  },
+  {
+    "path": "assets/images/chars/priscus/full.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/chars/priscus/full_nachtlager.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/images/chars/tier/magnustier1.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/chars/tier/priscustier1.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/chars/tier/valeriastier1.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/chars/tier/versustier1.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/icons/shield_ability.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/icons/strength_ability.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/armor/Eisen-Scutum.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/armor/Eisenhelm.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/armor/Lederharnisch.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/armor/eisen-schienen.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/armor/gold_armschutz.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/armor/gold_harnisch.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/armor/gold_helm.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/armor/goldener_wächter.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/armor/platin_armschutz.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/armor/platin_harnisch.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/armor/platin_helm.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/armor/platin_wächter.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/gold.webp",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/jackpot.webp",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/silber.webp",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/weapons/blutkeuleg.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/weapons/blutkeules.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/weapons/cornug.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/weapons/cornus.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/weapons/falcatas.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/weapons/falcatg.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/weapons/gladius.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/weapons/halbmondaxt.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/weapons/halbmonds.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/weapons/kampfbeilg.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/weapons/kampfbeils.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/weapons/knochenbrecherg.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/weapons/knochenbrechers.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/weapons/kriegs-gladius.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/weapons/lanzen.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/weapons/platinhalbmondaxt.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/weapons/speer.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/items/weapons/tonat-speere.png",
+    "error": null
+  },
+  {
+    "path": "assets/images/logo.webp",
+    "error": null
+  },
+  {
+    "path": "assets/img/flags/de.svg",
+    "error": null
+  },
+  {
+    "path": "assets/img/flags/en.svg",
+    "error": null
+  },
+  {
+    "path": "assets/img/flags/es.svg",
+    "error": null
+  },
+  {
+    "path": "assets/img/flags/fr.svg",
+    "error": null
+  },
+  {
+    "path": "assets/img/flags/pl.svg",
+    "error": null
+  },
+  {
+    "path": "assets/img/flags/ru.svg",
+    "error": null
+  },
+  {
+    "path": "assets/img/flags/tr.svg",
+    "error": null
+  },
+  {
+    "path": "assets/img/soeldner/emblem.png",
+    "error": null
+  },
+  {
+    "path": "assets/js/arena_gltf_loader.js",
+    "error": null
+  },
+  {
+    "path": "assets/js/arena_water_overlay.js",
+    "error": null
+  },
+  {
+    "path": "assets/js/arena_xmas_fir.js",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/AlanTree.fbx",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Bandgras A.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Bandgras B.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Bandgras C.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Bandgras D.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Bandgras E.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Bandgras F.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Felsen.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Grass1.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Grass2.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Huegel.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Kreuz.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Mauer.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Meshy_AI_Hadrian_s_Arch_0228225216_texture.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Meshy_AI_Jagged_Stone_0301082508_texture.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Meshy_AI_Purple_Crocuses_in_Sn_0228224805_texture.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Meshy_AI_Stormy_Savannah_Mammo_0228225000_texture.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Meshy_AI__0228230602_texture.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Meshy_AI__Erstelle_ein_realist_0228231208_texture.glb",
+    "error": "size limit"
+  },
+  {
+    "path": "assets/modele/objekte/Meshy_AI_bare_tree_0301081735_texture.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Meshy_AI_fir_tree_0301081633_texture.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Pyramide.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Rock1.fbx",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Salweide A.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Salweide B.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Salweide C.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Salweide D.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Schwarzerle A.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Schwarzerle B.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Schwarzerle C.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Schwarzerle D.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Schädel2.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Schädel3.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Schädel4.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Stein-Groß.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Tor.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Totenkopf.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Untitled.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Wildgras A.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Wildgras B.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Wildgras C.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Wildgras D.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Wildgras E.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Wildgras F.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Wildgras G.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Wildgras H.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/Wooden Rowboat.glb",
+    "error": "size limit"
+  },
+  {
+    "path": "assets/modele/objekte/baum.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/baumgroß.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/brunnen.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/columns.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/hütte.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/krug.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/landscape_living_wall_university_of_greenwich.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/low_poly_forest_tree_pack.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/mossy_stone_wall.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/old_skull.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/plants_ready.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/saeule1.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/stein-klein.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/stein.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/steinwand.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/stone_01.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/stone_wall.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/stone_wall_scan.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/stumpf.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/wald.glb",
+    "error": null
+  },
+  {
+    "path": "assets/modele/objekte/wall_08.glb",
+    "error": null
+  },
+  {
+    "path": "assets/models/kiste.glb",
+    "error": null
+  },
+  {
+    "path": "assets/models/priscus_tier1/priscus_tier1_idle.glb",
+    "error": null
+  },
+  {
+    "path": "assets/models/priscus_tier1/priscus_tier1_walk.glb",
+    "error": null
+  },
+  {
+    "path": "assets/models/wolf/walk.glb",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "path": "assets/png/Unbenannt.png",
+    "error": null
+  },
+  {
+    "path": "assets/png/animated-fire-image-0009.gif",
+    "error": null
+  },
+  {
+    "path": "assets/png/animated-fire-image-0019.gif",
+    "error": null
+  },
+  {
+    "path": "assets/png/animated-fire-image-0107.gif",
+    "error": null
+  },
+  {
+    "path": "assets/png/animated-fire-image-0294.gif",
+    "error": null
+  },
+  {
+    "path": "assets/png/animated-fire-image-0377.gif",
+    "error": null
+  },
+  {
+    "path": "assets/png/baum.png",
+    "error": null
+  },
+  {
+    "path": "assets/png/blitz.gif",
+    "error": null
+  },
+  {
+    "path": "assets/png/bodenloch.png",
+    "error": null
+  },
+  {
+    "path": "assets/png/mauer.png",
+    "error": null
+  },
+  {
+    "path": "assets/png/pyramide.png",
+    "error": null
+  },
+  {
+    "path": "assets/png/riss.png",
+    "error": null
+  },
+  {
+    "path": "assets/png/stein.png",
+    "error": null
+  },
+  {
+    "path": "assets/png/stein2.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/png/tor_gitterfenster.svg",
+    "error": null
+  },
+  {
+    "path": "assets/png/vogel_flug.png",
+    "error": null
+  },
+  {
+    "path": "assets/png/vogel_flug.svg",
+    "error": null
+  },
+  {
+    "path": "assets/png/vogel_sitzen.png",
+    "error": null
+  },
+  {
+    "path": "assets/png/vogel_sitzen.svg",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/Sand.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/Sand2.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/Steinweg.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/Stone.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/arena_floor_event_draco_realistic.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/cobblestone.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/dirt.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/glatteis.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/grass.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/grass_brown.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/grass_herbst.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/grass_realistic.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/grass_soft_realistic.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/grass_turf_soft.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/grass_turf_spring.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/large_stone_tiles_realistic.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/large_tiles.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/lavagestein.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/sand_fine.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/sand_fine_dark.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/schnee.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/schneehaufen.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/schneematsch.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/snow.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/snow_flat.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/snow_realistic.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/stone_bricks.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/tiles.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/wood_angled.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/wood_herringbone_realistic.png",
+    "error": null
+  },
+  {
+    "path": "assets/texture-pack-2-ground/textures/wood_planks.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_Sand.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_Sand2.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_Steinweg.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_Stone.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_arena_floor_event_draco_realistic.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_cobblestone.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_dirt.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_glatteis.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_grass.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_grass_brown.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_grass_herbst.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_grass_realistic.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_grass_soft_realistic.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_grass_turf_soft.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_grass_turf_spring.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_large_stone_tiles_realistic.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_large_tiles.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_lavagestein.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_sand_fine.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_sand_fine_dark.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_schnee.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_schneehaufen.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_schneematsch.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_snow.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_snow_flat.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_snow_realistic.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_stone_bricks.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_tiles.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_wood_angled.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_wood_herringbone_realistic.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/texture-pack-2-ground_textures_wood_planks.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/textures_arena_floor.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/textures_arena_floor01.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/textures_arena_floor2.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/textures_arena_floor21.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/textures_arena_floor22.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/textures_arena_floor23.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/textures_arena_floor3.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/textures_arena_floor3212.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/textures_arena_floor3432.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/textures_arena_floor4.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/textures_arena_floor41.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/textures_arena_floor5.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/textures_arena_floor6.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/textures_arena_floor8.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/textures_arena_floor9.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/textures_arena_floor_event_draco.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/textures_arena_floor_event_draco_realistic.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/textures_arena_sand.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/textures_arena_sand2.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/textures_arena_sand3.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/textures_arena_sand4.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/textures_gras-sand.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/textures_grass_realistic.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/textures_lavagestein.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/_thumbs/textures_mauer-sand.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_floor.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_floor01.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_floor2.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_floor21.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_floor22.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_floor23.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_floor3212.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_floor3432.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_floor4.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_floor41.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_floor5.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_floor6.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_floor7.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_floor8.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_floor9.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_floor_event_draco.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_floor_event_draco_realistic.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_sand.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_sand2.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_sand3.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_sand4.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_tileset/prop_bush_1.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_tileset/prop_bush_2.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_tileset/prop_grass_clump.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_tileset/prop_rock_1.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_tileset/prop_rock_2.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_tileset/tile_dirt.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_tileset/tile_grass.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_tileset/tile_grass_sand_corner_ne.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_tileset/tile_grass_sand_corner_nw.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_tileset/tile_grass_sand_corner_se.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_tileset/tile_grass_sand_corner_sw.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_tileset/tile_grass_sand_e.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_tileset/tile_grass_sand_n.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_tileset/tile_grass_sand_ne.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_tileset/tile_grass_sand_nw.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_tileset/tile_grass_sand_s.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_tileset/tile_grass_sand_se.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_tileset/tile_grass_sand_sw.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_tileset/tile_grass_sand_w.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_tileset/tile_sand.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/arena_tileset/tile_stone.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/gras-sand.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/grass_realistic.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/lavagestein.png",
+    "error": null
+  },
+  {
+    "path": "assets/textures/lochzu.svg",
+    "error": null
+  },
+  {
+    "path": "assets/textures/mauer-sand.jpg",
+    "error": null
+  },
+  {
+    "path": "assets/ui/icon_baum.png",
+    "error": null
+  },
+  {
+    "path": "assets/ui/icon_brunnen.png",
+    "error": null
+  },
+  {
+    "path": "assets/ui/icon_krug.png",
+    "error": null
+  },
+  {
+    "path": "assets/ui/icon_pillar.png",
+    "error": null
+  },
+  {
+    "path": "assets/ui/icon_stumpf.png",
+    "error": null
+  },
+  {
+    "path": "assets/vendor/three/build/three.module.js",
+    "error": null
+  },
+  {
+    "path": "assets/vendor/three/examples/jsm/controls/OrbitControls.js",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/bank_classic.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/glory_skin.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/glory_skin_dark.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/katakomben_classic.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/lager_classic_inventory.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/lager_classic_stage.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/lager_live_frame.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/lager_preview_match.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/liga_classic.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/markt_classic.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/preview_child_chrome.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/preview_embed.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/rangliste_classic.css",
+    "error": null
+  },
+  {
+    "path": "lager_redesign/soeldner_classic.css",
+    "error": null
+  },
+  {
+    "path": "assets/vendor/three/examples/jsm/loaders/DRACOLoader.js",
+    "error": null
+  }
+]

@@ -1,0 +1,251 @@
+/**
+ * Nachtlager — globales Main-Frame-Chrome
+ * Scope: body.nachtlager-site (Spieler-Seiten inkl. Admin/Chatmod; Editor ausgenommen)
+ */
+body.nachtlager-site {
+    --nl-bg: #070c12;
+    --nl-panel: #0a1018;
+    --nl-moon: #c5d4e8;
+    --nl-moon-bright: #e8f0fa;
+    --nl-cyan: #7eb8c9;
+    --nl-torch: #d4a574;
+    --nl-torch-bright: #e8c9a0;
+    --nl-text: #d8e2ee;
+    --nl-muted: #8a9aab;
+    --nl-border: rgba(197, 212, 232, 0.18);
+    --nl-border-strong: rgba(197, 212, 232, 0.32);
+    color: var(--nl-text);
+    background-color: var(--nl-bg) !important;
+    background-image:
+        linear-gradient(180deg, rgba(7, 12, 18, 0.72), rgba(7, 12, 18, 0.88)),
+        url("../img/lager/nachtlager/hero-atmosphere.png") !important;
+    background-size: cover !important;
+    background-position: center top !important;
+    background-attachment: fixed !important;
+    background-repeat: no-repeat !important;
+}
+
+body.nachtlager-site::before {
+    background:
+        radial-gradient(ellipse 90% 55% at 50% 0%, rgba(126, 184, 201, 0.1), transparent 55%),
+        radial-gradient(ellipse 120% 80% at 50% 40%, rgba(6, 12, 18, 0.55) 0%, rgba(6, 12, 18, 0.92) 100%) !important;
+}
+
+body.nachtlager-site .main-container {
+    background: linear-gradient(165deg, rgba(22, 32, 46, 0.97) 0%, rgba(10, 16, 24, 0.99) 100%) !important;
+    border: 1px solid rgba(197, 212, 232, 0.26) !important;
+    border-radius: 18px !important;
+    box-shadow:
+        0 0 0 1px rgba(126, 184, 201, 0.28),
+        0 0 0 5px rgba(6, 12, 18, 0.98),
+        0 28px 72px rgba(0, 0, 0, 0.65),
+        inset 0 1px 0 rgba(197, 212, 232, 0.1) !important;
+}
+
+body.nachtlager-site .status-bar,
+body.nachtlager-site .top-bar {
+    background: rgba(6, 12, 18, 0.72) !important;
+    border-bottom: 1px solid rgba(197, 212, 232, 0.16) !important;
+    color: var(--nl-muted) !important;
+}
+
+body.nachtlager-site .res {
+    color: var(--nl-text) !important;
+}
+body.nachtlager-site .res.gold {
+    color: var(--nl-torch-bright) !important;
+    text-shadow: 0 0 12px rgba(212, 165, 116, 0.3) !important;
+}
+
+body.nachtlager-site .header-link {
+    color: var(--nl-muted) !important;
+}
+body.nachtlager-site .header-link:hover {
+    color: var(--nl-moon) !important;
+}
+
+body.nachtlager-site .logo-area {
+    border-bottom: 1px solid rgba(197, 212, 232, 0.14) !important;
+    background:
+        radial-gradient(ellipse 70% 80% at 50% 0%, rgba(126, 184, 201, 0.12), transparent 60%),
+        linear-gradient(180deg, rgba(6, 12, 18, 0.55) 0%, rgba(6, 12, 18, 0.2) 100%) !important;
+}
+
+body.nachtlager-site .quest-reward-hint-btn {
+    background: linear-gradient(135deg, rgba(126, 184, 201, 0.28), rgba(22, 40, 56, 0.55)) !important;
+    color: var(--nl-moon-bright) !important;
+    border: 1px solid rgba(197, 212, 232, 0.35) !important;
+}
+body.nachtlager-site .quest-reward-hint-btn:hover {
+    box-shadow: 0 0 16px rgba(126, 184, 201, 0.25) !important;
+}
+
+body.nachtlager-site .nav-bar {
+    background: rgba(6, 12, 18, 0.55) !important;
+    border-bottom: 1px solid rgba(197, 212, 232, 0.14) !important;
+}
+body.nachtlager-site .nav-btn {
+    color: #9aabbc !important;
+}
+body.nachtlager-site .nav-btn:hover {
+    background: rgba(126, 184, 201, 0.1) !important;
+    color: var(--nl-moon-bright) !important;
+    border-color: rgba(197, 212, 232, 0.22) !important;
+}
+body.nachtlager-site .nav-btn.nav-btn--current {
+    background: rgba(126, 184, 201, 0.14) !important;
+    color: var(--nl-torch-bright) !important;
+    border-color: rgba(212, 165, 116, 0.45) !important;
+    box-shadow: 0 0 14px rgba(126, 184, 201, 0.18) !important;
+}
+
+body.nachtlager-site .content-area,
+body.nachtlager-site .content-area.content-area-lager {
+    background: transparent !important;
+}
+
+body.nachtlager-site .footer {
+    color: var(--nl-muted) !important;
+    border-top: 1px solid rgba(197, 212, 232, 0.16) !important;
+    background:
+        linear-gradient(180deg, rgba(8, 14, 22, 0.35), rgba(6, 12, 18, 0.75)),
+        rgba(4, 10, 16, 0.55) !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    text-align: center !important;
+}
+body.nachtlager-site .footer-inner {
+    display: inline-flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    align-items: center !important;
+    margin: 0 auto !important;
+    width: fit-content !important;
+    max-width: 100% !important;
+}
+body.nachtlager-site .footer a,
+body.nachtlager-site .footer-banned-link {
+    color: #9aabbc !important;
+}
+body.nachtlager-site .footer a:hover,
+body.nachtlager-site .footer-banned-link:hover {
+    color: var(--nl-torch-bright) !important;
+}
+body.nachtlager-site .footer-lang-btn {
+    background: rgba(12, 20, 30, 0.85) !important;
+    border: 1px solid rgba(197, 212, 232, 0.25) !important;
+    color: var(--nl-moon) !important;
+}
+body.nachtlager-site .footer-lang-btn:hover,
+body.nachtlager-site .footer-lang.is-open .footer-lang-btn {
+    border-color: rgba(212, 165, 116, 0.45) !important;
+    color: var(--nl-moon-bright) !important;
+}
+body.nachtlager-site .footer-theme-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-left: 8px;
+    padding: 5px 10px;
+    font: inherit;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+    cursor: pointer;
+    border-radius: 4px;
+    background: rgba(12, 20, 30, 0.85);
+    border: 1px solid rgba(197, 212, 232, 0.25);
+    color: var(--nl-moon);
+}
+body.nachtlager-site .footer-theme-btn:hover {
+    border-color: rgba(212, 165, 116, 0.45);
+    color: var(--nl-moon-bright);
+}
+body.nachtlager-site .header-theme-toggle {
+    color: var(--nl-torch-bright) !important;
+    font-weight: 600;
+}
+body.sonnenuntergang-site .footer-theme-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-left: 8px;
+    padding: 5px 10px;
+    font: inherit;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+body.nachtlager-site .footer-lang-menu {
+    background: rgba(10, 16, 24, 0.96) !important;
+    border: 1px solid rgba(197, 212, 232, 0.25) !important;
+}
+body.nachtlager-site .footer-lang-menu a {
+    color: var(--nl-moon) !important;
+}
+body.nachtlager-site .footer-lang-menu a:hover,
+body.nachtlager-site .footer-lang-menu a.is-active {
+    background: rgba(126, 184, 201, 0.12) !important;
+    color: var(--nl-torch-bright) !important;
+}
+body.nachtlager-site .footer-ban-modal-box {
+    background: linear-gradient(165deg, rgba(22, 34, 50, 0.98), rgba(8, 14, 22, 0.99)) !important;
+    border: 1px solid rgba(197, 212, 232, 0.28) !important;
+    color: var(--nl-text) !important;
+}
+
+/* Arena-Popup-Fenster (optionaler Pfad) */
+body.nachtlager-site #arena-window {
+    border: 2px solid rgba(126, 184, 201, 0.45) !important;
+    box-shadow: 0 0 80px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(197, 212, 232, 0.15) !important;
+}
+body.nachtlager-site .aw-header {
+    background: linear-gradient(to bottom, #1a2838, #0a1018) !important;
+    border-bottom: 1px solid rgba(197, 212, 232, 0.28) !important;
+}
+body.nachtlager-site .aw-title {
+    color: var(--nl-moon-bright) !important;
+}
+body.nachtlager-site .aw-btn {
+    background: #0e1824 !important;
+    border: 1px solid rgba(197, 212, 232, 0.25) !important;
+    color: var(--nl-moon) !important;
+}
+body.nachtlager-site .aw-btn:hover {
+    background: #1a3044 !important;
+    color: #fff !important;
+}
+
+/* Spezielle Nav-Links (inline Styles übersteuern) */
+body.nachtlager-site .nav-btn[href*="heiliger_drache"] {
+    border-color: rgba(126, 184, 201, 0.45) !important;
+    color: #e8c9a0 !important;
+}
+body.nachtlager-site .nav-btn[href*="page=admin"] {
+    border-color: rgba(126, 184, 201, 0.4) !important;
+    color: #e8f0fa !important;
+}
+body.nachtlager-site .nav-btn[href*="support_staff"] {
+    border-color: rgba(126, 184, 201, 0.4) !important;
+    color: #c5d4e8 !important;
+}
+body.nachtlager-site .nav-btn[href*="page=chatmod"] {
+    border-color: rgba(126, 184, 201, 0.4) !important;
+    color: #a8d4ff !important;
+}
+body.nachtlager-site .nav-btn[href*="page=logout"] {
+    border-color: rgba(200, 80, 80, 0.4) !important;
+    color: #ffb8b8 !important;
+}
+
+/* Seitenwechsel-Motion: kühle Akzente */
+body.nachtlager-site .mf-page-motion {
+    --mg-gold: #e8c9a0;
+    --mg-gold-dim: #d4a574;
+    background:
+        radial-gradient(ellipse 75% 55% at 50% 42%, rgba(22, 40, 56, 0.5), transparent 68%),
+        rgba(6, 12, 18, 0.92) !important;
+}

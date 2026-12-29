@@ -1,0 +1,184 @@
+{
+  "pages": {
+    "auktionshaus": {
+      "file": "auktionshaus.html",
+      "bytes": 60954,
+      "resources": 18
+    },
+    "bank": {
+      "file": "bank.html",
+      "bytes": 154986,
+      "resources": 39
+    },
+    "editor": {
+      "file": "editor.html",
+      "bytes": 408622,
+      "resources": 30
+    },
+    "hilfe": {
+      "file": "hilfe.html",
+      "bytes": 13904,
+      "resources": 5
+    },
+    "katakomben": {
+      "file": "katakomben.html",
+      "bytes": 147265,
+      "resources": 22
+    },
+    "katakomben_avatar": {
+      "file": "katakomben_avatar.html",
+      "bytes": 147451,
+      "resources": 22
+    },
+    "katakomben_battles": {
+      "file": "katakomben_battles.html",
+      "bytes": 167137,
+      "resources": 22
+    },
+    "katakomben_settings": {
+      "file": "katakomben_settings.html",
+      "bytes": 153000,
+      "resources": 22
+    },
+    "lager": {
+      "file": "lager.html",
+      "bytes": 368997,
+      "resources": 52
+    },
+    "liga": {
+      "file": "liga.html",
+      "bytes": 110457,
+      "resources": 37
+    },
+    "liga_clan": {
+      "file": "liga_clan.html",
+      "bytes": 107519,
+      "resources": 29
+    },
+    "liga_missions": {
+      "file": "liga_missions.html",
+      "bytes": 109167,
+      "resources": 29
+    },
+    "liga_turnier": {
+      "file": "liga_turnier.html",
+      "bytes": 106852,
+      "resources": 29
+    },
+    "markt_gladiatoren": {
+      "file": "markt_gladiatoren.html",
+      "bytes": 91417,
+      "resources": 37
+    },
+    "markt_gold_ruestung": {
+      "file": "markt_gold_ruestung.html",
+      "bytes": 97983,
+      "resources": 37
+    },
+    "markt_gold_waffen": {
+      "file": "markt_gold_waffen.html",
+      "bytes": 108377,
+      "resources": 42
+    },
+    "markt_items": {
+      "file": "markt_items.html",
+      "bytes": 132406,
+      "resources": 53
+    },
+    "markt_platin_ruestung": {
+      "file": "markt_platin_ruestung.html",
+      "bytes": 98454,
+      "resources": 37
+    },
+    "markt_platin_waffen": {
+      "file": "markt_platin_waffen.html",
+      "bytes": 91039,
+      "resources": 34
+    },
+    "markt_silber_ruestung": {
+      "file": "markt_silber_ruestung.html",
+      "bytes": 97067,
+      "resources": 37
+    },
+    "markt_silber_waffen": {
+      "file": "markt_silber_waffen.html",
+      "bytes": 105367,
+      "resources": 41
+    },
+    "nachrichten": {
+      "file": "nachrichten.html",
+      "bytes": 14072,
+      "resources": 5
+    },
+    "rank": {
+      "file": "rank.html",
+      "bytes": 86485,
+      "resources": 32
+    },
+    "soeldner": {
+      "file": "soeldner.html",
+      "bytes": 146762,
+      "resources": 0
+    }
+  },
+  "maps": [
+    {
+      "id": 106,
+      "name": "Arena Mortiferum",
+      "enemies": 10,
+      "crates": 12,
+      "objects": 40,
+      "sha256": "e78d04521ba5b6b0682af682cb3d329f04e9e4b81c872d41d05766720f8a5e50"
+    },
+    {
+      "id": 143,
+      "name": "Scylla’s Schlund",
+      "enemies": 10,
+      "crates": 12,
+      "objects": 39,
+      "sha256": "69c74e2da828e838e8db1befb273c4c6b3027518a6c34e8999e89096d6972b90"
+    },
+    {
+      "id": 144,
+      "name": "Arena Solis Invicti",
+      "enemies": 10,
+      "crates": 12,
+      "objects": 44,
+      "sha256": "6bc7b1dc3f951c7ed3a92c69061f29f9990e4ff40ad3bc3a96e2ef73c22c458e"
+    },
+    {
+      "id": 145,
+      "name": "Pulvis et Umbra",
+      "enemies": 10,
+      "crates": 12,
+      "objects": 42,
+      "sha256": "c744f2ec290e7bc57dde136a68f2345805a3c9166fd6c5e6c6201e91482f3fcd"
+    },
+    {
+      "id": 156,
+      "name": "Locus Damnatorum",
+      "enemies": 10,
+      "crates": 12,
+      "objects": 40,
+      "sha256": "6e467b67accfb995f3b908db5aa88e2c376a36c05725ef0be7c649c86d683257"
+    },
+    {
+      "id": 157,
+      "name": "Pit of Orcus",
+      "enemies": 10,
+      "crates": 12,
+      "objects": 39,
+      "sha256": "a90f97600812c5cd8200d0abb7a3ea89fb7a6f032f18bb728ac5fd17a04e3679"
+    },
+    {
+      "id": 159,
+      "name": "Porta Libitinae",
+      "enemies": 10,
+      "crates": 12,
+      "objects": 46,
+      "sha256": "b9d421bc7e2e38779800b84a1c62fee50af9e84be3ddd85b9e92a093a18ca34f"
+    }
+  ],
+  "catalog_items": 56,
+  "overlay_resources": 375
+}

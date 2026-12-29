@@ -1,0 +1,103 @@
+/* Preview-Child-Seiten: kompaktes Flow-Layout + Markt-Box/Footer unten */
+
+body.page-lager.admin-preview-page #nav-bar {
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  width: 100% !important;
+  max-width: 1022px !important;
+  margin: 4px auto 0 !important;
+}
+
+body.page-lager.admin-preview-page #prepare-banner {
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  width: 100% !important;
+  max-width: 1020px !important;
+  margin: 4px auto 0 !important;
+}
+
+body.page-lager.admin-preview-page #main-frame.admin-main-frame {
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  margin: 4px auto 0 !important;
+  width: 1020px !important;
+  max-width: 100% !important;
+}
+
+body.page-lager.admin-preview-page #game-wrapper {
+  min-height: auto !important;
+  padding-bottom: 28px !important;
+}
+
+body.page-lager.admin-preview-page #header-logo-img {
+  top: 0 !important;
+  margin-top: 4px !important;
+}
+
+body.page-lager.markt-preview-page #lager-chrome-below,
+body.page-lager.bank-preview-page #lager-chrome-below,
+body.page-lager.liga-preview-page #lager-chrome-below,
+body.page-lager.soeldner-preview-page #lager-chrome-below,
+body.page-lager.katakomben-preview-page #lager-chrome-below,
+body.page-lager.rangliste-preview-page #lager-chrome-below,
+body.page-lager.admin-preview-page #lager-chrome-below {
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  width: 1020px !important;
+  max-width: 100% !important;
+  margin: 12px auto 0 !important;
+  clear: both;
+  box-sizing: border-box;
+  z-index: 3;
+}
+
+body.page-lager.markt-preview-page #lager-chrome-below #market-box,
+body.page-lager.bank-preview-page #lager-chrome-below #market-box,
+body.page-lager.liga-preview-page #lager-chrome-below #market-box,
+body.page-lager.soeldner-preview-page #lager-chrome-below #market-box,
+body.page-lager.katakomben-preview-page #lager-chrome-below #market-box,
+body.page-lager.rangliste-preview-page #lager-chrome-below #market-box,
+body.page-lager.admin-preview-page #lager-chrome-below #market-box {
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  width: 100% !important;
+  margin: 0 0 8px 0 !important;
+  display: flex !important;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+body.page-lager.markt-preview-page #lager-chrome-below #game-footer,
+body.page-lager.bank-preview-page #lager-chrome-below #game-footer,
+body.page-lager.liga-preview-page #lager-chrome-below #game-footer,
+body.page-lager.soeldner-preview-page #lager-chrome-below #game-footer,
+body.page-lager.katakomben-preview-page #lager-chrome-below #game-footer,
+body.page-lager.rangliste-preview-page #lager-chrome-below #game-footer,
+body.page-lager.admin-preview-page #lager-chrome-below #game-footer {
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  width: 100% !important;
+  margin: 0 !important;
+  box-sizing: border-box;
+}
+
+@media (max-width: 900px) {
+  body.page-lager.admin-preview-page #main-frame.admin-main-frame,
+  body.page-lager.markt-preview-page #lager-chrome-below,
+  body.page-lager.bank-preview-page #lager-chrome-below,
+  body.page-lager.liga-preview-page #lager-chrome-below,
+  body.page-lager.soeldner-preview-page #lager-chrome-below,
+  body.page-lager.katakomben-preview-page #lager-chrome-below,
+  body.page-lager.rangliste-preview-page #lager-chrome-below,
+  body.page-lager.admin-preview-page #lager-chrome-below {
+    width: 100% !important;
+  }
+}

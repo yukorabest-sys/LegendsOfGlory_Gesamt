@@ -1,0 +1,1322 @@
+/* Lagerstätte reconstructed from Screenshot 1 (native 602x455 → viewport 1332x976).
+   Compact centered game island. Warm beige/brown. No dark-fantasy chrome.
+   Arena files are never targeted. */
+
+:root {
+  --aog-page: #000000;
+  --aog-stage-w: 1135px;
+  --aog-curtain-w: 42px;
+  --aog-header-h: 70px;
+  --aog-nav-h: 34px;
+  --aog-banner-h: 28px;
+  --aog-beige: #c4a078;
+  --aog-beige-dark: #9a7348;
+  --aog-stone: #b08958;
+  --aog-ink: #1a1208;
+  --aog-wood: #3a2418;
+  --aog-wood-deep: #24150e;
+  --aog-rust: #6a2e18;
+  --aog-text: #e8dcc4;
+  --aog-text-dim: #cbb894;
+  --aog-line: #4a3020;
+}
+
+body.page-lager.lager-has-layout {
+  position: relative !important;
+  background-color: var(--aog-page) !important;
+  background-image: none !important;
+  overflow-x: hidden;
+  color: var(--aog-text);
+}
+
+body.page-lager.lager-has-layout .lager-bg-lager-image,
+body.page-lager.lager-has-layout #ember-canvas {
+  display: none !important;
+}
+
+body.page-lager.lager-has-layout .lager-content-stage {
+  padding: 0 !important;
+  min-height: 100vh !important;
+  position: relative !important;
+  z-index: 2 !important;
+  width: var(--aog-stage-w) !important;
+  max-width: var(--aog-stage-w) !important;
+  margin: 0 auto !important;
+}
+
+/* Repair/success text belongs in #lager-gladiator-toast, not as a stage sibling (viewport top-left). */
+body.page-lager.lager-has-layout .lager-content-stage > .msg {
+  display: none !important;
+}
+
+body.page-lager.lager-has-layout .lager-content-stage > #game-wrapper.lager-redesign-root,
+body.page-lager.lager-has-layout #game-wrapper.lager-classic-screen {
+  transform: none !important;
+  width: var(--aog-stage-w) !important;
+  max-width: var(--aog-stage-w) !important;
+  margin: 0 auto !important;
+  padding: 0 var(--aog-curtain-w) 8px var(--aog-curtain-w) !important;
+  min-height: 0 !important;
+  height: auto !important;
+  position: relative !important;
+  z-index: 4 !important;
+  box-sizing: border-box !important;
+  background-color: #260704 !important;
+}
+
+/* Outer sides: same red as the curtain fabric so the join is seamless.
+   Slim cut-out drapes sit on the game frame; tassel hangs over the beige. */
+body.page-lager.lager-has-layout::before,
+body.page-lager.lager-has-layout::after {
+  content: "" !important;
+  display: block !important;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  min-height: 100%;
+  height: 100% !important;
+  width: calc((100% - var(--aog-stage-w)) / 2);
+  pointer-events: none;
+  z-index: 1;
+  background-image: none !important;
+}
+
+body.page-lager.lager-has-layout::before {
+  left: 0;
+  background: linear-gradient(90deg, #140306 0%, #1c0506 55%, #260704 100%) !important;
+}
+
+body.page-lager.lager-has-layout::after {
+  right: 0;
+  background: linear-gradient(270deg, #140306 0%, #1c0506 55%, #260704 100%) !important;
+}
+
+body.page-lager.lager-has-layout #game-wrapper.lager-classic-screen::before,
+body.page-lager.lager-has-layout #game-wrapper.lager-classic-screen::after {
+  content: "" !important;
+  display: block !important;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 78px;
+  pointer-events: none;
+  z-index: 8;
+  background-repeat: no-repeat;
+  background-size: 78px 100%;
+  background-color: transparent !important;
+}
+
+body.page-lager.lager-has-layout #game-wrapper.lager-classic-screen::before {
+  left: 0;
+  background-image: url("/assets/classic-reference/curtain-left.webp?v=80");
+  background-position: left top;
+}
+
+body.page-lager.lager-has-layout #game-wrapper.lager-classic-screen::after {
+  right: 0;
+  background-image: url("/assets/classic-reference/curtain-right.webp?v=80");
+  background-position: right top;
+}
+
+body.page-lager.lager-has-layout #lager-top-header-front::before,
+body.page-lager.lager-has-layout #lager-top-header-front::after {
+  content: none;
+  display: none;
+}
+
+body.page-lager.lager-has-layout #game-wrapper.lager-classic-screen {
+  background-image: url("/assets/classic-reference/curtain-top.webp");
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: 100% 48px;
+}
+
+body.page-lager.lager-has-layout #lager-top-header-front,
+body.page-lager.lager-has-layout #lager-right-col-front {
+  display: none !important;
+}
+
+body.page-lager.lager-has-layout #game-wrapper.lager-classic-screen {
+  overflow-x: hidden !important;
+  overflow-y: visible !important;
+}
+
+body.page-lager.lager-has-layout #lager-top-header-spacer {
+  display: none !important;
+}
+
+body.page-lager.lager-has-layout #lager-top-header-front #top-header,
+body.page-lager.lager-has-layout #top-header {
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  width: 100% !important;
+  height: var(--aog-header-h) !important;
+  min-height: var(--aog-header-h) !important;
+  transform: none !important;
+  overflow: visible !important;
+  z-index: 11;
+  background: url("/assets/classic-reference/header-bg.webp") center / cover no-repeat,
+    linear-gradient(180deg, #d0b080 0%, #a07848 55%, #8a6038 100%) !important;
+  border: 1px solid #3a2818 !important;
+  box-shadow: inset 0 1px 0 rgba(255, 230, 180, 0.35), 0 1px 0 #1a1008;
+  display: flex !important;
+  align-items: stretch !important;
+}
+
+body.page-lager.lager-has-layout .header-left-side,
+body.page-lager.lager-has-layout .header-links-box {
+  z-index: 11;
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0;
+  color: #d8c8a4 !important;
+  font-size: 11px;
+  text-shadow: none;
+}
+
+body.page-lager.lager-has-layout .header-left-side {
+  width: auto !important;
+  max-width: 42%;
+  align-items: stretch !important;
+}
+
+body.page-lager.lager-has-layout .header-links-box {
+  width: 30%;
+}
+
+body.page-lager.lager-has-layout .header-left-side .user-info-box,
+body.page-lager.lager-has-layout .header-left-side .currency-bar,
+body.page-lager.lager-has-layout .header-link-row,
+body.page-lager.lager-has-layout .header-link-subrow {
+  min-height: 18px;
+  background: linear-gradient(180deg, #3a2818 0%, #24150e 100%) !important;
+  border: 1px solid #6b4a22 !important;
+  box-shadow: inset 0 1px 0 rgba(180, 140, 80, 0.18);
+  border-radius: 0 !important;
+}
+
+body.page-lager.lager-has-layout .header-left-side .user-info-box,
+body.page-lager.lager-has-layout .header-left-side .currency-bar {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 2px 8px;
+}
+
+body.page-lager.lager-has-layout .header-left-side .currency-bar {
+  border-top: none !important;
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  width: max-content !important;
+  align-items: center;
+  gap: 2px !important;
+}
+
+body.page-lager.lager-has-layout .header-left-side .currency-item {
+  flex: 0 1 auto;
+  min-width: 0;
+  padding: 1px 4px !important;
+  white-space: nowrap;
+}
+
+body.page-lager.lager-has-layout .header-left-side .currency-label,
+body.page-lager.lager-has-layout .header-left-side .currency-val {
+  font-size: 9px !important;
+  white-space: nowrap;
+}
+
+body.page-lager.lager-has-layout .header-left-side .user-info-box,
+body.page-lager.lager-has-layout .header-left-side .currency-label,
+body.page-lager.lager-has-layout .header-left-side .currency-val,
+body.page-lager.lager-has-layout .header-left-side .stat-val,
+body.page-lager.lager-has-layout .header-left-side .user-info-box span {
+  color: #d8c8a4 !important;
+}
+
+body.page-lager.lager-has-layout .header-links-box {
+  overflow: visible !important;
+  height: 100%;
+  width: auto !important;
+  min-width: 220px;
+  max-width: 280px;
+  box-sizing: border-box;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+body.page-lager.lager-has-layout .header-link-row + .header-link-row,
+body.page-lager.lager-has-layout .header-link-row + .header-link-subrow {
+  border-top: none !important;
+}
+
+body.page-lager.lager-has-layout .header-link-row .link-prefix,
+body.page-lager.lager-has-layout .header-link-row .link-text,
+body.page-lager.lager-has-layout .header-link-row a {
+  color: #d8c8a4 !important;
+  font-size: 10px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+}
+
+body.page-lager.lager-has-layout .header-link-row .link-prefix {
+  border-right: 1px solid #6b4a22 !important;
+}
+
+body.page-lager.lager-has-layout .header-link-subrow {
+  display: flex !important;
+  align-items: center !important;
+  flex-wrap: nowrap !important;
+  gap: 8px !important;
+  padding: 2px 6px !important;
+  white-space: nowrap;
+}
+
+body.page-lager.lager-has-layout .header-link-subrow,
+body.page-lager.lager-has-layout .header-link-subrow a,
+body.page-lager.lager-has-layout .header-link-subrow .header-link-btn,
+body.page-lager.lager-has-layout .header-link-subrow .header-forum-text {
+  color: #d8c8a4 !important;
+  font-size: 10px;
+}
+
+body.page-lager.lager-has-layout .header-link-subrow .lager-server-line,
+body.page-lager.lager-has-layout .header-links-box .lager-server-line {
+  display: none !important;
+}
+
+body.page-lager.lager-has-layout .header-logo-container {
+  position: absolute !important;
+  left: 50% !important;
+  top: -18px !important;
+  transform: translateX(-50%) !important;
+  width: 420px !important;
+  height: 118px !important;
+  overflow: visible !important;
+  z-index: 12 !important;
+  pointer-events: none !important;
+}
+
+body.page-lager.lager-has-layout #header-logo-img {
+  position: relative !important;
+  top: 0 !important;
+  left: auto !important;
+  width: 420px !important;
+  height: 118px !important;
+  object-fit: contain !important;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.85));
+}
+
+body.page-lager.lager-has-layout #nav-bar {
+  position: relative !important;
+  z-index: 10;
+  left: auto !important;
+  top: auto !important;
+  width: 100% !important;
+  height: var(--aog-nav-h) !important;
+  min-height: var(--aog-nav-h) !important;
+  margin: 2px 0 0 0 !important;
+  padding: 0 !important;
+  display: flex !important;
+  justify-content: stretch !important;
+  align-items: stretch !important;
+  gap: 0 !important;
+  background: url("/assets/classic-reference/navigation-bg.webp") center / cover no-repeat,
+    linear-gradient(180deg, #d8c09a 0%, #b89468 50%, #9a7348 100%) !important;
+  border: 1px solid #3a2818 !important;
+  border-radius: 0 !important;
+}
+
+body.page-lager.lager-has-layout #nav-bar .nav-tab {
+  flex: 1 1 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 6px !important;
+  margin: 0 !important;
+  height: auto !important;
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.04em;
+  color: var(--aog-ink) !important;
+  background: transparent !important;
+  border: none !important;
+  border-right: 1px solid #4a3020 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+body.page-lager.lager-has-layout #nav-bar .nav-tab:last-child {
+  border-right: none !important;
+}
+
+body.page-lager.lager-has-layout #nav-bar .nav-tab:hover {
+  background: rgba(255, 235, 190, 0.22) !important;
+  color: #000 !important;
+  border-color: #4a3020 !important;
+}
+
+body.page-lager.lager-has-layout #nav-bar .nav-tab.active {
+  background: rgba(70, 40, 18, 0.18) !important;
+  color: #000 !important;
+  border-color: #4a3020 !important;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.15) !important;
+}
+
+body.page-lager.lager-has-layout #prepare-banner {
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  width: 100% !important;
+  height: var(--aog-banner-h) !important;
+  min-height: var(--aog-banner-h) !important;
+  margin: 2px 0 3px 0 !important;
+  padding: 0 8px !important;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: linear-gradient(180deg, #5a2010 0%, #3a1208 100%) !important;
+  border: 1px solid #2a1008 !important;
+  color: #f0d9a0 !important;
+}
+
+body.page-lager .lager-classic-screen #lager-layout-editor-toolbar {
+  display: none !important;
+}
+
+body.page-lager.lager-has-layout #main-frame {
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 500px !important;
+  margin: 0 0 4px 0 !important;
+  overflow: hidden;
+  background-color: var(--aog-wood-deep) !important;
+  background-image:
+    url("/assets/classic-reference/lager.webp"),
+    linear-gradient(180deg, #2a1810 0%, #1a0e08 100%) !important;
+  background-size: 100% 100%, auto !important;
+  background-repeat: no-repeat, no-repeat !important;
+  background-position: center center, 0 0 !important;
+  border: 2px solid #5a3a22 !important;
+  box-shadow: none !important;
+}
+
+body.page-lager.lager-has-layout #main-frame::before {
+  display: none !important;
+}
+
+body.page-lager .lager-classic-screen #slots-row-container.lager-stage,
+body.page-lager .lager-classic-screen #slots-row-container {
+  position: relative !important;
+  display: grid !important;
+  grid-template-columns: 27% 46% 27% !important;
+  grid-template-rows: minmax(240px, auto) auto auto auto auto !important;
+  grid-template-areas:
+    "char center weapons"
+    "armor hideinfo weapons"
+    "armor arena weapons"
+    "armor alloys weapons"
+    "armor spec weapons" !important;
+  gap: 4px 6px !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 500px !important;
+  padding: 6px 8px 8px 8px !important;
+  box-sizing: border-box !important;
+}
+
+body.page-lager .lager-classic-screen .center-col,
+body.page-lager .lager-classic-screen #lager-switchable-center-col {
+  display: contents !important;
+}
+
+body.page-lager .lager-classic-screen .lager-character {
+  grid-area: 1 / 1 / 6 / 2;
+  position: relative;
+  top: 110px;
+  z-index: 2;
+  min-height: 0;
+  pointer-events: none;
+  background: transparent !important;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+body.page-lager .lager-kleinerschrank-btn,
+body.page-lager .lager-kleinerschrank,
+body.page-lager .lager-kleinerschrank button {
+  pointer-events: auto;
+}
+body.page-lager .lager-kleinerschrank-wrap {
+  position: relative;
+  z-index: 8;
+  margin: 4px 6px 2px;
+  text-align: center;
+}
+body.page-lager .lager-kleinerschrank[hidden] {
+  display: none !important;
+}
+body.page-lager .lager-kleinerschrank-btn {
+  display: inline-block;
+  width: auto;
+  margin: 0;
+  padding: 4px 10px;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #f0e0c0;
+  cursor: pointer;
+  background: linear-gradient(180deg, #6a3a18 0%, #3a1c0c 100%);
+  border: 1px solid #c9a962;
+}
+body.page-lager .lager-kleinerschrank {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: calc(100% + 4px);
+  width: 280px;
+  max-width: 100%;
+  margin: 0;
+  padding: 8px;
+  z-index: 30;
+  color: #f0e0c0;
+  background: rgba(28, 16, 8, 0.96);
+  border: 1px solid #c9a962;
+}
+body.page-lager .lager-kleinerschrank-title,
+body.page-lager .lager-kleinerschrank-name {
+  font-size: 12px;
+  color: #dcc89b;
+  margin-bottom: 6px;
+}
+body.page-lager .lager-kleinerschrank-item {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+body.page-lager .lager-kleinerschrank-item form {
+  margin-left: auto;
+}
+body.page-lager .lager-kleinerschrank-item button {
+  padding: 5px 8px;
+  font-size: 11px;
+  color: #f0e0c0;
+  cursor: pointer;
+  background: #3a1c0c;
+  border: 1px solid #c9a962;
+}
+body.page-lager .lager-kleinerschrank-item img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
+body.page-lager .lager-kleinerschrank-state {
+  font-size: 11px;
+  color: #c8b090;
+}
+body.page-lager .lager-kleinerschrank-actions {
+  display: flex;
+  gap: 6px;
+}
+body.page-lager .lager-kleinerschrank-actions button {
+  flex: 1;
+  padding: 5px 4px;
+  font-size: 11px;
+  color: #f0e0c0;
+  cursor: pointer;
+  background: #3a1c0c;
+  border: 1px solid #8a6840;
+}
+body.page-lager .lager-kleinerschrank-actions button.is-on {
+  border-color: #c9a962;
+  color: #ffd700;
+}
+body.page-lager .lager-kleinerschrank-actions button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+body.page-lager .lager-classic-screen .lager-stage-hero {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  height: 360px;
+  margin: 0;
+  object-fit: contain;
+  object-position: center bottom;
+  pointer-events: none;
+  filter: brightness(1.12) contrast(1.06);
+  mix-blend-mode: multiply;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 62%, rgba(0, 0, 0, 0.78) 80%, rgba(0, 0, 0, 0.35) 92%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 62%, rgba(0, 0, 0, 0.78) 80%, rgba(0, 0, 0, 0.35) 92%, transparent 100%);
+}
+
+body.page-lager .lager-classic-screen #gladiator-col {
+  grid-area: center;
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 !important;
+  z-index: 4;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 3px !important;
+  background: linear-gradient(180deg, rgba(128, 22, 16, 0.58) 0%, rgba(72, 8, 6, 0.76) 100%) !important;
+  border: 1px solid rgba(72, 8, 6, 0.9) !important;
+  padding: 2px;
+}
+
+body.page-lager .lager-classic-screen #gladiator-col .wood-header {
+  background: url("/assets/classic-reference/panel-header.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #7a3a20 0%, #4a2010 100%);
+  border: 1px solid #8a5030;
+  color: #f0e0c0;
+  font-size: 10px;
+  letter-spacing: 0.05em;
+  padding: 3px 6px;
+  margin-bottom: 2px;
+  text-transform: uppercase;
+}
+
+body.page-lager .lager-classic-screen .gladiator-profile-container {
+  display: flex !important;
+  gap: 6px !important;
+  margin-bottom: 2px !important;
+}
+
+body.page-lager .lager-classic-screen .stat-item {
+  font-size: 10px !important;
+  line-height: 1.22;
+  color: #e6cc93;
+}
+
+body.page-lager .lager-classic-screen .gladiator-portrait {
+  width: 64px !important;
+  height: 92px !important;
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+  order: 2;
+}
+
+body.page-lager .lager-classic-screen .gladiator-portrait .char-3d-viewport {
+  transform: translateY(14px);
+}
+
+body.page-lager .lager-classic-screen .gladiator-hp-bar {
+  position: absolute;
+  z-index: 6;
+  top: 0;
+  left: 50%;
+  width: 36px;
+  height: 4px;
+  margin-left: -18px;
+  background: rgba(40, 0, 0, 0.85);
+  pointer-events: none;
+}
+
+body.page-lager .lager-classic-screen .gladiator-hp-bar > span {
+  display: block;
+  height: 100%;
+  background: #e10600;
+}
+
+body.page-lager .lager-classic-screen .gladiator-stats-table > .stat-item:nth-of-type(odd) {
+  background: rgba(128, 22, 16, 0.55) !important;
+  border-bottom: none !important;
+}
+
+body.page-lager .lager-classic-screen .gladiator-stats-table > .stat-item:nth-of-type(even) {
+  background: rgba(36, 6, 4, 0.72) !important;
+  border-bottom: none !important;
+}
+
+body.page-lager .lager-classic-screen .gladiator-portrait .char-3d-viewport,
+body.page-lager .lager-classic-screen .gladiator-portrait #char-3d-container,
+body.page-lager .lager-classic-screen .gladiator-portrait #char-3d-container canvas {
+  min-height: 0 !important;
+  height: 100% !important;
+  width: 100% !important;
+}
+
+body.page-lager .lager-classic-screen .training-box {
+  display: flex !important;
+  gap: 2px !important;
+  margin-bottom: 2px !important;
+}
+
+body.page-lager .lager-classic-screen .training-tier {
+  flex: 1 1 0 !important;
+  padding: 2px 1px !important;
+  gap: 1px !important;
+  border: 1px solid rgba(72, 8, 6, 0.85) !important;
+}
+
+body.page-lager .lager-classic-screen .training-box > .training-tier:nth-child(1),
+body.page-lager .lager-classic-screen .training-box > .training-tier:nth-child(3) {
+  background: rgba(128, 22, 16, 0.55) !important;
+}
+
+body.page-lager .lager-classic-screen .training-box > .training-tier:nth-child(2) {
+  background: rgba(36, 6, 4, 0.72) !important;
+}
+
+body.page-lager .lager-classic-screen .tier-icon {
+  width: 32px !important;
+  height: 32px !important;
+  position: relative;
+  overflow: hidden;
+}
+
+body.page-lager .lager-classic-screen .tier-label,
+body.page-lager .lager-classic-screen .tier-bonus,
+body.page-lager .lager-classic-screen .tier-btn {
+  font-size: 8px !important;
+}
+
+body.page-lager .lager-classic-screen .char-switcher-row {
+  position: absolute !important;
+  left: 0 !important;
+  top: calc(var(--aog-header-h) + var(--aog-nav-h) + var(--aog-banner-h) + 12px) !important;
+  bottom: auto !important;
+  height: auto !important;
+  width: 78px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 4px !important;
+  z-index: 15 !important;
+  pointer-events: auto;
+}
+
+body.page-lager .lager-classic-screen .char-switcher-row .char-thumb,
+body.page-lager .lager-classic-screen .char-switcher-row [id^="char-thumb-"] {
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  width: 64px !important;
+  height: 88px !important;
+  flex-shrink: 0;
+  border: none !important;
+  border-radius: 0 !important;
+  overflow: visible !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  opacity: 0.5 !important;
+}
+
+body.page-lager .lager-classic-screen .char-switcher-row .char-thumb img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  object-position: center bottom !important;
+  background: transparent !important;
+}
+
+body.page-lager .lager-classic-screen .char-switcher-row .char-thumb:hover {
+  opacity: 0.9 !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+body.page-lager .lager-classic-screen .char-switcher-row .char-thumb.active {
+  display: none !important;
+}
+
+body.page-lager .lager-classic-screen .char-switcher-row .char-thumb .lock-overlay,
+body.page-lager .lager-classic-screen .char-switcher-row .char-thumb .merc-busy-overlay {
+  background: transparent !important;
+  border-radius: 0 !important;
+}
+
+body.page-lager .lager-classic-screen #right-col,
+body.page-lager .lager-classic-screen .lager-weapons-column {
+  grid-area: weapons;
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  width: auto !important;
+  height: auto !important;
+  z-index: 4;
+  align-self: end;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 2px !important;
+  overflow: visible !important;
+  max-height: none;
+}
+
+body.page-lager .lager-classic-screen #left-col,
+body.page-lager .lager-classic-screen .lager-armor-column {
+  grid-area: armor;
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  width: auto !important;
+  height: auto !important;
+  z-index: 5;
+  align-self: end;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 2px !important;
+}
+
+body.page-lager .lager-classic-screen #left-col .item-card,
+body.page-lager .lager-classic-screen #right-col .item-card {
+  display: flex !important;
+  min-height: 0 !important;
+  padding: 2px 3px !important;
+  margin: 0 !important;
+  gap: 3px !important;
+  border-radius: 0 !important;
+}
+
+body.page-lager .lager-classic-screen #left-col .item-card {
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.62) 0%, rgba(0, 0, 0, 0.78) 100%) !important;
+  border: 1px solid rgba(20, 16, 14, 0.9) !important;
+}
+
+body.page-lager .lager-classic-screen #right-col .item-card {
+  background: linear-gradient(180deg, rgba(128, 22, 16, 0.58) 0%, rgba(72, 8, 6, 0.76) 100%) !important;
+  border: 1px solid rgba(90, 18, 14, 0.9) !important;
+}
+
+body.page-lager .lager-classic-screen #left-col .item-icon,
+body.page-lager .lager-classic-screen #right-col .item-icon {
+  width: 36px !important;
+  height: 40px !important;
+  margin-right: 3px !important;
+  background: #1a1008 url("/assets/classic-reference/item-slot.webp") center / 100% 100% no-repeat !important;
+}
+
+body.page-lager .lager-classic-screen #left-col .item-name,
+body.page-lager .lager-classic-screen #right-col .item-name {
+  font-size: 9px !important;
+  color: #e6cc93;
+}
+
+body.page-lager .lager-classic-screen #left-col .item-stats,
+body.page-lager .lager-classic-screen #right-col .item-stats {
+  font-size: 8px !important;
+  color: #e6cc93;
+}
+
+body.page-lager .lager-classic-screen #left-col .mini-btn,
+body.page-lager .lager-classic-screen #right-col .mini-btn {
+  font-size: 7px !important;
+  padding: 1px 4px !important;
+  border-radius: 0 !important;
+  border: 1px solid #6a5030 !important;
+  background: url("/assets/classic-reference/button-normal.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #d4b888 0%, #a08058 100%) !important;
+  color: #1a1208 !important;
+}
+
+body.page-lager .lager-classic-screen #left-col .mini-btn:hover,
+body.page-lager .lager-classic-screen #right-col .mini-btn:hover {
+  background: url("/assets/classic-reference/button-hover.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #ead4a8 0%, #c4a070 100%) !important;
+}
+
+body.page-lager .lager-classic-screen .dangle-chains-container {
+  grid-area: hideinfo;
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  transform: none !important;
+  margin: 0 !important;
+  width: 100% !important;
+  z-index: 8 !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  pointer-events: auto !important;
+  min-height: 22px;
+}
+
+body.page-lager .lager-classic-screen .dangle-chains-container .chain-left,
+body.page-lager .lager-classic-screen .dangle-chains-container .chain-right {
+  display: none !important;
+}
+
+body.page-lager .lager-classic-screen .dangle-btn {
+  pointer-events: auto !important;
+  margin: 0 !important;
+  width: 100% !important;
+  padding: 4px 8px !important;
+  font-size: 9px !important;
+  letter-spacing: 0.08em;
+  text-transform: uppercase !important;
+  color: #f0e0c0 !important;
+  background: url("/assets/classic-reference/panel-header.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #7a3a20 0%, #4a2010 100%) !important;
+  border: 1px solid #6a4430 !important;
+  border-radius: 0 !important;
+  position: relative !important;
+  z-index: 8 !important;
+}
+
+body.page-lager .lager-classic-screen #arena-repair-row {
+  grid-area: arena;
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  width: auto !important;
+  height: auto !important;
+  min-height: 64px !important;
+  margin: 0 !important;
+  z-index: 6;
+  display: grid !important;
+  grid-template-columns: 1fr 1.35fr 1fr;
+  align-items: start !important;
+  gap: 3px;
+  overflow: visible !important;
+}
+
+body.page-lager .lager-classic-screen #arena-repair-row .arena-gate-container {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 3px !important;
+  height: auto !important;
+  max-height: none !important;
+  min-height: 0 !important;
+  overflow: visible !important;
+}
+
+body.page-lager .lager-classic-screen .arena-gate-main-btn {
+  flex: 0 0 auto !important;
+  background: url("/assets/classic-reference/button-normal.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #d8bc88 0%, #a07a48 100%) !important;
+  border: 1px solid #6a5030 !important;
+  color: #1a1206 !important;
+  font-size: 12px !important;
+  min-height: 32px !important;
+  border-radius: 0 !important;
+}
+
+body.page-lager .lager-classic-screen .arena-gate-sub-row {
+  display: flex !important;
+  flex: 0 0 auto !important;
+  width: 100% !important;
+  min-height: 22px !important;
+  gap: 3px !important;
+  overflow: visible !important;
+  z-index: 7;
+}
+
+body.page-lager .lager-classic-screen .arena-gate-sub-btn {
+  flex: 1 1 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 22px !important;
+  padding: 2px 4px !important;
+  font-size: 8px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.04em;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  color: #1a1208 !important;
+  background: url("/assets/classic-reference/button-normal.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #d4b888 0%, #a08058 100%) !important;
+  border: 1px solid #6a5030 !important;
+  border-radius: 0 !important;
+  pointer-events: auto !important;
+  z-index: 7;
+}
+
+body.page-lager .lager-classic-screen .arena-gate-sub-btn:hover {
+  color: #1a1208 !important;
+  background: url("/assets/classic-reference/button-hover.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #ead4a8 0%, #c4a070 100%) !important;
+}
+
+body.page-lager .lager-classic-screen .horizontal-repair-btn {
+  font-size: 8px !important;
+  min-height: 38px;
+  border-radius: 0 !important;
+  background: url("/assets/classic-reference/button-normal.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #c4a070 0%, #8a6038 100%) !important;
+  color: #1a1208 !important;
+  border: 1px solid #6a5030 !important;
+}
+
+body.page-lager .lager-classic-screen #alloy-row {
+  grid-area: alloys;
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  width: auto !important;
+  height: auto !important;
+  display: flex !important;
+  gap: 4px !important;
+  margin: 0 !important;
+  z-index: 4;
+  align-items: stretch !important;
+  justify-content: space-between !important;
+}
+
+body.page-lager .lager-classic-screen #alloy-row .slot-card {
+  flex: 1 1 0 !important;
+  min-height: 52px !important;
+  height: auto !important;
+  padding: 3px 4px !important;
+  margin: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.62) 0%, rgba(0, 0, 0, 0.78) 100%) !important;
+  border: 1px solid rgba(20, 16, 14, 0.9) !important;
+  overflow: hidden;
+}
+
+body.page-lager .lager-classic-screen #alloy-row .slot-icon-box {
+  width: 36px !important;
+  height: 36px !important;
+  flex-shrink: 0;
+}
+
+body.page-lager .lager-classic-screen #alloy-row .slot-icon-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+body.page-lager .lager-classic-screen #alloy-row .slot-details {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+body.page-lager .lager-classic-screen #alloy-row .slot-title,
+body.page-lager .lager-classic-screen #alloy-row .slot-stats,
+body.page-lager .lager-classic-screen #alloy-row .slot-action-btn {
+  font-size: 8px !important;
+}
+
+body.page-lager .lager-classic-screen #alloy-row .slot-actions {
+  display: flex !important;
+  gap: 2px !important;
+  flex-wrap: wrap;
+}
+
+body.page-lager .lager-classic-screen #special-ability-row {
+  grid-area: spec;
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 !important;
+  z-index: 4;
+  display: flex !important;
+}
+
+body.page-lager .lager-classic-screen #special-ability-row .slot-card {
+  min-height: 48px !important;
+  align-items: stretch !important;
+  overflow: hidden;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.62) 0%, rgba(0, 0, 0, 0.78) 100%) !important;
+  border: 1px solid rgba(20, 16, 14, 0.9) !important;
+}
+
+body.page-lager .lager-classic-screen #special-ability-row .slot-icon-box:has(img[src*="skill_ewige_macht"]) {
+  position: relative !important;
+  align-self: stretch !important;
+  width: auto !important;
+  height: auto !important;
+  min-height: 100% !important;
+  aspect-ratio: 1456 / 3172;
+  flex: 0 0 auto !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  overflow: hidden !important;
+}
+
+body.page-lager .lager-classic-screen #special-ability-row .slot-icon-box img[src*="skill_ewige_macht"] {
+  position: absolute !important;
+  width: 281.3% !important;
+  height: 129.1% !important;
+  max-width: none !important;
+  left: -88.7% !important;
+  top: -15.1% !important;
+  margin: 0 !important;
+  object-fit: fill !important;
+}
+
+body.page-lager.lager-has-layout #alloy-purchase-box,
+body.page-lager .lager-classic-screen .lager-alloys {
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 110px !important;
+  margin: 0 0 4px 0 !important;
+  padding: 4px !important;
+  overflow: visible !important;
+  background: url("/assets/classic-reference/alloy-panel.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #c4a078 0%, #9a7348 100%) !important;
+  border: 1px solid #5a3a22 !important;
+}
+
+body.page-lager .lager-classic-screen #alloy-purchase-box .alloy-header-bar {
+  display: block !important;
+  font-size: 11px;
+  color: #3a1810;
+  text-align: left;
+  margin: 0 0 3px 2px;
+  background: none !important;
+  border: none !important;
+}
+
+body.page-lager .lager-classic-screen #alloy-purchase-box .alloy-buy-container {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr 1fr !important;
+  gap: 0 !important;
+  position: relative;
+  padding: 0;
+  overflow: visible;
+  border: 2px solid #6b4a22;
+  box-shadow: inset 0 0 0 1px rgba(196, 160, 96, 0.38), 0 1px 0 rgba(20, 10, 4, 0.45);
+}
+
+body.page-lager .lager-classic-screen #alloy-purchase-box .alloy-buy-container::before,
+body.page-lager .lager-classic-screen #alloy-purchase-box .alloy-buy-container::after {
+  display: none !important;
+  content: none !important;
+}
+
+body.page-lager .lager-classic-screen #alloy-purchase-box .alloy-buy-card {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  min-height: 132px !important;
+  padding: 8px 10px !important;
+  overflow: visible !important;
+  background: linear-gradient(180deg, rgba(48, 28, 12, 0.78) 0%, rgba(24, 14, 6, 0.86) 100%) !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+body.page-lager .lager-classic-screen #alloy-purchase-box .alloy-buy-card:not(:last-child) {
+  box-shadow: 3px 0 0 #2a1808, 4px 0 0 #c4a060, 5px 0 0 #8a6230 !important;
+}
+
+body.page-lager .lager-classic-screen #alloy-purchase-box .alloy-cauldron-img {
+  width: 92px !important;
+  height: 124px !important;
+  flex-shrink: 0 !important;
+  display: flex !important;
+  align-items: flex-end !important;
+  justify-content: center !important;
+  overflow: visible !important;
+}
+
+body.page-lager .lager-classic-screen #alloy-purchase-box .alloy-cauldron-img img {
+  width: 86px !important;
+  height: 96px !important;
+  max-width: 86px !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  object-position: center bottom !important;
+  object-view-box: inset(38.54% 4.13% 1.93% 6.98%);
+  filter: none !important;
+  transform: none !important;
+}
+
+body.page-lager .lager-classic-screen #alloy-purchase-box .alloy-buy-card.fusion-card .alloy-cauldron-img img,
+body.page-lager .lager-classic-screen #alloy-purchase-box .alloy-buy-card.tin-card .alloy-cauldron-img img,
+body.page-lager .lager-classic-screen #alloy-purchase-box .alloy-buy-card.poison-card .alloy-cauldron-img img,
+body.page-lager .lager-classic-screen #alloy-purchase-box .alloy-buy-card.gold-card .alloy-cauldron-img img {
+  width: 86px !important;
+  height: 118px !important;
+  object-position: center bottom !important;
+}
+
+body.page-lager .lager-classic-screen #alloy-purchase-box .alloy-buy-card.fusion-card .alloy-cauldron-img img {
+  /* Same content-to-canvas padding as tin2.png so both barrels render 83×115 in the 100×139 box */
+  object-view-box: inset(14.149% 0.274% 16.916% 0.155%);
+}
+
+body.page-lager .lager-classic-screen #alloy-purchase-box .alloy-buy-card.tin-card .alloy-cauldron-img img,
+body.page-lager .lager-classic-screen #alloy-purchase-box .alloy-buy-card.poison-card .alloy-cauldron-img img,
+body.page-lager .lager-classic-screen #alloy-purchase-box .alloy-buy-card.gold-card .alloy-cauldron-img img {
+  object-view-box: unset;
+}
+
+body.page-lager .lager-classic-screen #alloy-purchase-box .alloy-craft-only-note {
+  display: inline-block;
+  padding: 5px 12px;
+  border: 1px solid #7a5e1a;
+  background: linear-gradient(180deg, #5c301a 0%, #2f170b 100%);
+  color: #e8d5a0;
+  font-size: 8px;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 2px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+}
+body.page-lager .lager-classic-screen #alloy-purchase-box a.alloy-craft-only-note:hover {
+  border-color: #c9a962;
+  color: #fff;
+}
+
+body.page-lager .lager-classic-screen #alloy-purchase-box .alloy-buy-title {
+  font-size: 12px !important;
+  color: #8a1810 !important;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+body.page-lager .lager-classic-screen #alloy-purchase-box .alloy-buy-copy,
+body.page-lager .lager-classic-screen #alloy-purchase-box .alloy-buy-meta,
+body.page-lager .lager-classic-screen #alloy-purchase-box .alloy-stock {
+  color: #2a1810 !important;
+  font-size: 10px;
+}
+
+body.page-lager.lager-has-layout #market-box {
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  width: 100% !important;
+  min-height: 56px !important;
+  height: auto !important;
+  margin: 0 0 8px 0 !important;
+  background: url("/assets/classic-reference/market-panel.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #d0b080 0%, #a07848 100%) !important;
+  border: 1px solid #5a3a22;
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 6px;
+  padding: 10px 14px !important;
+}
+
+body.page-lager.lager-has-layout #market-box .market-kicker {
+  flex: 1 0 100%;
+  color: #6a1410 !important;
+  font-size: 10px;
+  letter-spacing: 0.05em;
+  text-align: left;
+}
+
+body.page-lager.lager-has-layout #market-box .market-text {
+  color: #8a1810 !important;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  font-size: 13px;
+}
+
+body.page-lager.lager-has-layout #market-box .market-btn-plank {
+  background: url("/assets/classic-reference/button-normal.webp") center / 100% 100% no-repeat,
+    linear-gradient(180deg, #d8bc88 0%, #a07a48 100%) !important;
+  color: #1a1208 !important;
+  border: 1px solid #6a5030 !important;
+  padding: 6px 12px;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+body.page-lager.lager-has-layout #game-footer {
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  width: 100% !important;
+  height: auto !important;
+  margin: 0 !important;
+}
+
+body.page-lager .lager-classic-screen #left-col .item-card.gold:not(.broken),
+body.page-lager .lager-classic-screen #right-col .item-card.gold:not(.broken),
+body.page-lager .lager-classic-screen #left-col .item-card.equipped:not(.broken),
+body.page-lager .lager-classic-screen #right-col .item-card.equipped:not(.broken),
+body.page-lager .lager-classic-screen #left-col .item-card.gold.equipped:not(.broken),
+body.page-lager .lager-classic-screen #right-col .item-card.gold.equipped:not(.broken) {
+  border: 1px solid #3a2418 !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+body.page-lager .lager-classic-screen #left-col .item-card.gold:not(.broken),
+body.page-lager .lager-classic-screen #left-col .item-card.equipped:not(.broken),
+body.page-lager .lager-classic-screen #left-col .item-card.gold.equipped:not(.broken) {
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.62) 0%, rgba(0, 0, 0, 0.78) 100%) !important;
+}
+
+body.page-lager .lager-classic-screen #right-col .item-card.gold:not(.broken),
+body.page-lager .lager-classic-screen #right-col .item-card.equipped:not(.broken),
+body.page-lager .lager-classic-screen #right-col .item-card.gold.equipped:not(.broken) {
+  background: linear-gradient(180deg, rgba(128, 22, 16, 0.58) 0%, rgba(72, 8, 6, 0.76) 100%) !important;
+}
+
+body.page-lager .alloy-info-overlay.is-open {
+  display: flex !important;
+}
+body.page-lager .alloy-info-box {
+  background: #312114;
+  border: 2px solid #5a3a22;
+  color: #f0e4c8;
+}
+body.page-lager .alloy-info-head {
+  background: url("/assets/classic-reference/panel-header.webp") center/100% 100% no-repeat,
+    linear-gradient(180deg, #7a3a20 0%, #4a2010 100%);
+}
+body.page-lager .alloy-info-close {
+  background: url("/assets/classic-reference/button-normal.webp") center/100% 100% no-repeat,
+    linear-gradient(180deg, #d8bc88 0%, #a07a48 100%);
+}
+
+body.page-lager.lager-has-layout .weapon-hotbar-panel {
+  display: none;
+}
+
+/* Fließtext der Lagerkarten: Gold wie die Zahlen 152.400 / 10,7, Rot wie „Noch“. Knöpfe bleiben. */
+body.page-lager .lager-classic-screen #left-col .item-name,
+body.page-lager .lager-classic-screen #right-col .item-name,
+body.page-lager .lager-classic-screen #left-col .item-stats,
+body.page-lager .lager-classic-screen #right-col .item-stats,
+body.page-lager .lager-classic-screen #left-col .item-stats span,
+body.page-lager .lager-classic-screen #right-col .item-stats span,
+body.page-lager .lager-classic-screen .stat-item,
+body.page-lager .lager-classic-screen .stat-item .stat-label,
+body.page-lager .lager-classic-screen .stat-item .stat-val,
+body.page-lager .lager-classic-screen .stat-item span,
+body.page-lager .lager-classic-screen .tier-label,
+body.page-lager .lager-classic-screen .tier-bonus,
+body.page-lager .lager-classic-screen #alloy-row .slot-stats,
+body.page-lager .lager-classic-screen #alloy-row .slot-stats strong,
+body.page-lager .lager-classic-screen #special-ability-row .slot-title,
+body.page-lager .lager-classic-screen #special-ability-row .slot-lvl,
+body.page-lager .lager-classic-screen #special-ability-row .slot-stats,
+body.page-lager .lager-classic-screen #special-ability-row .slot-stats strong,
+body.page-lager .lager-classic-screen .jackpot-info {
+  color: #e6cc93 !important;
+}
+body.page-lager .lager-classic-screen .stat-item span[style*="#888"],
+body.page-lager .lager-classic-screen .stat-item span[style*="#c44"],
+body.page-lager .lager-classic-screen .jackpot-info .jackpot-signup-link.is-open,
+body.page-lager .lager-classic-screen .jackpot-info .jackpot-signup-link:not(.is-registered):not(.is-eliminated):not(.is-finished) {
+  color: #e23a3a !important;
+}

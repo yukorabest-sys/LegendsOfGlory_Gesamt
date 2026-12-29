@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 32" aria-hidden="true">
+  <polygon fill="#c01818" stroke="#5a0808" stroke-width="1" points="14,2 24,10 20,30 8,30 4,10"/>
+  <polygon fill="#ff5050" opacity="0.55" points="14,6 20,11 17,24 11,24 8,11"/>
+  <ellipse cx="12" cy="12" rx="3" ry="4" fill="#fff" opacity="0.35"/>
+</svg>
